@@ -1,6 +1,135 @@
 // AiNoma Central Content Database
 // Managed atomically by src.ainoma_autopilot.store
 window.AINOMA_ARTICLES = {
+  "ozbekistonlik-rahbarlar-gonkongda-ai-oqishini-boshladi-2026": {
+    "id": "ozbekistonlik-rahbarlar-gonkongda-ai-oqishini-boshladi-2026",
+    "slug": "ozbekistonlik-rahbarlar-gonkongda-ai-oqishini-boshladi-2026",
+    "title": "O‘zbekistonlik rahbarlar gonkongda sun’iy intellekt o‘qishini boshladi",
+    "kicker": "TEXNOLOGIYA VA SUN'IY INTELLEKT",
+    "meta_title": "O‘zbekistonlik rahbarlar gonkongda sun’iy intellekt o‘qishini boshladi — AiNoma",
+    "meta_description": "O‘zbekiston davlat tashkilotlarining 39 nafar vakili Gonkong politexnika universitetida sun’iy intellekt va kiberxavfsizlik bo‘yicha malaka oshirishmoqda.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-01",
+    "source_date": "2026-12-01",
+    "source_published_date": "2026-12-01",
+    "date": "2026-12-01",
+    "publish_date": "2026-12-01",
+    "ainoma_published_date": "2026-12-01",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "O‘zbekiston davlat tashkilotlarining 39 nafar vakili Gonkong politexnika universitetida sun’iy intellekt va kiberxavfsizlik bo‘yicha malaka oshirishmoqda.",
+    "img": "assets/editorial_ozbekistonlik-rahbarlar-gonkongda-ai-oqishini-boshladi-2026.jpg",
+    "imgAlt": "O‘zbekistonlik rahbarlar Gonkongda sun’iy intellekt o‘qishini boshladi",
+    "qisqacha": [
+      "39 nafar davlat xizmatchisi va mutaxassis Gonkongda ta'lim olmoqda.",
+      "Bir oylik dastur sun'iy intellekt va kiberxavfsizlik yo'nalishlarini qamrab olgan.",
+      "Tashabbus 'El-Yurt Umidi' jamg'armasi va PolyU hamkorligi doirasida amalga oshirilmoqda."
+    ],
+    "primary_source": {
+      "name": "UzDaily",
+      "title": "O‘zbekistonlik 39 nafar rahbar Gonkongda AI o‘qishini boshladi",
+      "url": "https://www.uzdaily.uz/en/39-uzbek-government-officials-begin-ai-training-in-hong-kong/",
+      "date": "2026-12-01",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun'iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-01",
+    "body": "<h2>Nima bo‘ldi?</h2><p>O‘zbekiston davlat tashkilotlarining 39 nafar rahbar va mutaxassisi Gonkong politexnika universitetida (PolyU) sun’iy intellekt hamda kiberxavfsizlik bo‘yicha bir oylik malaka oshirish dasturida qatnashishni boshladi. 30-noyabr kuni rasman ochilgan mazkur ta'lim jarayoni 'El-Yurt Umidi' jamg‘armasi va PolyU hamkorlik memorandumi doirasidagi ilk amaliy tashabbus hisoblanadi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Dastur qatnashchilari xalqaro tajriba hamda raqamli transformatsiya amaliyotini o‘rganib, ilg‘or yechimlarni o‘zlashtirmoqdalar. Zamonaviy texnologiyalar va kiberxavfsizlik masalalarini davlat boshqaruviga tatbiq etish yo'lida bunday xalqaro kurslar muhim poydevor vazifasini bajaradi. Siz bu jarayon orqali boshqaruv samaradorligini oshirish imkoniyatlarini ko'rishingiz mumkin.</p><h2>O‘zbekiston bozori uchun xulosa</h2><p>Mazkur o‘quv dasturi O‘zbekistondagi davlat xizmatlariga ilg‘or raqamli yechimlarni joriy etishni maqsad qilgan. Malakali kadrlar zamonaviy bilimlarni egallab, yurtimizdagi raqamli transformatsiya jarayonlarini yanada tezlashtirishga o'z hissalarini qo'shadilar.</p>",
+    "contentHtml": "<h2>Nima bo‘ldi?</h2><p>O‘zbekiston davlat tashkilotlarining 39 nafar rahbar va mutaxassisi Gonkong politexnika universitetida (PolyU) sun’iy intellekt hamda kiberxavfsizlik bo‘yicha bir oylik malaka oshirish dasturida qatnashishni boshladi. 30-noyabr kuni rasman ochilgan mazkur ta'lim jarayoni 'El-Yurt Umidi' jamg‘armasi va PolyU hamkorlik memorandumi doirasidagi ilk amaliy tashabbus hisoblanadi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Dastur qatnashchilari xalqaro tajriba hamda raqamli transformatsiya amaliyotini o‘rganib, ilg‘or yechimlarni o‘zlashtirmoqdalar. Zamonaviy texnologiyalar va kiberxavfsizlik masalalarini davlat boshqaruviga tatbiq etish yo'lida bunday xalqaro kurslar muhim poydevor vazifasini bajaradi. Siz bu jarayon orqali boshqaruv samaradorligini oshirish imkoniyatlarini ko'rishingiz mumkin.</p><h2>O‘zbekiston bozori uchun xulosa</h2><p>Mazkur o‘quv dasturi O‘zbekistondagi davlat xizmatlariga ilg‘or raqamli yechimlarni joriy etishni maqsad qilgan. Malakali kadrlar zamonaviy bilimlarni egallab, yurtimizdagi raqamli transformatsiya jarayonlarini yanada tezlashtirishga o'z hissalarini qo'shadilar.</p>"
+  },
+  "aws-va-openai-korxonalar-uchun-gpt6-kiberxavfsizlik-tizimini-ishga-tushirdi-2026": {
+    "id": "aws-va-openai-korxonalar-uchun-gpt6-kiberxavfsizlik-tizimini-ishga-tushirdi-2026",
+    "slug": "aws-va-openai-korxonalar-uchun-gpt6-kiberxavfsizlik-tizimini-ishga-tushirdi-2026",
+    "title": "AWS va OpenAI korxonalar uchun GPT-6 tizimini ishga tushirdi",
+    "kicker": "TEXNOLOGIYA VA SUN'IY INTELLEKT",
+    "meta_title": "AWS va OpenAI korxonalar uchun GPT-6 tizimini ishga tushirdi — AiNoma",
+    "meta_description": "Amazon va OpenAI o'rtasidagi kengaytirilgan strategik hamkorlik korxona darajasidagi kiberxavfsizlik va sun'iy intellekt xizmatlarini yangi bosqichga olib chiqmoqda.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-01",
+    "source_date": "2026-12-01",
+    "source_published_date": "2026-12-01",
+    "date": "2026-12-01",
+    "publish_date": "2026-12-01",
+    "ainoma_published_date": "2026-12-01",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Amazon va OpenAI o'rtasidagi kengaytirilgan strategik hamkorlik korxona darajasidagi kiberxavfsizlik va sun'iy intellekt xizmatlarini yangi bosqichga olib chiqmoqda.",
+    "img": "assets/editorial_aws-va-openai-korxonalar-uchun-gpt6-kiberxavfsizlik-tizimini.jpg",
+    "imgAlt": "AWS va OpenAI korxonalar uchun GPT-6 tizimini ishga tushirdi",
+    "qisqacha": [
+      "Amazon Bedrock platformasida GPT-6 Cyber va boshqa kiberxavfsizlik modellari taqdim etildi.",
+      "OpenAI muhim soha mijozlari uchun 25 million dollargacha AWS kreditlari ajratishini e'lon qildi.",
+      "AWS Continuum va OpenAI Daybreak integratsiyasi orqali xavfsizlik zaifliklarini avtomatik tuzatish yo'lga qo'yildi."
+    ],
+    "primary_source": {
+      "name": "Amazon News / AWS",
+      "title": "AWS va OpenAI korxonalar uchun GPT-6 Cyber tizimini ishga tushirdi",
+      "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+      "date": "2026-12-01",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun'iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-01",
+    "body": "<h2>Nima bo‘ldi?</h2><p>AWS re:Invent anjumanida Amazon va OpenAI strategik hamkorlikni kengaytirganini rasman e'lon qildi. Unga ko'ra, endilikda Amazon Bedrock platformasida GPT-6 Cyber (Daybreak Red) hamda GPT-6 Sol va Luna (Daybreak Blue) kiberxavfsizlik modellari taqdim etilmoqda. Shuningdek, OpenAI bank, tibbiyot va energetika kabi muhim soha mijozlariga 50 ming dollardan boshlab, jami 25 million dollargacha bo'lgan AWS kreditlarini ajratishini bildirdi. Bundan tashqari, AWS Continuum tizimi OpenAI Daybreak bilan muvaffaqiyatli integratsiya qilinib, aniqlangan zaifliklarni Codex yordamida avtomatik ravishda tuzatish imkoniyati ishga tushirildi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Siz uchun bu hamkorlik korxona darajasidagi xavfsizlikni ta'minlashda muhim qadam ekanini anglatadi. Bank, tibbiyot va energetika kabi strategik tarmoqlarda faoliyat yurituvchi kompaniyalar endi ilg'or sun'iy intellekt modellariga yanada qulay shartlarda ega bo'lishadi. Ajratilayotgan kreditlar va avtomatlashtirilgan tuzatish mexanizmlari xavfsizlikni ta'minlash sarf-xarajatlarini sezilarli darajada kamaytirib, tizim barqarorligini oshiradi.</p><h2>O‘zbekiston bozori uchun xulosa</h2><p>O'zbekiston IT va biznes hamjamiyati uchun bu yangilik global kiberxavfsizlik tendentsiyalaridan xabardor bo'lish muhimligini ko'rsatadi. Agar Siz bulutli texnologiyalar va sun'iy intellekt yechimlarini o'z biznesingizga tatbiq etishni rejalashtirayotgan bo'lsangiz, AWS va OpenAI kabi yetakchi platformalarning yangi imkoniyatlarini diqqat bilan o'rganib chiqishingiz maqsadga muvofiq bo'ladi.</p>",
+    "contentHtml": "<h2>Nima bo‘ldi?</h2><p>AWS re:Invent anjumanida Amazon va OpenAI strategik hamkorlikni kengaytirganini rasman e'lon qildi. Unga ko'ra, endilikda Amazon Bedrock platformasida GPT-6 Cyber (Daybreak Red) hamda GPT-6 Sol va Luna (Daybreak Blue) kiberxavfsizlik modellari taqdim etilmoqda. Shuningdek, OpenAI bank, tibbiyot va energetika kabi muhim soha mijozlariga 50 ming dollardan boshlab, jami 25 million dollargacha bo'lgan AWS kreditlarini ajratishini bildirdi. Bundan tashqari, AWS Continuum tizimi OpenAI Daybreak bilan muvaffaqiyatli integratsiya qilinib, aniqlangan zaifliklarni Codex yordamida avtomatik ravishda tuzatish imkoniyati ishga tushirildi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Siz uchun bu hamkorlik korxona darajasidagi xavfsizlikni ta'minlashda muhim qadam ekanini anglatadi. Bank, tibbiyot va energetika kabi strategik tarmoqlarda faoliyat yurituvchi kompaniyalar endi ilg'or sun'iy intellekt modellariga yanada qulay shartlarda ega bo'lishadi. Ajratilayotgan kreditlar va avtomatlashtirilgan tuzatish mexanizmlari xavfsizlikni ta'minlash sarf-xarajatlarini sezilarli darajada kamaytirib, tizim barqarorligini oshiradi.</p><h2>O‘zbekiston bozori uchun xulosa</h2><p>O'zbekiston IT va biznes hamjamiyati uchun bu yangilik global kiberxavfsizlik tendentsiyalaridan xabardor bo'lish muhimligini ko'rsatadi. Agar Siz bulutli texnologiyalar va sun'iy intellekt yechimlarini o'z biznesingizga tatbiq etishni rejalashtirayotgan bo'lsangiz, AWS va OpenAI kabi yetakchi platformalarning yangi imkoniyatlarini diqqat bilan o'rganib chiqishingiz maqsadga muvofiq bo'ladi.</p>"
+  },
+  "anthropic-keyingi-model-tayyorlovini-kechiktirdi-2026": {
+    "id": "anthropic-keyingi-model-tayyorlovini-kechiktirdi-2026",
+    "slug": "anthropic-keyingi-model-tayyorlovini-kechiktirdi-2026",
+    "title": "Anthropic ilg'or sun'iy intellekt modelini kechiktirdi",
+    "kicker": "TEXNOLOGIYA VA SUN'IY INTELLEKT",
+    "meta_title": "Anthropic ilg'or sun'iy intellekt modelini kechiktirdi — AiNoma",
+    "meta_description": "Anthropic kompaniyasi xavfsizlik va uyg'unlashtirish choralarini kuchaytirish maqsadida o'zining yangi ilg'or modelini oldindan o'qitish jarayonini vaqtincha to'xtatib turgani haqida e'lon qildi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-11-30",
+    "source_date": "2026-11-30",
+    "source_published_date": "2026-11-30",
+    "date": "2026-12-01",
+    "publish_date": "2026-12-01",
+    "ainoma_published_date": "2026-12-01",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Anthropic kompaniyasi xavfsizlik va uyg'unlashtirish choralarini kuchaytirish maqsadida o'zining yangi ilg'or modelini oldindan o'qitish jarayonini vaqtincha to'xtatib turgani haqida e'lon qildi.",
+    "img": "assets/editorial_anthropic-keyingi-model-tayyorlovini-kechiktirdi-2026.jpg",
+    "imgAlt": "Anthropic ilg'or sun'iy intellekt modelini kechiktirdi",
+    "qisqacha": [
+      "Keyingi ilg'or modelni oldindan o'qitish ishlari kamida olti haftaga kechiktirildi.",
+      "Kompaniya 100 dan ortiq texnik xodimni xavfsizlik va nazorat loyihalariga yo'naltirdi.",
+      "Dario Amodei hukumatlarni yirik laboratoriyalar uchun majburiy qonunchilikni joriy etishga chaqirdi."
+    ],
+    "primary_source": {
+      "name": "Dario Amodei / Anthropic",
+      "title": "Anthropic keyingi model tayyorlovini olti haftaga kechiktirdi",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "date": "2026-11-30",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun'iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-01",
+    "body": "<h2>Nima bo‘ldi?</h2><p>Anthropic bosh direktori Dario Amodei 30-noyabr kuni e'lon qilgan \"We Must Pace the Frontier, Part 2\" nomli maqolasida kompaniyaning keyingi ilg'or modelini oldindan o'qitish ishlari noyabrdan yanvargacha, kamida olti haftaga kechiktirilganini ma'lum qildi. Ushbu qaror model og'irliklari xavfsizligi hamda uyg'unlashtirishni kuchaytirish zarurati bilan izohlanmoqda.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Xavfsizlik darajasini oshirish maqsadida kompaniya 100 dan ortiq texnik xodimni bevosita xavfsizlik va nazorat loyihalariga o'tkazdi. Bu kabi yondashuvlar sun'iy intellekt sanoatida texnik tezlikdan ko'ra xavfsizlik ustuvor ahamiyat kasb etib borayotganini ko'rsatadi. Shuningdek, Dario Amodei hukumatlarni yirik laboratoriyalar uchun majburiy qonunchilik choralarini joriy etishga chaqirdi.</p><h2>O‘zbekiston bozori uchun xulosa</h2><p>Siz uchun bu o'zgarishlar global sun'iy intellekt bozorida xavfsizlik standartlari keskin oshib borayotganidan dalolat beradi. Agar Siz xalqaro texnologiyalar bilan ishlayotgan bo'lsangiz, tizimlar xavfsizligi va muvofiqligiga alohida e'tibor qaratishingiz talab etiladi.</p>",
+    "contentHtml": "<h2>Nima bo‘ldi?</h2><p>Anthropic bosh direktori Dario Amodei 30-noyabr kuni e'lon qilgan \"We Must Pace the Frontier, Part 2\" nomli maqolasida kompaniyaning keyingi ilg'or modelini oldindan o'qitish ishlari noyabrdan yanvargacha, kamida olti haftaga kechiktirilganini ma'lum qildi. Ushbu qaror model og'irliklari xavfsizligi hamda uyg'unlashtirishni kuchaytirish zarurati bilan izohlanmoqda.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Xavfsizlik darajasini oshirish maqsadida kompaniya 100 dan ortiq texnik xodimni bevosita xavfsizlik va nazorat loyihalariga o'tkazdi. Bu kabi yondashuvlar sun'iy intellekt sanoatida texnik tezlikdan ko'ra xavfsizlik ustuvor ahamiyat kasb etib borayotganini ko'rsatadi. Shuningdek, Dario Amodei hukumatlarni yirik laboratoriyalar uchun majburiy qonunchilik choralarini joriy etishga chaqirdi.</p><h2>O‘zbekiston bozori uchun xulosa</h2><p>Siz uchun bu o'zgarishlar global sun'iy intellekt bozorida xavfsizlik standartlari keskin oshib borayotganidan dalolat beradi. Agar Siz xalqaro texnologiyalar bilan ishlayotgan bo'lsangiz, tizimlar xavfsizligi va muvofiqligiga alohida e'tibor qaratishingiz talab etiladi.</p>"
+  },
   "ozbekfilm-neyrotarmoqlar-yordamida-filmlar-ishlab-chiqishni-boshlaydi-2026": {
     "id": "ozbekfilm-neyrotarmoqlar-yordamida-filmlar-ishlab-chiqishni-boshlaydi-2026",
     "slug": "ozbekfilm-neyrotarmoqlar-yordamida-filmlar-ishlab-chiqishni-boshlaydi-2026",

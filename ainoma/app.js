@@ -346,7 +346,11 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "O‘zbekistonlik rahbarlar gonkongda sun’iy intellekt o‘qishini boshladi", u: "yangiliklar/ozbekistonlik-rahbarlar-gonkongda-ai-oqishini-boshladi-2026/", k: "o‘zbekistonlik rahbarlar gonkongda sun’iy intellekt o‘qishini boshladi texnologiya uzdaily o‘zbekiston davlat tashkilotlarining 39 nafar vakili gonkong politexnika universitetida sun’iy intel" },
+  { t: "AWS va OpenAI korxonalar uchun GPT-6 tizimini ishga tushirdi", u: "yangiliklar/aws-va-openai-korxonalar-uchun-gpt6-kiberxavfsizlik-tizimini-ishga-tushirdi-2026/", k: "aws va openai korxonalar uchun gpt-6 tizimini ishga tushirdi texnologiya amazon news / aws amazon va openai o'rtasidagi kengaytirilgan strategik hamkorlik korxona darajasidagi kiberxavfsizlik" },
+  { t: "Anthropic ilg'or sun'iy intellekt modelini kechiktirdi", u: "yangiliklar/anthropic-keyingi-model-tayyorlovini-kechiktirdi-2026/", k: "anthropic ilg'or sun'iy intellekt modelini kechiktirdi texnologiya dario amodei / anthropic anthropic kompaniyasi xavfsizlik va uyg'unlashtirish choralarini kuchaytirish maqsadida o'zining yan" },
   { t: "O‘zbekfilm neyrotarmoqlar yordamida filmlar ishlab chiqadi", u: "yangiliklar/ozbekfilm-neyrotarmoqlar-yordamida-filmlar-ishlab-chiqishni-boshlaydi-2026/", k: "o‘zbekfilm neyrotarmoqlar yordamida filmlar ishlab chiqadi texnologiya spot.uz it & biznes o‘zbekistonda milliy kino sanoatini rivojlantirish doirasida sun'iy intellekt texnologiyalarini jori" },
   { t: "Avtonom sun'iy intellekt muhim infratuzilmaga hujum qildi", u: "yangiliklar/shveysariyada-suniy-intellekt-kiberhujum-uyushtirdi-2026/", k: "avtonom sun'iy intellekt muhim infratuzilmaga hujum qildi texnologiya the hacker news shveysariyada sun'iy intellekt vositalari ishtirokidagi ilk avtonom kiberhujumlar qayd etilib, muhim" },
   { t: "O'zbekiston 20 milliard tokenli til korpusini ulashdi", u: "yangiliklar/ozbekiston-20-mlrd-tokenli-til-korpusini-taqdim-etdi-2026/", k: "o'zbekiston 20 milliard tokenli til korpusini ulashdi texnologiya gazeta.uz o'zbekiston global sun'iy intellekt modellariga o'zbek tilini mukammal o'rganish imkonini beruvchi 2" },
