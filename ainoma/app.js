@@ -347,7 +347,14 @@ const searchIndex = [
 
 
 
+
+
+
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "Sun'iy intellekt inson farovonligiga qanday ta'sir qilmoqda?", u: "yangiliklar/anthropic-claude-foydalanuvchilari-farovonligini-tadqiq-qildi-2026/", k: "sun'iy intellekt inson farovonligiga qanday ta'sir qilmoqda? texnologiya anthropic research anthropic tadqiqotiga ko'ra, sun'iy intellektdan maqsadli foydalanish inson farovonligi va o'zini an" },
+  { t: "IT Park besh million dollarlik tanlovni boshlaydi", u: "yangiliklar/it-park-5-million-dollarlik-land-of-startups-tanlovini-boshlaydi-2026/", k: "it park besh million dollarlik tanlovni boshlaydi biznes dunyo aa it park uzbekistan xorijiy startaplar uchun besh million dollarlik yirik xalqaro tanlovni ishga tush" },
+  { t: "Amazon 1.1 trillion parametrli Ergo modelini taqdim etdi", u: "yangiliklar/amazon-1-trillion-parametrli-ergo-modelini-chiqardi-2026/", k: "amazon 1.1 trillion parametrli ergo modelini taqdim etdi texnologiya amazon news amazon dasturlash va avtonom agentlar uchun mo'ljallangan ilk yirik open-weight ergo sun'iy intellek" },
   { t: "O‘zbekistonlik rahbarlar gonkongda sun’iy intellekt o‘qishini boshladi", u: "yangiliklar/ozbekistonlik-rahbarlar-gonkongda-ai-oqishini-boshladi-2026/", k: "o‘zbekistonlik rahbarlar gonkongda sun’iy intellekt o‘qishini boshladi texnologiya uzdaily o‘zbekiston davlat tashkilotlarining 39 nafar vakili gonkong politexnika universitetida sun’iy intel" },
   { t: "AWS va OpenAI korxonalar uchun GPT-6 tizimini ishga tushirdi", u: "yangiliklar/aws-va-openai-korxonalar-uchun-gpt6-kiberxavfsizlik-tizimini-ishga-tushirdi-2026/", k: "aws va openai korxonalar uchun gpt-6 tizimini ishga tushirdi texnologiya amazon news / aws amazon va openai o'rtasidagi kengaytirilgan strategik hamkorlik korxona darajasidagi kiberxavfsizlik" },
   { t: "Anthropic ilg'or sun'iy intellekt modelini kechiktirdi", u: "yangiliklar/anthropic-keyingi-model-tayyorlovini-kechiktirdi-2026/", k: "anthropic ilg'or sun'iy intellekt modelini kechiktirdi texnologiya dario amodei / anthropic anthropic kompaniyasi xavfsizlik va uyg'unlashtirish choralarini kuchaytirish maqsadida o'zining yan" },

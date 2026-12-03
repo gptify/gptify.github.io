@@ -1,6 +1,135 @@
 // AiNoma Central Content Database
 // Managed atomically by src.ainoma_autopilot.store
 window.AINOMA_ARTICLES = {
+  "anthropic-claude-foydalanuvchilari-farovonligini-tadqiq-qildi-2026": {
+    "id": "anthropic-claude-foydalanuvchilari-farovonligini-tadqiq-qildi-2026",
+    "slug": "anthropic-claude-foydalanuvchilari-farovonligini-tadqiq-qildi-2026",
+    "title": "Sun'iy intellekt inson farovonligiga qanday ta'sir qilmoqda?",
+    "kicker": "TEXNOLOGIYA VA SUN'IY INTELLEKT",
+    "meta_title": "Sun'iy intellekt inson farovonligiga qanday ta'sir qilmoqda? — AiNoma",
+    "meta_description": "Anthropic tadqiqotiga ko'ra, sun'iy intellektdan maqsadli foydalanish inson farovonligi va o'zini anglash darajasini oshirishda hal qiluvchi ahamiyat kasb etadi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-03",
+    "source_date": "2026-12-03",
+    "source_published_date": "2026-12-03",
+    "date": "2026-12-03",
+    "publish_date": "2026-12-03",
+    "ainoma_published_date": "2026-12-03",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Anthropic tadqiqotiga ko'ra, sun'iy intellektdan maqsadli foydalanish inson farovonligi va o'zini anglash darajasini oshirishda hal qiluvchi ahamiyat kasb etadi.",
+    "img": "assets/editorial_anthropic-claude-foydalanuvchilari-farovonligini-tadqiq-qild.jpg",
+    "imgAlt": "Sun'iy intellekt inson farovonligiga qanday ta'sir qilmoqda?",
+    "qisqacha": [
+      "Anthropic kompaniyasining Societal Impacts jamoasi 2 000 nafar Claude foydalanuvchisi ishtirokida tadqiqot o'tkazdi.",
+      "Maqsadli foydalanuvchilarda o'zini anglash (r=0.36) va qobiliyatga ishonch (r=0.21) ko'rsatkichlari yuqoriroq chiqdi.",
+      "Ishtirokchilarning 70 foizi o'z hayotidan mamnun ekanligini bildirgan."
+    ],
+    "primary_source": {
+      "name": "Anthropic Research",
+      "title": "Anthropic 2000 ta Claude foydalanuvchisi farovonligini tadqiq qildi",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "date": "2026-12-03",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun'iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-03",
+    "body": "<h2>Nima bo‘ldi?</h2><p>Anthropic kompaniyasining Societal Impacts jamoasi 2 000 nafar Claude foydalanuvchisi o'rtasida keng qamrovli tadqiqot o'tkazdi. Ushbu jarayonda sun'iy intellektdan foydalanish inson farovonligiga qanday ta'sir ko'rsatishi o'rganildi va ulardan 624 nafari 6 oydan keyin qaytaso'rovdan o'tkazildi. Olingan natijalar texnologiyadan foydalanish vaqtining o'zi emas, balki yondashuv nechog'li ongli ekanligi muhimligini ko'rsatdi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Tadqiqot natijalariga ko'ra, sun'iy intellektdan qancha vaqt foydalanish emas, balki undan qanchalik ongli va maqsadli foydalanish hal qiluvchi ahamiyatga ega. Maqsadli foydalanuvchilarda o'zini anglash (r=0.36), ijtimoiy munosabatlar (r=0.29) va o'z qobiliyatiga ishonch (r=0.21) yuqoriroq shakllangani kuzatildi. Umumiy hisobda ishtirokchilarning 70 foizi o'z hayotidan mamnunligini tasdiqlagan. Biroq, 18-24 yoshdagi qatlamda 6 oy davomida o'z qobiliyatini baholash ko'rsatkichi 0.27 punktga biroz pasaygani qayd etildi.</p><h2>O‘zbekiston bozori uchun xulosa</h2><p>Siz uchun bu ma'lumotlar amaliy ahamiyatga ega. O'zbekiston IT va biznes hamjamiyati vakillari sun'iy intellekt vositalarini joriy etishda xodimlar va foydalanuvchilarning ongli yondashuvini shakllantirishlari zarur. Texnologiyadan maqsadli foydalanishni yo'lga qo'yish orqali jamoalarda o'ziga ishonch va ish samaradorligini birdek oshirish mumkin.</p>",
+    "contentHtml": "<h2>Nima bo‘ldi?</h2><p>Anthropic kompaniyasining Societal Impacts jamoasi 2 000 nafar Claude foydalanuvchisi o'rtasida keng qamrovli tadqiqot o'tkazdi. Ushbu jarayonda sun'iy intellektdan foydalanish inson farovonligiga qanday ta'sir ko'rsatishi o'rganildi va ulardan 624 nafari 6 oydan keyin qaytaso'rovdan o'tkazildi. Olingan natijalar texnologiyadan foydalanish vaqtining o'zi emas, balki yondashuv nechog'li ongli ekanligi muhimligini ko'rsatdi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Tadqiqot natijalariga ko'ra, sun'iy intellektdan qancha vaqt foydalanish emas, balki undan qanchalik ongli va maqsadli foydalanish hal qiluvchi ahamiyatga ega. Maqsadli foydalanuvchilarda o'zini anglash (r=0.36), ijtimoiy munosabatlar (r=0.29) va o'z qobiliyatiga ishonch (r=0.21) yuqoriroq shakllangani kuzatildi. Umumiy hisobda ishtirokchilarning 70 foizi o'z hayotidan mamnunligini tasdiqlagan. Biroq, 18-24 yoshdagi qatlamda 6 oy davomida o'z qobiliyatini baholash ko'rsatkichi 0.27 punktga biroz pasaygani qayd etildi.</p><h2>O‘zbekiston bozori uchun xulosa</h2><p>Siz uchun bu ma'lumotlar amaliy ahamiyatga ega. O'zbekiston IT va biznes hamjamiyati vakillari sun'iy intellekt vositalarini joriy etishda xodimlar va foydalanuvchilarning ongli yondashuvini shakllantirishlari zarur. Texnologiyadan maqsadli foydalanishni yo'lga qo'yish orqali jamoalarda o'ziga ishonch va ish samaradorligini birdek oshirish mumkin.</p>"
+  },
+  "it-park-5-million-dollarlik-land-of-startups-tanlovini-boshlaydi-2026": {
+    "id": "it-park-5-million-dollarlik-land-of-startups-tanlovini-boshlaydi-2026",
+    "slug": "it-park-5-million-dollarlik-land-of-startups-tanlovini-boshlaydi-2026",
+    "title": "IT Park besh million dollarlik tanlovni boshlaydi",
+    "kicker": "TEXNOLOGIYA VA BIZNES",
+    "meta_title": "IT park besh million dollarlik tanlovni boshlaydi — AiNoma",
+    "meta_description": "IT Park Uzbekistan xorijiy startaplar uchun besh million dollarlik yirik xalqaro tanlovni ishga tushirmoqda.",
+    "category": "Biznes",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-02",
+    "source_date": "2026-12-02",
+    "source_published_date": "2026-12-02",
+    "date": "2026-12-02",
+    "publish_date": "2026-12-02",
+    "ainoma_published_date": "2026-12-02",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "IT Park Uzbekistan xorijiy startaplar uchun besh million dollarlik yirik xalqaro tanlovni ishga tushirmoqda.",
+    "img": "assets/aema_energy_substation.jpg",
+    "imgAlt": "IT Park besh million dollarlik tanlovni boshlaydi",
+    "qisqacha": [
+      "Umumiy sovrin jamg'armasi 5 million AQSh dollarini tashkil etadi.",
+      "25 ta g'olib jamoaning har biri 200 ming dollargacha venchur mablag' olish imkoniyatiga ega bo'ladi.",
+      "Tanlov sun'iy intellekt, fintex, sog'liqni saqlash, kreativ va sanoat B2B yo'nalishlarini qamrab oladi."
+    ],
+    "primary_source": {
+      "name": "Dunyo AA",
+      "title": "IT Park 5 million dollarlik Land of Startups tanlovini boshlaydi",
+      "url": "https://dunyo.info/mir-ob-uzbekistane/it-park-uzbekistan-zapuskaet-konkurs-land-of-startups-s-fondom-5-millionov",
+      "date": "2026-12-02",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun'iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-02",
+    "body": "<h2>Nima bo‘ldi?</h2><p>IT Park Uzbekistan 2027-yil aprel oyidan xorijiy startap asoschilari uchun yillik 'Land of Startups' xalqaro tanlovini yo'lga qo'ymoqda. Ushbu tashabbus doirasida umumiy sovrin jamg'armasi 5 million AQSh dollarini tashkil etib, 25 ta g'olib jamoaning har biri 200 ming dollargacha venchur mablag' olish imkoniyatiga ega bo'ladi. Tanlov sun'iy intellekt, fintex, sog'liqni saqlash, kreativ va sanoat B2B yo'nalishlarini qamrab oladi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Mazkur xalqaro tanlov mamlakatimizning texnologik salohiyatini oshirishga xizmat qiladi. StartupBlink 2026 reytingida O'zbekiston 19 pog'onaga ko'tarilib 79-o'ringa chiqqani ham bu boradagi ijobiy o'zgarishlarni ko'rsatadi. Siz uchun bu kabi tashabbuslar xalqaro tajriba orttirish va xorijiy investitsiyalarni jalb qilishda muhim qadamdir.</p><h2>O‘zbekiston bozori uchun xulosa</h2><p>Taqdim etilayotgan venchur mablag'lari mahalliy va xorijiy startaplar uchun yangi imkoniyatlar ochadi. Siz o'z biznesingizni rivojlantirishda ushbu tanlov imkoniyatlaridan unumli foydalanib, loyihalaringizni xalqaro darajaga olib chiqishingiz mumkin.</p>",
+    "contentHtml": "<h2>Nima bo‘ldi?</h2><p>IT Park Uzbekistan 2027-yil aprel oyidan xorijiy startap asoschilari uchun yillik 'Land of Startups' xalqaro tanlovini yo'lga qo'ymoqda. Ushbu tashabbus doirasida umumiy sovrin jamg'armasi 5 million AQSh dollarini tashkil etib, 25 ta g'olib jamoaning har biri 200 ming dollargacha venchur mablag' olish imkoniyatiga ega bo'ladi. Tanlov sun'iy intellekt, fintex, sog'liqni saqlash, kreativ va sanoat B2B yo'nalishlarini qamrab oladi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Mazkur xalqaro tanlov mamlakatimizning texnologik salohiyatini oshirishga xizmat qiladi. StartupBlink 2026 reytingida O'zbekiston 19 pog'onaga ko'tarilib 79-o'ringa chiqqani ham bu boradagi ijobiy o'zgarishlarni ko'rsatadi. Siz uchun bu kabi tashabbuslar xalqaro tajriba orttirish va xorijiy investitsiyalarni jalb qilishda muhim qadamdir.</p><h2>O‘zbekiston bozori uchun xulosa</h2><p>Taqdim etilayotgan venchur mablag'lari mahalliy va xorijiy startaplar uchun yangi imkoniyatlar ochadi. Siz o'z biznesingizni rivojlantirishda ushbu tanlov imkoniyatlaridan unumli foydalanib, loyihalaringizni xalqaro darajaga olib chiqishingiz mumkin.</p>"
+  },
+  "amazon-1-trillion-parametrli-ergo-modelini-chiqardi-2026": {
+    "id": "amazon-1-trillion-parametrli-ergo-modelini-chiqardi-2026",
+    "slug": "amazon-1-trillion-parametrli-ergo-modelini-chiqardi-2026",
+    "title": "Amazon 1.1 trillion parametrli Ergo modelini taqdim etdi",
+    "kicker": "TEXNOLOGIYA VA SUN'IY INTELLEKT",
+    "meta_title": "Amazon 1.1 trillion parametrli ergo modelini taqdim etdi — AiNoma",
+    "meta_description": "Amazon dasturlash va avtonom agentlar uchun mo'ljallangan ilk yirik open-weight Ergo sun'iy intellekt modelini ishga tushirdi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-01",
+    "source_date": "2026-12-01",
+    "source_published_date": "2026-12-01",
+    "date": "2026-12-02",
+    "publish_date": "2026-12-02",
+    "ainoma_published_date": "2026-12-02",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Amazon dasturlash va avtonom agentlar uchun mo'ljallangan ilk yirik open-weight Ergo sun'iy intellekt modelini ishga tushirdi.",
+    "img": "assets/editorial_amazon-1-trillion-parametrli-ergo-modelini-chiqardi-2026.jpg",
+    "imgAlt": "Amazon 1.1 trillion parametrli Ergo modelini taqdim etdi",
+    "qisqacha": [
+      "Amazon MoE arxitekturasiga ega 1.1 trillion parametrli Ergo modelini e'lon qildi.",
+      "Model har bir token uchun 55 milliard faol parametrdan foydalanib, 1 million tokenlik kontekst oynasini qo'llab-quvvatlaydi.",
+      "AWS Trainium3 chiplarida soniyasiga 400+ token tezlikda ishlaydi va Hugging Face'da ochiq holda joylashtirildi."
+    ],
+    "primary_source": {
+      "name": "Amazon News",
+      "title": "Amazon 1.1 trillion parametrli Ergo open-weight AI modelini chiqardi",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "date": "2026-12-01",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun'iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-02",
+    "body": "<h2>Nima bo‘ldi?</h2><p>Amazon kompaniyasi dasturlash va avtonom agentlar uchun mo'ljallangan ilk yirik open-weight turkumidagi Amazon Ergo sun'iy intellekt modelini muvaffaqiyatli taqdim etdi. Mazkur yangi ishlanma MoE (Mixture-of-Experts) arxitekturasiga tayanadi hamda jami 1.1 trillion parametrni o'z ichiga oladi. Tizim har bir token uchun 55 milliard faol parametrdan foydalangan holda yuqori samaradorlik ko'rsatadi va 1 million tokenlik keng kontekst oynasini qo'llab-quvvatlaydi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Dasturlash va avtonom tizimlarni avtomatlashtirish jarayonida ushbu model muhandislar uchun katta imkoniyatlar ochadi. Texnik ko'rsatkichlarga ko'ra, model AWS Trainium3 chiplarida soniyasiga 400 tondan ortiq (400+) token tezlikda ishlay oladi. Uning narxi 1 million token uchun $1/$3 atrofida belgilangan bo'lib, Trainium3SR Turbo rejimida ishlatilganda tezlikni 2200 tokengacha oshirish imkoniyati mavjud. Shuningdek, modelning Hugging Face'da ochiq e'lon qilingani mutaxassislarga uni bevosita o'z loyihalarida sinab ko'rish yo'lini ochib beradi.</p><h2>O‘zbekiston bozori uchun xulosa</h2><p>Siz o'z biznes jarayonlaringiz va dasturiy ta'minot mahsulotlarini rivojlantirishda ushbu ochiq kodli yirik modeldan foydalanish imkoniyatlarini ko'rib chiqishingiz mumkin. Amazon Ergo modeli avtonom agentlarni ishlab chiqish, murakkab kodlarni tahlil qilish hamda katta hajmli ma'lumotlar bilan ishlashda xarajatlarni optimallashtirishga yordam beradi. O'zbekiston IT hamjamiyati va biznes vakillari uchun bu kabi yuqori unumdor vositalardan foydalanish raqobatbardoshlikni oshirishda muhim qadam bo'lib xizmat qiladi.</p>",
+    "contentHtml": "<h2>Nima bo‘ldi?</h2><p>Amazon kompaniyasi dasturlash va avtonom agentlar uchun mo'ljallangan ilk yirik open-weight turkumidagi Amazon Ergo sun'iy intellekt modelini muvaffaqiyatli taqdim etdi. Mazkur yangi ishlanma MoE (Mixture-of-Experts) arxitekturasiga tayanadi hamda jami 1.1 trillion parametrni o'z ichiga oladi. Tizim har bir token uchun 55 milliard faol parametrdan foydalangan holda yuqori samaradorlik ko'rsatadi va 1 million tokenlik keng kontekst oynasini qo'llab-quvvatlaydi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Dasturlash va avtonom tizimlarni avtomatlashtirish jarayonida ushbu model muhandislar uchun katta imkoniyatlar ochadi. Texnik ko'rsatkichlarga ko'ra, model AWS Trainium3 chiplarida soniyasiga 400 tondan ortiq (400+) token tezlikda ishlay oladi. Uning narxi 1 million token uchun $1/$3 atrofida belgilangan bo'lib, Trainium3SR Turbo rejimida ishlatilganda tezlikni 2200 tokengacha oshirish imkoniyati mavjud. Shuningdek, modelning Hugging Face'da ochiq e'lon qilingani mutaxassislarga uni bevosita o'z loyihalarida sinab ko'rish yo'lini ochib beradi.</p><h2>O‘zbekiston bozori uchun xulosa</h2><p>Siz o'z biznes jarayonlaringiz va dasturiy ta'minot mahsulotlarini rivojlantirishda ushbu ochiq kodli yirik modeldan foydalanish imkoniyatlarini ko'rib chiqishingiz mumkin. Amazon Ergo modeli avtonom agentlarni ishlab chiqish, murakkab kodlarni tahlil qilish hamda katta hajmli ma'lumotlar bilan ishlashda xarajatlarni optimallashtirishga yordam beradi. O'zbekiston IT hamjamiyati va biznes vakillari uchun bu kabi yuqori unumdor vositalardan foydalanish raqobatbardoshlikni oshirishda muhim qadam bo'lib xizmat qiladi.</p>"
+  },
   "ozbekistonlik-rahbarlar-gonkongda-ai-oqishini-boshladi-2026": {
     "id": "ozbekistonlik-rahbarlar-gonkongda-ai-oqishini-boshladi-2026",
     "slug": "ozbekistonlik-rahbarlar-gonkongda-ai-oqishini-boshladi-2026",
