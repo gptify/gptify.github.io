@@ -62,7 +62,7 @@ window.AINOMA_ARTICLES = {
     "read_time": "4 daqiqalik mutolaa",
     "readTime": "4 daqiqalik mutolaa",
     "deck": "IT Park Uzbekistan xorijiy startaplar uchun besh million dollarlik yirik xalqaro tanlovni ishga tushirmoqda.",
-    "img": "assets/aema_energy_substation.jpg",
+    "img": "assets/editorial_it-park-5-million-dollarlik-land-of-startups-tanlovini-boshlaydi-2026.jpg",
     "imgAlt": "IT Park besh million dollarlik tanlovni boshlaydi",
     "qisqacha": [
       "Umumiy sovrin jamg'armasi 5 million AQSh dollarini tashkil etadi.",
