@@ -353,7 +353,10 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "O'zbekistonda sun'iy intellekt va IT loyihalari kengaytirilmoqda", u: "yangiliklar/prezident-it-va-suniy-intellekt-loyihalarini-kengaytiradi-2026/", k: "o'zbekistonda sun'iy intellekt va it loyihalari kengaytirilmoqda texnologiya o'zbekiston prezidenti rasmiy sayti mamlakatimizda raqamli texnologiyalar va sun'iy intellekt yo'nalishida ulkan investitsiyalar jalb qi" },
+  { t: "Google MedGemma 2 tibbiy sun'iy intellekt modellarini chiqardi", u: "yangiliklar/google-medgemma-2-tibbiy-ai-modellari-2026/", k: "google medgemma 2 tibbiy sun'iy intellekt modellarini chiqardi texnologiya google blog google gemma 4 arxitekturasiga asoslangan, oflayn rejimda ishlay oladigan va tibbiy vositalarni chaq" },
   { t: "Sun'iy intellekt inson farovonligiga qanday ta'sir qilmoqda?", u: "yangiliklar/anthropic-claude-foydalanuvchilari-farovonligini-tadqiq-qildi-2026/", k: "sun'iy intellekt inson farovonligiga qanday ta'sir qilmoqda? texnologiya anthropic research anthropic tadqiqotiga ko'ra, sun'iy intellektdan maqsadli foydalanish inson farovonligi va o'zini an" },
   { t: "IT Park besh million dollarlik tanlovni boshlaydi", u: "yangiliklar/it-park-5-million-dollarlik-land-of-startups-tanlovini-boshlaydi-2026/", k: "it park besh million dollarlik tanlovni boshlaydi biznes dunyo aa it park uzbekistan xorijiy startaplar uchun besh million dollarlik yirik xalqaro tanlovni ishga tush" },
   { t: "Amazon 1.1 trillion parametrli Ergo modelini taqdim etdi", u: "yangiliklar/amazon-1-trillion-parametrli-ergo-modelini-chiqardi-2026/", k: "amazon 1.1 trillion parametrli ergo modelini taqdim etdi texnologiya amazon news amazon dasturlash va avtonom agentlar uchun mo'ljallangan ilk yirik open-weight ergo sun'iy intellek" },

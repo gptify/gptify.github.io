@@ -3353,6 +3353,54 @@ Agar computer-use agentidan foydalanayotgan bo'lsangiz, uning sozlamalarini ochi
 
 ## Yangiliklar Arxivi
 
+### O'zbekistonda sun'iy intellekt va IT loyihalari kengaytirilmoqda
+- Manzil: https://ainoma.uz/yangiliklar/prezident-it-va-suniy-intellekt-loyihalarini-kengaytiradi-2026/
+- Sana: 2026-12-04 | Kategoriya: Texnologiya
+- Birlamchi manba: [O'zbekiston Prezidenti rasmiy sayti](https://president.uz/uz/lists/view/9913)
+- Qisqacha: Mamlakatimizda raqamli texnologiyalar va sun'iy intellekt yo'nalishida ulkan investitsiyalar jalb qilinib, soliq imtiyozlari hamda ta'lim tizimini tubdan yaxshilash choralari ko'rilmoqda.
+- Asosiy faktlar:
+  - Veon, Vision Invest va Yandex kompaniyalari 14 milliard dollarlik yangi loyihalarni taqdim etdi.
+  - 2030-yilga mo'ljallangan 300 ming ish o'rni marrasi muddatidan oldin bajarildi va yangi marralar belgilandi.
+  - Kelgusi o'quv yilidan 1-sinfdan boshlab uzluksiz sun'iy intellekt ta'limi yo'lga qo'yiladi.
+
+### Nima bo‘ldi?
+
+2026-yil 3-dekabr kuni Prezident Shavkat Mirziyoyev raqamli texnologiyalar va sun'iy intellekt sohasi investorlari hamda tadbirkorlari bilan muhim uchrashuv o'tkazdi. Mazkur tadbir davomida Veon, Vision Invest va Yandex kompaniyalari umumiy qiymati 14 milliard dollarlik yangi loyihalarni taqdim etdilar. Uchrashuvda umumiy maqsad sifatida 20 milliard dollar investitsiya jalb qilish, IT eksportini 5 milliard dollarga yetkazish va 1,5 million nafar yuqori daromadli IT ish o'rni ochish belgilandi. Shuningdek, 2030-yilga qo'yilgan 300 ming ish o'rni marrasi muddatidan oldin bajarilgani e'lon qilindi.
+
+### Mutaxassislar va biznes uchun ahamiyati
+
+Sohani yanada rivojlantirish maqsadida keng ko'lamli imtiyozlar joriy etilmoqda. Xususan, olis hududlardagi IT Park rezidentlari barcha soliqlardan ozod etiladi, poytaxt va viloyat markazlarida esa imtiyozlar ko'proq eksportga yo'naltiriladi. Robototexnika, avtonom tizimlar va mexatronika sohalarida sun'iy intellekt bo'yicha soliq hamda bojxona imtiyozlari 2040-yilgacha uzaytirilib, 6 oylik bepul superkompyuter quvvati taqdim etiladi. IT Park xizmatlarida sun'iy intellekt ulushini 7 foizdan 50 foizga oshirish va Nukus shahrida 1 GVt quvvatli Data Park qurish rejalashtirilgan. Bundan tashqari, ilk bor O'zbekistonning 4 ta yosh startapi Y Combinator dasturiga qabul qilingani va IT vizasi muddati 3 yildan 5 yilgacha uzaytirilgani ta'kidlandi.
+
+### O‘zbekiston bozori uchun xulosa
+
+Ta'lim yo'nalishida ham muhim o'zgarishlar amalga oshirilmoqda. Kelgusi o'quv yilidan boshlab 1-sinfdan e'tiboran 'maktab - texnikum - oliygoh' zanjirida uzluksiz sun'iy intellekt ta'limini yo'lga qo'yish rejalashtirilgan bo'lib, sertifikatli IT o'qituvchilariga 50 foiz ustama beriladi. Siz uchun bu o'zgarishlar mamlakatimizda yuqori malakali mutaxassislar va xalqaro darajadagi biznes muhiti jadal shakllanayotganini anglatadi.
+
+### Google MedGemma 2 tibbiy sun'iy intellekt modellarini chiqardi
+- Manzil: https://ainoma.uz/yangiliklar/google-medgemma-2-tibbiy-ai-modellari-2026/
+- Sana: 2026-12-04 | Kategoriya: Texnologiya
+- Birlamchi manba: [Google Blog](https://blog.google/innovation-and-ai/technology/health/medgemma-2/)
+- Qisqacha: Google Gemma 4 arxitekturasiga asoslangan, oflayn rejimda ishlay oladigan va tibbiy vositalarni chaqirish imkoniyatiga ega MedGemma 2 ochiq AI modellarini taqdim etdi.
+- Asosiy faktlar:
+  - MedGemma 2 to'plami 26B MoE hamda mobil qurilmalarda oflayn ishlovchi E4B variantlaridan iborat.
+  - Modellar FHIR/SQL tibbiy yozuvlarini so'rash va Python yordamida klinik hisob-kitoblarni bajarish qobiliyatiga ega.
+  - Yangi texnologiya Hugging Face, Ollama, llama.cpp va Google Cloud kabi yetakchi platformalarda taqdim etildi.
+
+### Nima bo‘ldi?
+
+2026-yil 3-dekabr kuni Google kompaniyasi sog'liqni saqlash sohasi uchun mo'ljallangan Gemma 4 arxitekturasiga asoslangan yangi MedGemma 2 ochiq vaznli (open-weight) sun'iy intellekt modellar to'plamini e'lon qildi. Ushbu turkum ikki xil variantda ishlab chiqilgan: serverlar va xususiy bulutli tizimlar uchun mo'ljallangan MedGemma 2 26B MoE hamda mobil va chekka (edge) qurilmalarda to'liq internetsiz, oflayn rejimda ishlay oladigan ixcham MedGemma 2 E4B modeli.
+
+### Mutaxassislar va biznes uchun ahamiyati
+
+Yangi avlod modellar shunchaki oddiy savol-javob rejimi bilan cheklanib qolmaydi. Ular tibbiy vositalarni chaqirish (tool calling) imkoniyatiga ega bo'lib, FHIR/SQL formatidagi tibbiy yozuvlarni so'rashi, Python dasturlash tili yordamida murakkab klinik hisob-kitoblarni amalga oshirishi hamda shifoxona protokollaridan aniq iqtiboslar keltirishi mumkin. MedGemma 2 26B MoE varianti har bir tokenda atigi ~4 milliard faol parametrdan foydalanib, yuqori resurs samaradorligini ta'minlaydi.
+
+Dasturchilar hamda muhandislar ushbu modellarni Hugging Face, LiteRT-LM, llama.cpp, Ollama, Unsloth, MLX va Google Cloud platformalari orqali o'z tizimlariga integratsiya qilishlari mumkin.
+
+### O‘zbekiston bozori uchun xulosa
+
+Muhandislar hamda mahalliy tibbiyot IT-tizimlari dasturchilari uchun MedGemma 2 alohida ahamiyatga ega. Modellarning ochiq vaznli formatda taqdim etilishi va hatto mobil qurilmalarda internetsiz ishlay olishi shifoxonalar hamda diagnostika markazlari uchun xususiy va xavfsiz yechimlarni yo'lga qo'yish imkonini beradi.
+
+Tanzaniyadagi Jacaranda Health hamda Nyu-Dehlidagi AIIMS shifoxonalarining amaliy tajribasi ko'rsatganidek, ushbu texnologiya resurslari cheklangan hududlarda ham zamonaviy tibbiy AI infratuzilmasini barpo etishda yordam beradi. Siz ham o'z klinik loyihalaringizda ushbu ochiq AI modellaridan foydalanib, ma'lumotlar xavfsizligini saqlagan holda samaradorlikni oshirishingiz mumkin.
+
 ### Sun'iy intellekt inson farovonligiga qanday ta'sir qilmoqda?
 - Manzil: https://ainoma.uz/yangiliklar/anthropic-claude-foydalanuvchilari-farovonligini-tadqiq-qildi-2026/
 - Sana: 2026-12-03 | Kategoriya: Texnologiya
