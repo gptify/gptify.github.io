@@ -354,7 +354,11 @@ const searchIndex = [
 
 
 
+
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "O'zbekistonda qishloq xo'jaligi sun'iy intellekt bilan kengaymoqda", u: "yangiliklar/agrobanks-digital-and-ai-agriculture-projects-review-2026/", k: "o'zbekistonda qishloq xo'jaligi sun'iy intellekt bilan kengaymoqda texnologiya uzdaily.uz prezident shavkat mirziyoyev agrobankda qishloq xo'jaligini raqamlashtirish, kosmik monitoring va su" },
+  { t: "Sun'iy intellekt kriptografik tizimlardagi zaifliklarni aniqladi", u: "yangiliklar/suniy-intellekt-kriptografik-zaifliklarni-aniqladi-2026/", k: "sun'iy intellekt kriptografik tizimlardagi zaifliklarni aniqladi texnologiya anthropic openai va anthropic ilg‘or sun’iy intellekt modellari yordamida internet xavfsizligini ta’minlovchi " },
   { t: "O'zbekistonda sun'iy intellekt va IT loyihalari kengaytirilmoqda", u: "yangiliklar/prezident-it-va-suniy-intellekt-loyihalarini-kengaytiradi-2026/", k: "o'zbekistonda sun'iy intellekt va it loyihalari kengaytirilmoqda texnologiya o'zbekiston prezidenti rasmiy sayti mamlakatimizda raqamli texnologiyalar va sun'iy intellekt yo'nalishida ulkan investitsiyalar jalb qi" },
   { t: "Google MedGemma 2 tibbiy sun'iy intellekt modellarini chiqardi", u: "yangiliklar/google-medgemma-2-tibbiy-ai-modellari-2026/", k: "google medgemma 2 tibbiy sun'iy intellekt modellarini chiqardi texnologiya google blog google gemma 4 arxitekturasiga asoslangan, oflayn rejimda ishlay oladigan va tibbiy vositalarni chaq" },
   { t: "Sun'iy intellekt inson farovonligiga qanday ta'sir qilmoqda?", u: "yangiliklar/anthropic-claude-foydalanuvchilari-farovonligini-tadqiq-qildi-2026/", k: "sun'iy intellekt inson farovonligiga qanday ta'sir qilmoqda? texnologiya anthropic research anthropic tadqiqotiga ko'ra, sun'iy intellektdan maqsadli foydalanish inson farovonligi va o'zini an" },

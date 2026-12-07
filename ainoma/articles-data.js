@@ -1,6 +1,108 @@
 // AiNoma Central Content Database
 // Managed atomically by src.ainoma_autopilot.store
 window.AINOMA_ARTICLES = {
+  "agrobanks-digital-and-ai-agriculture-projects-review-2026": {
+    "id": "agrobanks-digital-and-ai-agriculture-projects-review-2026",
+    "slug": "agrobanks-digital-and-ai-agriculture-projects-review-2026",
+    "title": "O'zbekistonda qishloq xo'jaligi sun'iy intellekt bilan kengaymoqda",
+    "kicker": "TEXNOLOGIYA VA SUN'IY INTELLEKT",
+    "meta_title": "O'zbekistonda qishloq xo'jaligi sun'iy intellekt bilan kengaymoqda — AiNoma",
+    "meta_description": "Prezident Shavkat Mirziyoyev Agrobankda qishloq xo'jaligini raqamlashtirish, kosmik monitoring va sun'iy intellekt yo'nalishidagi loyihalar taqdimoti bilan tanishdi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-07",
+    "source_date": "2026-12-07",
+    "source_published_date": "2026-12-07",
+    "date": "2026-12-07",
+    "publish_date": "2026-12-07",
+    "ainoma_published_date": "2026-12-07",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Prezident Shavkat Mirziyoyev Agrobankda qishloq xo'jaligini raqamlashtirish, kosmik monitoring va sun'iy intellekt yo'nalishidagi loyihalar taqdimoti bilan tanishdi.",
+    "img": "assets/editorial_agrobanks-digital-and-ai-agriculture-projects-review-2026.jpg",
+    "imgAlt": "O'zbekistonda qishloq xo'jaligi sun'iy intellekt bilan kengaymoqda",
+    "qisqacha": [
+      "Kosmik monitoring orqali 1,9 million gektar paxta va g'alla maydoni kuzatilmoqda",
+      "Agrobank huzurida sun'iy intellekt bo'yicha loyiha ofisi va Agro Ventures venchur kompaniyasi ish boshladi",
+      "AQShning Plug and Play kompaniyasi bilan hamkorlikda akseleratsiya dasturining birinchi bosqichiga 16 ta startap tanlab olindi"
+    ],
+    "primary_source": {
+      "name": "UzDaily.uz",
+      "title": "Mirziyoyev reviews Agrobank's digital and AI agriculture projects",
+      "url": "https://www.uzdaily.uz/en/mirziyoyev-reviews-agrobanks-digital-and-ai-agriculture-projects/",
+      "date": "2026-12-07",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [
+      {
+        "name": "Spot.uz",
+        "title": "Hokimliklar qishloq xo'jaligini kosmosdan kuzatish uchun O‘zbekkosmos bilan shartnoma tuzadi",
+        "url": "https://www.spot.uz/oz/2026/12/07/uzbekcosmos/",
+        "date": "2026-12-07",
+        "badge": "IKKILAMCHI MANBA"
+      }
+    ],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun'iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-07",
+    "body": "<h2>Nima bo‘ldi?</h2><p>2026-yil 7-dekabr kuni Prezident Shavkat Mirziyoyev Toshkentdagi Agrobank bosh ofisiga tashrif buyurib, qishloq xo'jaligini moliyalashtirish, raqamlashtirish va sun'iy intellekt loyihalari bilan tanishdi. Bank huzuridagi Qishloq xo'jaligi kuzatuv va tahlil markazining yagona raqamli platformasida kosmik tasvirlar, agrometeorologik stansiyalar ma'lumotlari, tuproq tahlili natijalari, yer kadastri va qishloq xo'jaligi texnikasi haqidagi ma'lumotlar birlashtirildi. Hozirgi kunda kosmik monitoring orqali 1,9 million gektar paxta va g'alla maydoni kuzatib borilmoqda.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Davlat rahbari tizim qamrovini yanada kengaytirish maqsadida hokimliklarga O'zbekkosmos agentligi bilan shartnoma tuzishni, Agrobank'ka esa viloyat bo'linmalarida situatsion markazlar ochishni topshirdi. Shuningdek, bankda sun'iy intellekt bo'yicha loyiha ofisi ish boshlagan bo'lib, agrar startaplarni moliyalashtiruvchi Agro Ventures venchur kompaniyasi faoliyati yo'lga qo'yildi. AQShning Plug and Play kompaniyasi bilan hamkorlikdagi akseleratsiya dasturining birinchi bosqichiga 16 ta istiqbolli startap saralab olindi.</p><h2>O‘zbekiston bozori uchun xulosa</h2><p>Siz uchun bu o'zgarishlar agrar sektorda innovatsion yechimlarni joriy etish, kosmik ma'lumotlar va sun'iy intellekt asosida aniq tahlillarga tayanib qaror qabul qilish uchun ulkan imkoniyatlar ochishini anglatadi. Agrobank tomonidan boshlangan mazkur tashabbuslar mamlakatimiz biznes va texnologiya hamjamiyati uchun yangi bosqichni boshlab beradi.</p>",
+    "contentHtml": "<h2>Nima bo‘ldi?</h2><p>2026-yil 7-dekabr kuni Prezident Shavkat Mirziyoyev Toshkentdagi Agrobank bosh ofisiga tashrif buyurib, qishloq xo'jaligini moliyalashtirish, raqamlashtirish va sun'iy intellekt loyihalari bilan tanishdi. Bank huzuridagi Qishloq xo'jaligi kuzatuv va tahlil markazining yagona raqamli platformasida kosmik tasvirlar, agrometeorologik stansiyalar ma'lumotlari, tuproq tahlili natijalari, yer kadastri va qishloq xo'jaligi texnikasi haqidagi ma'lumotlar birlashtirildi. Hozirgi kunda kosmik monitoring orqali 1,9 million gektar paxta va g'alla maydoni kuzatib borilmoqda.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Davlat rahbari tizim qamrovini yanada kengaytirish maqsadida hokimliklarga O'zbekkosmos agentligi bilan shartnoma tuzishni, Agrobank'ka esa viloyat bo'linmalarida situatsion markazlar ochishni topshirdi. Shuningdek, bankda sun'iy intellekt bo'yicha loyiha ofisi ish boshlagan bo'lib, agrar startaplarni moliyalashtiruvchi Agro Ventures venchur kompaniyasi faoliyati yo'lga qo'yildi. AQShning Plug and Play kompaniyasi bilan hamkorlikdagi akseleratsiya dasturining birinchi bosqichiga 16 ta istiqbolli startap saralab olindi.</p><h2>O‘zbekiston bozori uchun xulosa</h2><p>Siz uchun bu o'zgarishlar agrar sektorda innovatsion yechimlarni joriy etish, kosmik ma'lumotlar va sun'iy intellekt asosida aniq tahlillarga tayanib qaror qabul qilish uchun ulkan imkoniyatlar ochishini anglatadi. Agrobank tomonidan boshlangan mazkur tashabbuslar mamlakatimiz biznes va texnologiya hamjamiyati uchun yangi bosqichni boshlab beradi.</p>"
+  },
+  "suniy-intellekt-kriptografik-zaifliklarni-aniqladi-2026": {
+    "id": "suniy-intellekt-kriptografik-zaifliklarni-aniqladi-2026",
+    "slug": "suniy-intellekt-kriptografik-zaifliklarni-aniqladi-2026",
+    "title": "Sun'iy intellekt kriptografik tizimlardagi zaifliklarni aniqladi",
+    "kicker": "TEXNOLOGIYA VA SUN'IY INTELLEKT",
+    "meta_title": "Sun'iy intellekt kriptografik tizimlardagi zaifliklarni aniqladi — AiNoma",
+    "meta_description": "OpenAI va Anthropic ilg‘or sun’iy intellekt modellari yordamida internet xavfsizligini ta’minlovchi kriptografik tizimlardagi fundamental matematik kamchiliklarni aniqladi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-05",
+    "source_date": "2026-12-05",
+    "source_published_date": "2026-12-05",
+    "date": "2026-12-07",
+    "publish_date": "2026-12-07",
+    "ainoma_published_date": "2026-12-07",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "OpenAI va Anthropic ilg‘or sun’iy intellekt modellari yordamida internet xavfsizligini ta’minlovchi kriptografik tizimlardagi fundamental matematik kamchiliklarni aniqladi.",
+    "img": "assets/editorial_suniy-intellekt-kriptografik-zaifliklarni-aniqladi-2026.jpg",
+    "imgAlt": "Sun'iy intellekt kriptografik tizimlardagi zaifliklarni aniqladi",
+    "qisqacha": [
+      "Sun'iy intellekt modellari kriptografik tizimlarning asosiy matematik tuzilmalarida yashirin zaifliklarni topdi.",
+      "Aniqlangan kamchiliklar NIST tomonidan tasdiqlangan post-kvant standartlariga ta'sir ko'rsatmaydi.",
+      "Kompaniyalar o'z ichki tizimlarini 2027-yilning birinchi yarmiga qadar post-kvant kriptografiyasiga o'tkazishni rejalashtirmoqda."
+    ],
+    "primary_source": {
+      "name": "Anthropic",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "date": "2026-12-05",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [
+      {
+        "name": "OpenAI",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "date": "2026-12-05",
+        "badge": "RASMIY HAMKOR MANBA"
+      }
+    ],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun'iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-07",
+    "body": "<h2>Nima bo‘ldi?</h2><p>2026-yil 5-dekabr kuni OpenAI va Anthropic kompaniyalari sun’iy intellekt sohasida muhim kashfiyotni e’lon qildi. Kompaniyalar o‘zlarining yangi, ommaga taqdim etilmagan modellarini sinovdan o‘tkazish jarayonida internet xavfsizligining poydevori hisoblangan kriptografik tizimlarda matematik zaifliklarni aniqlashdi. Ushbu kamchiliklar tizimlarning asosiy matematik mantiqida uzoq vaqtdan beri mavjud bo‘lgan, ularni esa tadqiqotchilar ilg‘or sun’iy intellekt modellarini sinovdan o‘tkazish jarayonida alohida-alohida aniqlashdi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Ushbu topilmalar jamoatchilik uchun zudlik bilan xavf tug‘dirmaydi va AQSH Milliy standartlar va texnologiyalar institutining (NIST) post-kvant standartlariga ta’sir qilmaydi. Shunga qaramay, kompaniyalar xavfsizlik choralarini kuchaytirib, o‘z ichki infratuzilmalarini post-kvant kriptografiyasiga o‘tkazish jarayonini tezlashtirmoqda. 2027-yilning birinchi yarmiga qadar barcha muhim tizimlarni yangi xavfsizlik standartlariga o‘tkazish belgilangan. Bu biznes rahbarlari uchun o‘z kiberxavfsizlik strategiyalarini qayta ko‘rib chiqish va kelajakdagi tahdidlarga tayyor turish zarurligini anglatadi.</p><h2>O‘zbekiston bozori uchun xulosa</h2><p>O‘zbekistonlik IT mutaxassislari va biznes vakillari uchun ushbu voqea raqamli xavfsizlikka bo‘lgan yondashuvni o‘zgartirish uchun signaldir. Global texnologiya gigantlari xavfsizlik tizimlarini yangilashga kirishgan bir paytda, mahalliy kompaniyalar ham o‘z tizimlarida foydalanilayotgan kriptografik yechimlarni tahlil qilib, post-kvant davriga o‘tish bo‘yicha xalqaro tavsiyalarni kuzatib borishlari maqsadga muvofiqdir.</p>",
+    "contentHtml": "<h2>Nima bo‘ldi?</h2><p>2026-yil 5-dekabr kuni OpenAI va Anthropic kompaniyalari sun’iy intellekt sohasida muhim kashfiyotni e’lon qildi. Kompaniyalar o‘zlarining yangi, ommaga taqdim etilmagan modellarini sinovdan o‘tkazish jarayonida internet xavfsizligining poydevori hisoblangan kriptografik tizimlarda matematik zaifliklarni aniqlashdi. Ushbu kamchiliklar tizimlarning asosiy matematik mantiqida uzoq vaqtdan beri mavjud bo‘lgan, ularni esa tadqiqotchilar ilg‘or sun’iy intellekt modellarini sinovdan o‘tkazish jarayonida alohida-alohida aniqlashdi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Ushbu topilmalar jamoatchilik uchun zudlik bilan xavf tug‘dirmaydi va AQSH Milliy standartlar va texnologiyalar institutining (NIST) post-kvant standartlariga ta’sir qilmaydi. Shunga qaramay, kompaniyalar xavfsizlik choralarini kuchaytirib, o‘z ichki infratuzilmalarini post-kvant kriptografiyasiga o‘tkazish jarayonini tezlashtirmoqda. 2027-yilning birinchi yarmiga qadar barcha muhim tizimlarni yangi xavfsizlik standartlariga o‘tkazish belgilangan. Bu biznes rahbarlari uchun o‘z kiberxavfsizlik strategiyalarini qayta ko‘rib chiqish va kelajakdagi tahdidlarga tayyor turish zarurligini anglatadi.</p><h2>O‘zbekiston bozori uchun xulosa</h2><p>O‘zbekistonlik IT mutaxassislari va biznes vakillari uchun ushbu voqea raqamli xavfsizlikka bo‘lgan yondashuvni o‘zgartirish uchun signaldir. Global texnologiya gigantlari xavfsizlik tizimlarini yangilashga kirishgan bir paytda, mahalliy kompaniyalar ham o‘z tizimlarida foydalanilayotgan kriptografik yechimlarni tahlil qilib, post-kvant davriga o‘tish bo‘yicha xalqaro tavsiyalarni kuzatib borishlari maqsadga muvofiqdir.</p>"
+  },
   "prezident-it-va-suniy-intellekt-loyihalarini-kengaytiradi-2026": {
     "id": "prezident-it-va-suniy-intellekt-loyihalarini-kengaytiradi-2026",
     "slug": "prezident-it-va-suniy-intellekt-loyihalarini-kengaytiradi-2026",
