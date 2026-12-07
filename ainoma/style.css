@@ -601,7 +601,7 @@ section {
 }
 .btn-tg-large {
   background: #ffffff;
-  color: #0284c7;
+  color: #0369a1;
   font-weight: 800;
   font-size: 15px;
   padding: 14px 26px;
@@ -1807,7 +1807,7 @@ body.nav-open {
   .mobile-bottom-bar a.active,
   .mobile-bottom-bar button:hover,
   .mobile-bottom-bar button.active {
-    color: var(--green);
+    color: var(--green-ink);
     font-weight: 700;
   }
 
@@ -2909,7 +2909,7 @@ body.nav-open {
   color: var(--ink);
 }
 .ainoma-email-footer button[type="submit"] {
-  background: var(--green);
+  background: var(--green-ink);
   color: #ffffff;
 }
 .ainoma-email-status {
