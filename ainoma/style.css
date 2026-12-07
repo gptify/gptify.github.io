@@ -242,32 +242,6 @@ header {
 .hero-card:hover .hero-card-thumb img {
   transform: scale(1.03);
 }
-.hero-card-badge {
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  background: rgba(255, 255, 255, 0.92);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  color: var(--green);
-  font-size: 12px;
-  font-weight: 800;
-  padding: 3px 9px;
-  border-radius: 99px;
-  border: 1px solid rgba(5, 150, 105, 0.25);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-  text-transform: uppercase;
-  letter-spacing: .06em;
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  z-index: 2;
-}
-[data-theme="dark"] .hero-card-badge {
-  background: rgba(18, 26, 23, 0.88);
-  border-color: rgba(52, 211, 153, 0.3);
-  color: #34d399;
-}
 .hero-content {
   position: relative;
   padding: 0 2px 2px;
@@ -1098,7 +1072,6 @@ footer {
   .lead { font-size: 15px; margin-bottom: 20px; }
   .hero-card { height: auto; border-radius: 14px; padding: 14px; }
   .hero-card-thumb { height: 160px; margin-bottom: 12px; }
-  .hero-card-badge { font-size: 12px; padding: 3px 8px; max-width: calc(100% - 20px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .hero-content { padding: 0 2px 2px; }
   .hero-content h2 { font-size: 18px; line-height: 1.3; }
   .hero-content p { font-size: 13px; line-height: 1.5; margin-bottom: 12px; }
