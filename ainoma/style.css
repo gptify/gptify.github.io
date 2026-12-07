@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap');
-
 :root {
   --bg: #ffffff;
   --surface: #ffffff;
@@ -8,9 +6,10 @@
   --muted: #334155;
   --line: #e2e8f0;
   --green: #059669;
+  --green-ink: #047857;
   --green-light: #ecfdf5;
-  --tg: #059669;
-  --tg-hover: #047857;
+  --tg: #047857;
+  --tg-hover: #065f46;
   --deep: #064e3b;
   --shadow: 0 16px 45px rgba(15, 23, 42, 0.08);
 }
@@ -181,11 +180,11 @@ header {
 }
 .btn:hover { background: var(--soft); }
 .btn.primary {
-  background: var(--green);
-  border-color: var(--green);
+  background: var(--green-ink);
+  border-color: var(--green-ink);
   color: white;
 }
-.btn.primary:hover { background: #047857; }
+.btn.primary:hover { background: var(--deep); }
 .btn.telegram {
   background: var(--tg);
   border-color: var(--tg);
@@ -308,7 +307,7 @@ header {
   gap: 6px;
   font-size: 13px;
   font-weight: 700;
-  color: var(--green);
+  color: var(--green-ink);
   transition: transform .2s ease;
 }
 .hero-card:hover .hero-read-more {
@@ -388,7 +387,7 @@ section {
   min-height: 44px;
   font-size: 13px;
   font-weight: 600;
-  color: var(--green);
+  color: var(--green-ink);
   white-space: nowrap;
 }
 .more:hover { text-decoration: underline; }
@@ -1958,7 +1957,7 @@ body.nav-open {
 }
 .trending-label {
   font-weight: 700;
-  color: var(--green);
+  color: var(--green-ink);
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -2053,7 +2052,7 @@ body.nav-open {
 }
 .sidebar-more {
   font-size: 12px;
-  color: var(--green);
+  color: var(--green-ink);
   text-decoration: none;
   font-weight: 600;
 }
@@ -2085,7 +2084,7 @@ body.nav-open {
   gap: 8px;
 }
 .wire-tag {
-  color: var(--green);
+  color: var(--green-ink);
   font-weight: 600;
   font-size: 12px;
 }
