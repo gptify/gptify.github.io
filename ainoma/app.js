@@ -362,6 +362,7 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
   { t: "Oʻzbekistonda qishloq xoʻjaligi sun’iy intellekt bilan kengaymoqda", u: "yangiliklar/agrobanks-digital-and-ai-agriculture-projects-review-2026/", k: "oʻzbekistonda qishloq xoʻjaligi sun’iy intellekt bilan kengaymoqda texnologiya uzdaily.uz prezident shavkat mirziyoyev agrobankda qishloq xoʻjaligini raqamlashtirish, kosmik monitoring va su" },
   { t: "Sun’iy intellekt kriptografik tizimlardagi zaifliklarni aniqladi", u: "yangiliklar/suniy-intellekt-kriptografik-zaifliklarni-aniqladi-2026/", k: "sun’iy intellekt kriptografik tizimlardagi zaifliklarni aniqladi texnologiya anthropic openai va anthropic ilgʻor sun’iy intellekt modellari yordamida internet xavfsizligini ta’minlovchi " },

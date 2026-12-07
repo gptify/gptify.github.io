@@ -63,10 +63,21 @@
       .mobile-bottom-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:80;background:var(--surface);border-top:1px solid var(--line);justify-content:space-around;padding:6px 4px}
       .mobile-bottom-bar a,.mobile-bottom-bar button{display:flex;flex-direction:column;align-items:center;gap:2px;background:none;border:0;color:var(--muted);font-size:11px;min-width:56px}
       .mobile-bottom-bar svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2}
+      .section-head{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-bottom:16px}
+      .section-title{font-size:26px;font-weight:800;margin:0;line-height:1.25}
+      .more{display:inline-flex;align-items:center;min-height:44px;font-size:13.5px;font-weight:600;color:var(--green-ink)}
+      .news-split-layout{display:grid;grid-template-columns:1fr}
+      .news-primary-col .cards-grid-2col{display:grid;grid-template-columns:1fr;gap:10px}
+      .news-primary-col .cards-grid-2col .card{display:grid;grid-template-columns:96px 1fr;grid-template-areas:"thumb meta" "thumb title";column-gap:12px;row-gap:4px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+      .news-primary-col .cards-grid-2col .card .thumb{grid-area:thumb;width:96px;height:68px;margin:0;border-radius:8px;overflow:hidden}
+      .news-primary-col .cards-grid-2col .card .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+      .news-primary-col .cards-grid-2col .card .card-meta{grid-area:meta;margin:0;font-size:12px;color:var(--muted)}
+      .news-primary-col .cards-grid-2col .card h3{grid-area:title;margin:0;font-size:14px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+      .news-primary-col .cards-grid-2col .card p{display:none}
     }
   </style>
-  <link rel="preload" as="style" href="style.css?v=1796644129" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="style.css?v=1796644129"></noscript>
+  <link rel="preload" as="style" href="style.css?v=1796644446" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="style.css?v=1796644446"></noscript>
   <link rel="canonical" href="https://ainoma.uz/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AiNoma">
@@ -186,7 +197,7 @@
       </a>
     </div>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <!-- Latest News Split Section (Kun.uz Style) -->
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <!-- Latest News Split Section (Kun.uz Style) -->
     <section class="news-main-section">
       <div class="news-split-layout">
         <div class="news-primary-col">
@@ -198,7 +209,7 @@
             <article class="card">
               <div class="thumb"><picture>
               <source srcset="assets/editorial_suniy-intellekt-kriptografik-zaifliklarni-aniqladi-2026-640.webp" type="image/webp">
-              <img src="assets/editorial_suniy-intellekt-kriptografik-zaifliklarni-aniqladi-2026.jpg" alt="Sun’iy intellekt kriptografik tizimlardagi zaifliklarni aniqladi" width="640" height="360" decoding="async">
+              <img src="assets/editorial_suniy-intellekt-kriptografik-zaifliklarni-aniqladi-2026.jpg" alt="Sun’iy intellekt kriptografik tizimlardagi zaifliklarni aniqladi" width="640" height="360" fetchpriority="low" decoding="async">
             </picture></div>
               <div class="card-meta">07.12.2026</div>
               <h3><a href="yangiliklar/suniy-intellekt-kriptografik-zaifliklarni-aniqladi-2026/">Sun’iy intellekt kriptografik tizimlardagi zaifliklarni aniqladi</a></h3>
@@ -207,7 +218,7 @@
             <article class="card">
               <div class="thumb"><picture>
               <source srcset="assets/editorial_prezident-it-va-suniy-intellekt-loyihalarini-kengaytiradi-2026-640.webp" type="image/webp">
-              <img src="assets/editorial_prezident-it-va-suniy-intellekt-loyihalarini-kengaytiradi-2026.jpg" alt="Oʻzbekistonda sun’iy intellekt va IT loyihalari kengaytirilmoqda" width="640" height="360" decoding="async">
+              <img src="assets/editorial_prezident-it-va-suniy-intellekt-loyihalarini-kengaytiradi-2026.jpg" alt="Oʻzbekistonda sun’iy intellekt va IT loyihalari kengaytirilmoqda" width="640" height="360" fetchpriority="low" decoding="async">
             </picture></div>
               <div class="card-meta">04.12.2026</div>
               <h3><a href="yangiliklar/prezident-it-va-suniy-intellekt-loyihalarini-kengaytiradi-2026/">Oʻzbekistonda sun’iy intellekt va IT loyihalari kengaytirilmoqda</a></h3>
@@ -216,7 +227,7 @@
             <article class="card">
               <div class="thumb"><picture>
               <source srcset="assets/editorial_google-medgemma-2-tibbiy-ai-modellari-2026-640.webp" type="image/webp">
-              <img src="assets/editorial_google-medgemma-2-tibbiy-ai-modellari-2026.jpg" alt="Google MedGemma 2 tibbiy sun’iy intellekt modellarini chiqardi" width="640" height="360" decoding="async">
+              <img src="assets/editorial_google-medgemma-2-tibbiy-ai-modellari-2026.jpg" alt="Google MedGemma 2 tibbiy sun’iy intellekt modellarini chiqardi" width="640" height="360" fetchpriority="low" decoding="async">
             </picture></div>
               <div class="card-meta">04.12.2026</div>
               <h3><a href="yangiliklar/google-medgemma-2-tibbiy-ai-modellari-2026/">Google MedGemma 2 tibbiy sun’iy intellekt modellarini chiqardi</a></h3>
@@ -225,7 +236,7 @@
             <article class="card">
               <div class="thumb"><picture>
               <source srcset="assets/editorial_anthropic-claude-foydalanuvchilari-farovonligini-tadqiq-qildi-2026-640.webp" type="image/webp">
-              <img src="assets/editorial_anthropic-claude-foydalanuvchilari-farovonligini-tadqiq-qildi-2026.jpg" alt="Sun’iy intellekt inson farovonligiga qanday ta’sir qilmoqda?" width="640" height="360" decoding="async">
+              <img src="assets/editorial_anthropic-claude-foydalanuvchilari-farovonligini-tadqiq-qildi-2026.jpg" alt="Sun’iy intellekt inson farovonligiga qanday ta’sir qilmoqda?" width="640" height="360" fetchpriority="low" decoding="async">
             </picture></div>
               <div class="card-meta">03.12.2026</div>
               <h3><a href="yangiliklar/anthropic-claude-foydalanuvchilari-farovonligini-tadqiq-qildi-2026/">Sun’iy intellekt inson farovonligiga qanday ta’sir qilmoqda?</a></h3>
@@ -559,6 +570,6 @@
     </button>
   </nav>
 
-  <script src="app.js?v=1796644129" defer></script>
+  <script src="app.js?v=1796644446" defer></script>
 </body>
 </html>
