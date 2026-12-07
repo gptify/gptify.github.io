@@ -2089,6 +2089,7 @@ body.nav-open {
   font-weight: 600;
   font-size: 12px;
 }
+.wire-item h3,
 .wire-item h4 {
   font-size: 13.5px;
   font-weight: 600;
@@ -2097,6 +2098,7 @@ body.nav-open {
   margin: 0;
   transition: color .15s ease;
 }
+.wire-item:hover h3,
 .wire-item:hover h4 {
   color: var(--green);
 }
@@ -2828,5 +2830,251 @@ body.nav-open {
 @media (min-width: 992px) {
   .guides-swipe .card:last-child:nth-child(odd) {
     grid-column: 1 / -1;
+  }
+}
+
+/* Partner badge in Muharrir tanlovi */
+.partner-pill {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: #e0e7ff;
+  color: #3730a3;
+  border: 1px solid #c7d2fe;
+}
+[data-theme="dark"] .partner-pill {
+  background: rgba(99, 102, 241, 0.18);
+  color: #c7d2fe;
+  border-color: rgba(129, 140, 248, 0.35);
+}
+
+/* Email Signup Forms (Community Banner & Footer) */
+.newsletter-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-end;
+}
+.newsletter-buttons-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.ainoma-email-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  max-width: 440px;
+}
+.ainoma-email-form input[type="email"] {
+  flex: 1 1 200px;
+  min-width: 0;
+  min-height: 44px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 14px;
+  outline: none;
+}
+.ainoma-email-form button[type="submit"] {
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: none;
+  background: #064e3b;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 13.5px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .15s ease;
+}
+.ainoma-email-form button[type="submit"]:hover {
+  background: #047857;
+}
+.ainoma-email-footer {
+  margin-top: 6px;
+}
+.ainoma-email-footer input[type="email"] {
+  border: 1px solid var(--line);
+  background: var(--soft);
+  color: var(--ink);
+}
+.ainoma-email-footer button[type="submit"] {
+  background: var(--green);
+  color: #ffffff;
+}
+.ainoma-email-status {
+  flex-basis: 100%;
+  font-size: 12.5px;
+  font-weight: 600;
+  min-height: 16px;
+}
+.ainoma-email-banner .ainoma-email-status {
+  color: #ecfdf5;
+}
+.ainoma-email-footer .ainoma-email-status {
+  color: var(--green);
+}
+
+/* Priority 1 Mobile Homepage Polish (<768px) */
+@media (max-width: 767px) {
+  .trending-bar {
+    padding: 4px 0;
+  }
+  .trending-tag {
+    min-height: 36px;
+    padding: 0 10px;
+    font-size: 12px;
+  }
+  .hero {
+    padding: 10px 0 14px;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .hero-left .badge,
+  .hero-left .lead,
+  .hero-left > p,
+  .hero-left .stats {
+    display: none !important;
+  }
+  .hero-left h1 {
+    font-size: 25px;
+    line-height: 1.14;
+    margin: 0 0 10px;
+  }
+  .hero-left .hero-actions,
+  .hero-left .actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin: 0;
+    width: 100%;
+  }
+  .hero-left .hero-actions .btn,
+  .hero-left .actions .btn {
+    width: 100%;
+    min-height: 44px;
+    padding: 8px 10px;
+    font-size: 12.5px;
+    justify-content: center;
+    text-align: center;
+    white-space: nowrap;
+  }
+  .hero-card {
+    padding: 10px;
+    border-radius: 12px;
+  }
+  .hero-card-thumb {
+    height: 148px;
+    margin-bottom: 8px;
+  }
+  .hero-content h2 {
+    font-size: 16.5px;
+    line-height: 1.28;
+    margin: 0 0 6px;
+  }
+  .hero-content p {
+    font-size: 12.5px;
+    line-height: 1.4;
+    margin: 0 0 8px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .hero-action-row {
+    font-size: 12.5px;
+  }
+
+  /* Compact horizontal list for "So'nggi yangiliklar" on mobile */
+  .news-primary-col .cards-grid-2col {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .news-primary-col .cards-grid-2col .card {
+    display: grid;
+    grid-template-columns: 96px 1fr;
+    grid-template-areas:
+      "thumb meta"
+      "thumb title";
+    column-gap: 12px;
+    row-gap: 4px;
+    align-items: center;
+    padding: 10px;
+  }
+  .news-primary-col .cards-grid-2col .card .thumb {
+    grid-area: thumb;
+    width: 96px;
+    height: 68px;
+    margin-bottom: 0;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .news-primary-col .cards-grid-2col .card .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .news-primary-col .cards-grid-2col .card .card-meta {
+    grid-area: meta;
+    margin: 0;
+    font-size: 12px;
+    align-self: end;
+  }
+  .news-primary-col .cards-grid-2col .card h3 {
+    grid-area: title;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.3;
+    align-self: start;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .news-primary-col .cards-grid-2col .card p {
+    display: none;
+  }
+
+  /* Instant mobile cards & clean forms */
+  .card, .hero-card, .hero-card-thumb img, .card img {
+    transition-duration: 0.15s;
+  }
+  .newsletter-actions {
+    width: 100%;
+    align-items: stretch;
+  }
+  .newsletter-buttons-row {
+    width: 100%;
+  }
+  .newsletter-buttons-row .btn-tg-large,
+  .newsletter-buttons-row .btn-ig-large {
+    width: 100%;
+    justify-content: center;
+  }
+  .ainoma-email-form {
+    max-width: 100%;
+  }
+}
+
+/* Respect prefers-reduced-motion everywhere */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
