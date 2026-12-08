@@ -363,7 +363,10 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "Oʻzbekiston soliq ma’muriyatchiligida sun’iy intellekt tajribasini oʻrganmoqda", u: "yangiliklar/ozbekiston-soliq-tizimida-suniy-intellekt-tajribasini-organmoqda-2026/", k: "oʻzbekiston soliq ma’muriyatchiligida sun’iy intellekt tajribasini oʻrganmoqda texnologiya uzdaily.uz oʻzbekiston soliq qoʻmitasi delegatsiyasi yaponiya tajribasini oʻrganib, soliq ma’muriyatchiligida z" },
+  { t: "Google DeepMind Lean 4 matematika toʻplamini taqdim etdi", u: "yangiliklar/google-deepmind-lean-4-matematik-rasmiylashtirishni-ochdi-2026/", k: "google deepmind lean 4 matematika toʻplamini taqdim etdi texnologiya google deepmind google deepmind ilmiy maqolalarni lean 4 tilida rasmiylashtiruvchi ochiq toʻplam hamda paperlib kutu" },
   { t: "Oʻzbekistonda qishloq xoʻjaligi sun’iy intellekt bilan kengaymoqda", u: "yangiliklar/agrobanks-digital-and-ai-agriculture-projects-review-2026/", k: "oʻzbekistonda qishloq xoʻjaligi sun’iy intellekt bilan kengaymoqda texnologiya uzdaily.uz prezident shavkat mirziyoyev agrobankda qishloq xoʻjaligini raqamlashtirish, kosmik monitoring va su" },
   { t: "Sun’iy intellekt kriptografik tizimlardagi zaifliklarni aniqladi", u: "yangiliklar/suniy-intellekt-kriptografik-zaifliklarni-aniqladi-2026/", k: "sun’iy intellekt kriptografik tizimlardagi zaifliklarni aniqladi texnologiya anthropic openai va anthropic ilgʻor sun’iy intellekt modellari yordamida internet xavfsizligini ta’minlovchi " },
   { t: "Oʻzbekistonda sun’iy intellekt va IT loyihalari kengaytirilmoqda", u: "yangiliklar/prezident-it-va-suniy-intellekt-loyihalarini-kengaytiradi-2026/", k: "oʻzbekistonda sun’iy intellekt va it loyihalari kengaytirilmoqda texnologiya o'zbekiston prezidenti rasmiy sayti mamlakatimizda raqamli texnologiyalar va sun’iy intellekt yoʻnalishida ulkan investitsiyalar jalb qi" },

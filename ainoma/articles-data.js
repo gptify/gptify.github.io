@@ -1,6 +1,92 @@
 // AiNoma Central Content Database
 // Managed atomically by src.ainoma_autopilot.store
 window.AINOMA_ARTICLES = {
+  "ozbekiston-soliq-tizimida-suniy-intellekt-tajribasini-organmoqda-2026": {
+    "id": "ozbekiston-soliq-tizimida-suniy-intellekt-tajribasini-organmoqda-2026",
+    "slug": "ozbekiston-soliq-tizimida-suniy-intellekt-tajribasini-organmoqda-2026",
+    "title": "Oʻzbekiston soliq ma’muriyatchiligida sun’iy intellekt tajribasini oʻrganmoqda",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "Oʻzbekiston soliq ma’muriyatchiligida sun’iy intellekt tajribasini oʻrganmoqda",
+    "meta_description": "Oʻzbekiston Soliq qoʻmitasi delegatsiyasi Yaponiya tajribasini oʻrganib, soliq ma’muriyatchiligida zamonaviy raqamli texnologiyalarni joriy etish yoʻllarini muhokama qildi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-08",
+    "source_date": "2026-12-08",
+    "source_published_date": "2026-12-08",
+    "date": "2026-12-08",
+    "publish_date": "2026-12-08",
+    "ainoma_published_date": "2026-12-08",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Oʻzbekiston Soliq qoʻmitasi delegatsiyasi Yaponiya tajribasini oʻrganib, soliq ma’muriyatchiligida zamonaviy raqamli texnologiyalarni joriy etish yoʻllarini muhokama qildi.",
+    "img": "assets/editorial_ozbekiston-soliq-tizimida-suniy-intellekt-tajribasini-organmoqda-2026.jpg",
+    "imgAlt": "Oʻzbekiston soliq ma’muriyatchiligida sun’iy intellekt tajribasini oʻrganmoqda",
+    "qisqacha": [
+      "Soliq qoʻmitasi delegatsiyasi Yaponiyaning Milliy soliq agentligiga tashrif buyurdi.",
+      "Yaponiya tomoni ish jarayonlarini optimallashtirish uchun generativ sun’iy intellekt modellarini taqdim etdi.",
+      "Tashrif davomida ikki tomonlama hamkorlikni kengaytirish masalalari muhokama qilindi."
+    ],
+    "primary_source": {
+      "name": "UzDaily.uz",
+      "title": "Uzbekistan studies Japan's use of AI in tax administration",
+      "url": "https://www.uzdaily.uz/en/uzbekistan-studies-japans-use-of-ai-in-tax-administration/",
+      "date": "2026-12-08",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-08",
+    "body": "<h2>Nima boʻldi?</h2><p>Oʻzbekiston Soliq qoʻmitasi delegatsiyasi Yaponiyaning Milliy soliq agentligiga rasmiy tashrif buyurdi. Safar davomida soliq ma’muriyatchiligida sun’iy intellekt va raqamli texnologiyalardan foydalanish boʻyicha ilgʻor tajribalar atroflicha oʻrganildi. Shuningdek, delegatsiya Yaponiya Moliya vazirligi huzuridagi Siyosiy tadqiqotlar instituti (PRI) faoliyati va uning asosiy yoʻnalishlari bilan yaqindan tanishdi hamda Milliy soliq agentligi rahbariyati bilan ikki tomonlama hamkorlikni kengaytirish istiqbollarini muhokama qildi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Dasturning alohida qismida Yaponiya tomoni ish jarayonlarini sezilarli darajada optimallashtirish uchun generativ sun’iy intellekt modellari, prognozlashtiruvchi modellar va ma’lumotlarni chuqur tahlil qilish usullaridan amaliy foydalanish yondashuvlarini taqdim etdi. Ushbu yondashuvlar soliq organlari faoliyatining samaradorligini oshirish, resurslarni toʻgʻri taqsimlash va soliq toʻlovchilarga koʻrsatiladigan xizmatlarni sifat jihatidan yangi bosqichga koʻtarish imkonini beradi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu kabi xalqaro tajribalar soliq va moliyaviy texnologiyalar sohasida yangi raqamli yechimlarni ishlab chiqish hamda joriy etishda muhim asos boʻlib xizmat qilishini anglatadi. Sun’iy intellekt vositalarini davlat boshqaruvi va ma’muriyatchilikka tatbiq etish jarayonlarini kuzatib borish orqali biznes jarayonlarini yanada shaffof va samarali tashkil etishingiz mumkin.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>Oʻzbekiston Soliq qoʻmitasi delegatsiyasi Yaponiyaning Milliy soliq agentligiga rasmiy tashrif buyurdi. Safar davomida soliq ma’muriyatchiligida sun’iy intellekt va raqamli texnologiyalardan foydalanish boʻyicha ilgʻor tajribalar atroflicha oʻrganildi. Shuningdek, delegatsiya Yaponiya Moliya vazirligi huzuridagi Siyosiy tadqiqotlar instituti (PRI) faoliyati va uning asosiy yoʻnalishlari bilan yaqindan tanishdi hamda Milliy soliq agentligi rahbariyati bilan ikki tomonlama hamkorlikni kengaytirish istiqbollarini muhokama qildi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Dasturning alohida qismida Yaponiya tomoni ish jarayonlarini sezilarli darajada optimallashtirish uchun generativ sun’iy intellekt modellari, prognozlashtiruvchi modellar va ma’lumotlarni chuqur tahlil qilish usullaridan amaliy foydalanish yondashuvlarini taqdim etdi. Ushbu yondashuvlar soliq organlari faoliyatining samaradorligini oshirish, resurslarni toʻgʻri taqsimlash va soliq toʻlovchilarga koʻrsatiladigan xizmatlarni sifat jihatidan yangi bosqichga koʻtarish imkonini beradi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu kabi xalqaro tajribalar soliq va moliyaviy texnologiyalar sohasida yangi raqamli yechimlarni ishlab chiqish hamda joriy etishda muhim asos boʻlib xizmat qilishini anglatadi. Sun’iy intellekt vositalarini davlat boshqaruvi va ma’muriyatchilikka tatbiq etish jarayonlarini kuzatib borish orqali biznes jarayonlarini yanada shaffof va samarali tashkil etishingiz mumkin.</p>"
+  },
+  "google-deepmind-lean-4-matematik-rasmiylashtirishni-ochdi-2026": {
+    "id": "google-deepmind-lean-4-matematik-rasmiylashtirishni-ochdi-2026",
+    "slug": "google-deepmind-lean-4-matematik-rasmiylashtirishni-ochdi-2026",
+    "title": "Google DeepMind Lean 4 matematika toʻplamini taqdim etdi",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "Google DeepMind Lean 4 matematika toʻplamini taqdim etdi",
+    "meta_description": "Google DeepMind ilmiy maqolalarni Lean 4 tilida rasmiylashtiruvchi ochiq toʻplam hamda PaperLib kutubxonasini ishga tushirdi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-07",
+    "source_date": "2026-12-07",
+    "source_published_date": "2026-12-07",
+    "date": "2026-12-08",
+    "publish_date": "2026-12-08",
+    "ainoma_published_date": "2026-12-08",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Google DeepMind ilmiy maqolalarni Lean 4 tilida rasmiylashtiruvchi ochiq toʻplam hamda PaperLib kutubxonasini ishga tushirdi.",
+    "img": "assets/editorial_google-deepmind-lean-4-matematik-rasmiylashtirishni-ochdi-2026.jpg",
+    "imgAlt": "Google DeepMind Lean 4 matematika toʻplamini taqdim etdi",
+    "qisqacha": [
+      "Formal Papers toʻplami pre1500 davridan 2026-yilgacha boʻlgan 43 ta davriy repozitoriylarni oʻz ichiga oladi.",
+      "PaperLib kutubxonasi Mathlib, TauCeti, cslib va cslib-frontier bazasida qurilgan.",
+      "Loyiha Apache-2.0 litsenziyasi asosida tarqatilib, isbotlar Lean 4 yadrosi tomonidan tekshiriladi."
+    ],
+    "primary_source": {
+      "name": "Google DeepMind",
+      "title": "Google DeepMind Formal Papers and PaperLib open-source Lean 4 mathematical formalizations",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "date": "2026-12-07",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-08",
+    "body": "<h2>Nima boʻldi?</h2><p>Google DeepMind Lean 4 tilida sun’iy intellekt yordamida rasmiylashtirilgan matematika va kompyuter fanlari ilmiy maqolalarining ochiq toʻplami — Formal Papers hamda umumiy PaperLib kutubxonasini keng jamoatchilikka taqdim etdi. Ushbu tashabbus ilmiy tadqiqotlarni raqamli va mantiqiy jihatdan qat’iy tizimlashtirishga qaratilgan.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>PaperLib Mathlib, TauCeti, cslib va cslib-frontier kutubxonalari asosida qurilgan boʻlib, toʻplam pre1500 davridan 2026-yilgacha boʻlgan 43 ta davriy repozitoriylarga ajratilgan (masalan, formal-papers-2026, formal-papers-2024). Hali isbotlanmagan mashhur teoremalar @[megatheorem] sifatida belgilanadi va bogʻliqliklar lake exe axioms hamda #print axioms orqali kuzatiladi. Apache-2.0 litsenziyasi bilan tarqatiluvchi ushbu loyihada mualliflar Lean 4 yadrosi isbotni tekshirsa-da, tarjima va ta’riflarda xatolar uchrashi mumkinligini ochiq ta’kidlab oʻtishgan.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz oʻz faoliyatingizda ilmiy hisob-kitoblar va sun’iy intellekt modellarini qoʻllashda ushbu ochiq manbali vositalardan foydalanib, tadqiqotlaringizning aniqligini oshirishingiz mumkin. Dasturchilar va muhandislar uchun bu turli murakkab teoremalarni avtomatlashtirilgan tarzda tekshirish imkonini beradi.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>Google DeepMind Lean 4 tilida sun’iy intellekt yordamida rasmiylashtirilgan matematika va kompyuter fanlari ilmiy maqolalarining ochiq toʻplami — Formal Papers hamda umumiy PaperLib kutubxonasini keng jamoatchilikka taqdim etdi. Ushbu tashabbus ilmiy tadqiqotlarni raqamli va mantiqiy jihatdan qat’iy tizimlashtirishga qaratilgan.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>PaperLib Mathlib, TauCeti, cslib va cslib-frontier kutubxonalari asosida qurilgan boʻlib, toʻplam pre1500 davridan 2026-yilgacha boʻlgan 43 ta davriy repozitoriylarga ajratilgan (masalan, formal-papers-2026, formal-papers-2024). Hali isbotlanmagan mashhur teoremalar @[megatheorem] sifatida belgilanadi va bogʻliqliklar lake exe axioms hamda #print axioms orqali kuzatiladi. Apache-2.0 litsenziyasi bilan tarqatiluvchi ushbu loyihada mualliflar Lean 4 yadrosi isbotni tekshirsa-da, tarjima va ta’riflarda xatolar uchrashi mumkinligini ochiq ta’kidlab oʻtishgan.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz oʻz faoliyatingizda ilmiy hisob-kitoblar va sun’iy intellekt modellarini qoʻllashda ushbu ochiq manbali vositalardan foydalanib, tadqiqotlaringizning aniqligini oshirishingiz mumkin. Dasturchilar va muhandislar uchun bu turli murakkab teoremalarni avtomatlashtirilgan tarzda tekshirish imkonini beradi.</p>"
+  },
   "agrobanks-digital-and-ai-agriculture-projects-review-2026": {
     "id": "agrobanks-digital-and-ai-agriculture-projects-review-2026",
     "slug": "agrobanks-digital-and-ai-agriculture-projects-review-2026",
