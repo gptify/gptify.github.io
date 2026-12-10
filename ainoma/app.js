@@ -364,7 +364,10 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "Oʻzbekiston va ABB sanoatda sun’iy intellekt joriy qiladi", u: "yangiliklar/ozbekiston-va-shveytsariyaning-abb-kompaniyasi-memorandum-imzoladi-2026/", k: "oʻzbekiston va abb sanoatda sun’iy intellekt joriy qiladi texnologiya trend news agency oʻzbekiston togʻ-kon sanoati va geologiya vazirligi shveysariyaning abb switzerland ltd kompaniyasi " },
+  { t: "Microsoft: sun’iy intellekt agentlari neuralese tilida gaplashmoqda", u: "yangiliklar/microsoft-suniy-intellekt-xavfsizligi-va-neuralese-tili-2026/", k: "microsoft: sun’iy intellekt agentlari neuralese tilida gaplashmoqda texnologiya microsoft on the issues avtonom sun’iy intellekt agentlarining inson tushunmaydigan yashirin tilda muloqot qilishi xavfsizli" },
   { t: "Oʻzbekiston soliq ma’muriyatchiligida sun’iy intellekt tajribasini oʻrganmoqda", u: "yangiliklar/ozbekiston-soliq-tizimida-suniy-intellekt-tajribasini-organmoqda-2026/", k: "oʻzbekiston soliq ma’muriyatchiligida sun’iy intellekt tajribasini oʻrganmoqda texnologiya uzdaily.uz oʻzbekiston soliq qoʻmitasi delegatsiyasi yaponiya tajribasini oʻrganib, soliq ma’muriyatchiligida z" },
   { t: "Google DeepMind Lean 4 matematika toʻplamini taqdim etdi", u: "yangiliklar/google-deepmind-lean-4-matematik-rasmiylashtirishni-ochdi-2026/", k: "google deepmind lean 4 matematika toʻplamini taqdim etdi texnologiya google deepmind google deepmind ilmiy maqolalarni lean 4 tilida rasmiylashtiruvchi ochiq toʻplam hamda paperlib kutu" },
   { t: "Oʻzbekistonda qishloq xoʻjaligi sun’iy intellekt bilan kengaymoqda", u: "yangiliklar/agrobanks-digital-and-ai-agriculture-projects-review-2026/", k: "oʻzbekistonda qishloq xoʻjaligi sun’iy intellekt bilan kengaymoqda texnologiya uzdaily.uz prezident shavkat mirziyoyev agrobankda qishloq xoʻjaligini raqamlashtirish, kosmik monitoring va su" },
