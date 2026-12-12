@@ -1,6 +1,92 @@
 // AiNoma Central Content Database
 // Managed atomically by src.ainoma_autopilot.store
 window.AINOMA_ARTICLES = {
+  "ozbekiston-startap-ekotizimi-2026-yilda-227-foiz-osdi": {
+    "id": "ozbekiston-startap-ekotizimi-2026-yilda-227-foiz-osdi",
+    "slug": "ozbekiston-startap-ekotizimi-2026-yilda-227-foiz-osdi",
+    "title": "Oʻzbekiston startap ekotizimi 2026-yilda 227% oʻsdi",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "Oʻzbekiston startap ekotizimi 2026-yilda 227% oʻsdi",
+    "meta_description": "Oʻzbekiston startap ekotizimi 2026-yilda 227 foizdan ziyod oʻsish koʻrsatib, jahon reytingida keskin koʻtarildi va mintaqada yetakchiga aylandi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-12",
+    "source_date": "2026-12-12",
+    "source_published_date": "2026-12-12",
+    "date": "2026-12-12",
+    "publish_date": "2026-12-12",
+    "ainoma_published_date": "2026-12-12",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Oʻzbekiston startap ekotizimi 2026-yilda 227 foizdan ziyod oʻsish koʻrsatib, jahon reytingida keskin koʻtarildi va mintaqada yetakchiga aylandi.",
+    "img": "assets/editorial_ozbekiston-startap-ekotizimi-2026-yilda-227-foiz-osdi.jpg",
+    "imgAlt": "Oʻzbekiston startap ekotizimi 2026-yilda 227% oʻsdi",
+    "qisqacha": [
+      "StartupBlink reytingida Oʻzbekiston ekotizim oʻsishi boʻyicha dunyoda 1-oʻrinni egallab, 79-oʻringa chiqdi.",
+      "Toshkent shahri Markaziy Osiyoda yetakchi mavqeni egallab, Olmaota, Ostona va Bishkekdan oʻzib ketdi.",
+      "2026-yilning ilk 9 oyida 74 ta ochiq investitsiya raundi qayd etilib, Hupo va Smartup bitimlari amalga oshirildi."
+    ],
+    "primary_source": {
+      "name": "Spot.uz",
+      "title": "Oʻzbekiston startap ekotizimi 2026-yilda 227 foiz oʻsdi",
+      "url": "https://www.spot.uz/oz/2026/12/12/startup-results/",
+      "date": "2026-12-12",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-12",
+    "body": "<h2>Nima boʻldi?</h2><p>StartupBlink Global Startup Ecosystem Index reytingiga koʻra, Oʻzbekiston 2026-yilda startap ekotizimi oʻsishi boʻyicha dunyoda 1-oʻrinni egalladi. Mamlakatimiz 227 foizdan ortiq oʻsish koʻrsatib, jahon reytingida 19 pogʻona yuqoriladi va 79-oʻringa chiqdi. Shu bilan birga, Toshkent shahri 155,7 foizlik oʻsish qayd etib, 121 pogʻona yuqorilab 229-oʻrinni egalladi hamda ilk bor Olmaota, Ostona va Bishkek shaharlaridan oʻzib ketib, Markaziy Osiyoda yetakchiga aylandi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Stanbase.tech asoschisi Umed Rahimov tahliliga koʻra, 2026-yilning dastlabki 9 oyida 74 ta ochiq investitsiya raundi qayd etilgan. Mazkur bitimlarning qariyb 86 foizi 200 ming dollargacha boʻlgan miqdorni tashkil etdi. Shuningdek, Hupo kompaniyasi uchun 10 million dollar va Smartup uchun 1 million dollarlik Series A investitsiya raundlari muvaffaqiyatli amalga oshirildi. Hozirda 100 dan ortiq oʻzbekistonlik kompaniya sun’iy intellekt va B2B dasturiy ta’minot yoʻnalishlarida xalqaro bozorlarda faoliyat yuritmoqda.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu koʻrsatkichlar mamlakatimizda texnologik tadbirkorlik va investitsiya muhiti yangi bosqichga koʻtarilganini anglatadi. Agar Siz xalqaro bozorga chiqishni rejalashtirayotgan boʻlsangiz, mahalliy ekotizimdagi oʻsish sur’atlari va venchur mablagʻlarining koʻpayishi Sizning loyihangiz uchun keng imkoniyatlar ochib beradi.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>StartupBlink Global Startup Ecosystem Index reytingiga koʻra, Oʻzbekiston 2026-yilda startap ekotizimi oʻsishi boʻyicha dunyoda 1-oʻrinni egalladi. Mamlakatimiz 227 foizdan ortiq oʻsish koʻrsatib, jahon reytingida 19 pogʻona yuqoriladi va 79-oʻringa chiqdi. Shu bilan birga, Toshkent shahri 155,7 foizlik oʻsish qayd etib, 121 pogʻona yuqorilab 229-oʻrinni egalladi hamda ilk bor Olmaota, Ostona va Bishkek shaharlaridan oʻzib ketib, Markaziy Osiyoda yetakchiga aylandi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Stanbase.tech asoschisi Umed Rahimov tahliliga koʻra, 2026-yilning dastlabki 9 oyida 74 ta ochiq investitsiya raundi qayd etilgan. Mazkur bitimlarning qariyb 86 foizi 200 ming dollargacha boʻlgan miqdorni tashkil etdi. Shuningdek, Hupo kompaniyasi uchun 10 million dollar va Smartup uchun 1 million dollarlik Series A investitsiya raundlari muvaffaqiyatli amalga oshirildi. Hozirda 100 dan ortiq oʻzbekistonlik kompaniya sun’iy intellekt va B2B dasturiy ta’minot yoʻnalishlarida xalqaro bozorlarda faoliyat yuritmoqda.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu koʻrsatkichlar mamlakatimizda texnologik tadbirkorlik va investitsiya muhiti yangi bosqichga koʻtarilganini anglatadi. Agar Siz xalqaro bozorga chiqishni rejalashtirayotgan boʻlsangiz, mahalliy ekotizimdagi oʻsish sur’atlari va venchur mablagʻlarining koʻpayishi Sizning loyihangiz uchun keng imkoniyatlar ochib beradi.</p>"
+  },
+  "openai-gpt-6-3-astra-modelini-taqdim-etdi-2026": {
+    "id": "openai-gpt-6-3-astra-modelini-taqdim-etdi-2026",
+    "slug": "openai-gpt-6-3-astra-modelini-taqdim-etdi-2026",
+    "title": "OpenAI yangi GPT-6.3 Astra modelini taqdim etdi",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "OpenAI yangi GPT-6.3 Astra modelini taqdim etdi",
+    "meta_description": "OpenAI kompaniyasi kod yozish, vizual dizayn hamda tahliliy vazifalar uchun moʻljallangan ilgʻor GPT-6.3 Astra flagman modelini ishga tushirdi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-11",
+    "source_date": "2026-12-11",
+    "source_published_date": "2026-12-11",
+    "date": "2026-12-12",
+    "publish_date": "2026-12-12",
+    "ainoma_published_date": "2026-12-12",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "OpenAI kompaniyasi kod yozish, vizual dizayn hamda tahliliy vazifalar uchun moʻljallangan ilgʻor GPT-6.3 Astra flagman modelini ishga tushirdi.",
+    "img": "assets/editorial_openai-gpt-6-3-astra-modelini-taqdim-etdi-2026.jpg",
+    "imgAlt": "OpenAI yangi GPT-6.3 Astra modelini taqdim etdi",
+    "qisqacha": [
+      "ChatGPT Plus, Pro va Business foydalanuvchilari uchun limitlar avvalgi versiyaga nisbatan 3 barobar oshirildi.",
+      "API tezligi 25% ga tezlashdi va Terminal-Bench 4.1 testida 67,3% natija qayd etildi.",
+      "Model audio va harakatli video kadrlarini toʻgʻridan-toʻgʻri token sifatida tahlil qilish imkoniyatiga ega."
+    ],
+    "primary_source": {
+      "name": "OpenAI",
+      "title": "OpenAI GPT-6.3 Astra modelini taqdim etdi",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "date": "2026-12-11",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-12",
+    "body": "<h2>Nima boʻldi?</h2><p>OpenAI ChatGPT hamda API orqali oʻzining yangi flagman modeli — GPT-6.3 Astra’ni rasman taqdim etdi. Mazkur model kod yozish, vizual dizayn va murakkab tahliliy vazifalarni bajarish uchun maxsus ishlab chiqilgan boʻlib, sun’iy intellekt sohasidagi yangi imkoniyatlarni ochib beradi. Yangi tizim audio hamda harakatli video kadrlarini oraliq vositalarsiz, toʻgʻridan-toʻgʻri token sifatida tahlil qilish qobiliyatiga ega.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Taqdim etilgan koʻrsatkichlarga koʻra, ChatGPT Plus, Pro va Business foydalanuvchilari uchun soʻrov limitlari GPT-6.2 Astra’ga nisbatan 3 barobar oshirildi, API tezligi esa 25% ga tezlashdi. Terminal-Bench 4.1 agentlik dasturlash testida GPT-6.3 Astra 67,3% natija koʻrsatib, har bir vazifani oʻrtacha 4,40 dollarga bajardi. Bu koʻrsatkich raqobatchi yechimlar xarajatidan sezilarli darajada arzonligini koʻrsatadi. Shuningdek, Vals Code Migration v1.1 testida 89,6% natija qayd etildi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu oʻzgarishlar dasturlash jarayonlarini avtomatlashtirish va xarajatlarni optimallashtirishda muhim qadam boʻlib xizmat qiladi. Mahalliy dasturchilar va biznes rahbarlari ushbu API imkoniyatlaridan foydalangan holda yanada samarali raqamli mahsulotlar ishlab chiqishlari hamda tahliliy jarayonlarni tizimlashtirishlari mumkin.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>OpenAI ChatGPT hamda API orqali oʻzining yangi flagman modeli — GPT-6.3 Astra’ni rasman taqdim etdi. Mazkur model kod yozish, vizual dizayn va murakkab tahliliy vazifalarni bajarish uchun maxsus ishlab chiqilgan boʻlib, sun’iy intellekt sohasidagi yangi imkoniyatlarni ochib beradi. Yangi tizim audio hamda harakatli video kadrlarini oraliq vositalarsiz, toʻgʻridan-toʻgʻri token sifatida tahlil qilish qobiliyatiga ega.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Taqdim etilgan koʻrsatkichlarga koʻra, ChatGPT Plus, Pro va Business foydalanuvchilari uchun soʻrov limitlari GPT-6.2 Astra’ga nisbatan 3 barobar oshirildi, API tezligi esa 25% ga tezlashdi. Terminal-Bench 4.1 agentlik dasturlash testida GPT-6.3 Astra 67,3% natija koʻrsatib, har bir vazifani oʻrtacha 4,40 dollarga bajardi. Bu koʻrsatkich raqobatchi yechimlar xarajatidan sezilarli darajada arzonligini koʻrsatadi. Shuningdek, Vals Code Migration v1.1 testida 89,6% natija qayd etildi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu oʻzgarishlar dasturlash jarayonlarini avtomatlashtirish va xarajatlarni optimallashtirishda muhim qadam boʻlib xizmat qiladi. Mahalliy dasturchilar va biznes rahbarlari ushbu API imkoniyatlaridan foydalangan holda yanada samarali raqamli mahsulotlar ishlab chiqishlari hamda tahliliy jarayonlarni tizimlashtirishlari mumkin.</p>"
+  },
   "ozbekiston-va-shveytsariyaning-abb-kompaniyasi-memorandum-imzoladi-2026": {
     "id": "ozbekiston-va-shveytsariyaning-abb-kompaniyasi-memorandum-imzoladi-2026",
     "slug": "ozbekiston-va-shveytsariyaning-abb-kompaniyasi-memorandum-imzoladi-2026",

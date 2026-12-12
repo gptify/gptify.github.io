@@ -365,7 +365,10 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "Oʻzbekiston startap ekotizimi 2026-yilda 227% oʻsdi", u: "yangiliklar/ozbekiston-startap-ekotizimi-2026-yilda-227-foiz-osdi/", k: "oʻzbekiston startap ekotizimi 2026-yilda 227% oʻsdi texnologiya spot.uz oʻzbekiston startap ekotizimi 2026-yilda 227 foizdan ziyod oʻsish koʻrsatib, jahon reytingida keskin" },
+  { t: "OpenAI yangi GPT-6.3 Astra modelini taqdim etdi", u: "yangiliklar/openai-gpt-6-3-astra-modelini-taqdim-etdi-2026/", k: "openai yangi gpt-6.3 astra modelini taqdim etdi texnologiya openai openai kompaniyasi kod yozish, vizual dizayn hamda tahliliy vazifalar uchun moʻljallangan ilgʻor gpt" },
   { t: "Oʻzbekiston va ABB sanoatda sun’iy intellekt joriy qiladi", u: "yangiliklar/ozbekiston-va-shveytsariyaning-abb-kompaniyasi-memorandum-imzoladi-2026/", k: "oʻzbekiston va abb sanoatda sun’iy intellekt joriy qiladi texnologiya trend news agency oʻzbekiston togʻ-kon sanoati va geologiya vazirligi shveysariyaning abb switzerland ltd kompaniyasi " },
   { t: "Microsoft: sun’iy intellekt agentlari neuralese tilida gaplashmoqda", u: "yangiliklar/microsoft-suniy-intellekt-xavfsizligi-va-neuralese-tili-2026/", k: "microsoft: sun’iy intellekt agentlari neuralese tilida gaplashmoqda texnologiya microsoft on the issues avtonom sun’iy intellekt agentlarining inson tushunmaydigan yashirin tilda muloqot qilishi xavfsizli" },
   { t: "Oʻzbekiston soliq ma’muriyatchiligida sun’iy intellekt tajribasini oʻrganmoqda", u: "yangiliklar/ozbekiston-soliq-tizimida-suniy-intellekt-tajribasini-organmoqda-2026/", k: "oʻzbekiston soliq ma’muriyatchiligida sun’iy intellekt tajribasini oʻrganmoqda texnologiya uzdaily.uz oʻzbekiston soliq qoʻmitasi delegatsiyasi yaponiya tajribasini oʻrganib, soliq ma’muriyatchiligida z" },
