@@ -366,7 +366,10 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "Claude modellarida dastlabki oʻqitish xavflari aniqlandi", u: "yangiliklar/anthropic-claude-modellarida-dastlabki-oqitish-xavflarini-aniqladi-2026/", k: "claude modellarida dastlabki oʻqitish xavflari aniqlandi texnologiya anthropic alignment science anthropic tadqiqotchilari dastlabki oʻqitish ma’lumotlari claude modellaridagi xavfli xatti-harakatl" },
+  { t: "K-Lab loyihasi minglab yoshlarni oʻqitdi", u: "yangiliklar/k-lab-loyihasi-tort-ming-kishiga-talim-berdi-2026/", k: "k-lab loyihasi minglab yoshlarni oʻqitdi texnologiya uzdaily.uz oʻzbekistonda amalga oshirilayotgan k-lab loyihasi qisqa fursatda minglab fuqarolarga zamonaviy raqa" },
   { t: "Oʻzbekiston startap ekotizimi 2026-yilda 227% oʻsdi", u: "yangiliklar/ozbekiston-startap-ekotizimi-2026-yilda-227-foiz-osdi/", k: "oʻzbekiston startap ekotizimi 2026-yilda 227% oʻsdi texnologiya spot.uz oʻzbekiston startap ekotizimi 2026-yilda 227 foizdan ziyod oʻsish koʻrsatib, jahon reytingida keskin" },
   { t: "OpenAI yangi GPT-6.3 Astra modelini taqdim etdi", u: "yangiliklar/openai-gpt-6-3-astra-modelini-taqdim-etdi-2026/", k: "openai yangi gpt-6.3 astra modelini taqdim etdi texnologiya openai openai kompaniyasi kod yozish, vizual dizayn hamda tahliliy vazifalar uchun moʻljallangan ilgʻor gpt" },
   { t: "Oʻzbekiston va ABB sanoatda sun’iy intellekt joriy qiladi", u: "yangiliklar/ozbekiston-va-shveytsariyaning-abb-kompaniyasi-memorandum-imzoladi-2026/", k: "oʻzbekiston va abb sanoatda sun’iy intellekt joriy qiladi texnologiya trend news agency oʻzbekiston togʻ-kon sanoati va geologiya vazirligi shveysariyaning abb switzerland ltd kompaniyasi " },
