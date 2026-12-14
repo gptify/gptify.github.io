@@ -368,6 +368,7 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
   { t: "Oʻzbekistonda 85 ta startapga 6 million dollar ajratildi", u: "yangiliklar/ozbekistonda-85-ta-startapga-6-million-dollar-ajratildi-2026/", k: "oʻzbekistonda 85 ta startapga 6 million dollar ajratildi texnologiya uzdaily.uz oʻzbekistonda oʻtkazilgan yirik tanlovlar doirasida 85 ta istiqbolli startapga jami 6 million dollar" },
   { t: "DeepSeek dasturlash agentlari uchun V4.1 Flash modelini chiqardi", u: "yangiliklar/deepseek-v4-1-flash-dasturlash-agentlari-uchun-taqdim-etildi-2026/", k: "deepseek dasturlash agentlari uchun v4.1 flash modelini chiqardi texnologiya deepseek hugging face deepseek tomonidan taqdim etilgan yangi v4.1 flash modeli dasturlash agentlari va parallel vositalar" },

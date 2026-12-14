@@ -3373,7 +3373,7 @@ Tadbir davomida sun’iy intellekt va texnologiya yoʻnalishidagi eng yaxshi ish
 
 ### Oʻzbekiston bozori uchun xulosa
 
-Siz uchun taqdim etilayotgan bunday keng koʻlamli investitsiyalar mahalliy IT bozorining salohiyatini yanada oshiradi. Agar Siz ham oʻz startapingizni rivoantirishni rejalashtirayotgan boʻlsangiz, jamoangiz bilan sun’iy intellekt va amaliy raqamli yechimlarga e’tibor qaratishingiz kutilgan natijalarga erishishda muhim omil boʻladi. Kelgusida bunday tashabbuslar Oʻzbekistonni mintaqdagi yetakchi texnologiya markaziga aylantirishga munosib hissa qoʻshadi.
+Siz uchun taqdim etilayotgan bunday keng koʻlamli investitsiyalar mahalliy IT bozorining salohiyatini yanada oshiradi. Agar Siz ham oʻz startapingizni rivojlantirishni rejalashtirayotgan boʻlsangiz, jamoangiz bilan sun’iy intellekt va amaliy raqamli yechimlarga e’tibor qaratishingiz kutilgan natijalarga erishishda muhim omil boʻladi. Kelgusida bunday tashabbuslar Oʻzbekistonni mintaqdagi yetakchi texnologiya markaziga aylantirishga munosib hissa qoʻshadi.
 
 ### DeepSeek dasturlash agentlari uchun V4.1 Flash modelini chiqardi
 - Manzil: https://ainoma.uz/yangiliklar/deepseek-v4-1-flash-dasturlash-agentlari-uchun-taqdim-etildi-2026/
