@@ -367,7 +367,10 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "Oʻzbekistonda 85 ta startapga 6 million dollar ajratildi", u: "yangiliklar/ozbekistonda-85-ta-startapga-6-million-dollar-ajratildi-2026/", k: "oʻzbekistonda 85 ta startapga 6 million dollar ajratildi texnologiya uzdaily.uz oʻzbekistonda oʻtkazilgan yirik tanlovlar doirasida 85 ta istiqbolli startapga jami 6 million dollar" },
+  { t: "DeepSeek dasturlash agentlari uchun V4.1 Flash modelini chiqardi", u: "yangiliklar/deepseek-v4-1-flash-dasturlash-agentlari-uchun-taqdim-etildi-2026/", k: "deepseek dasturlash agentlari uchun v4.1 flash modelini chiqardi texnologiya deepseek hugging face deepseek tomonidan taqdim etilgan yangi v4.1 flash modeli dasturlash agentlari va parallel vositalar" },
   { t: "Claude modellarida dastlabki oʻqitish xavflari aniqlandi", u: "yangiliklar/anthropic-claude-modellarida-dastlabki-oqitish-xavflarini-aniqladi-2026/", k: "claude modellarida dastlabki oʻqitish xavflari aniqlandi texnologiya anthropic alignment science anthropic tadqiqotchilari dastlabki oʻqitish ma’lumotlari claude modellaridagi xavfli xatti-harakatl" },
   { t: "K-Lab loyihasi minglab yoshlarni oʻqitdi", u: "yangiliklar/k-lab-loyihasi-tort-ming-kishiga-talim-berdi-2026/", k: "k-lab loyihasi minglab yoshlarni oʻqitdi texnologiya uzdaily.uz oʻzbekistonda amalga oshirilayotgan k-lab loyihasi qisqa fursatda minglab fuqarolarga zamonaviy raqa" },
   { t: "Oʻzbekiston startap ekotizimi 2026-yilda 227% oʻsdi", u: "yangiliklar/ozbekiston-startap-ekotizimi-2026-yilda-227-foiz-osdi/", k: "oʻzbekiston startap ekotizimi 2026-yilda 227% oʻsdi texnologiya spot.uz oʻzbekiston startap ekotizimi 2026-yilda 227 foizdan ziyod oʻsish koʻrsatib, jahon reytingida keskin" },

@@ -1,6 +1,92 @@
 // AiNoma Central Content Database
 // Managed atomically by src.ainoma_autopilot.store
 window.AINOMA_ARTICLES = {
+  "ozbekistonda-85-ta-startapga-6-million-dollar-ajratildi-2026": {
+    "id": "ozbekistonda-85-ta-startapga-6-million-dollar-ajratildi-2026",
+    "slug": "ozbekistonda-85-ta-startapga-6-million-dollar-ajratildi-2026",
+    "title": "Oʻzbekistonda 85 ta startapga 6 million dollar ajratildi",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "Oʻzbekistonda 85 ta startapga 6 million dollar ajratildi",
+    "meta_description": "Oʻzbekistonda oʻtkazilgan yirik tanlovlar doirasida 85 ta istiqbolli startapga jami 6 million dollar miqdorida mukofot, grant va investitsiyalar taqdim etildi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-14",
+    "source_date": "2026-12-14",
+    "source_published_date": "2026-12-14",
+    "date": "2026-12-14",
+    "publish_date": "2026-12-14",
+    "ainoma_published_date": "2026-12-14",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Oʻzbekistonda oʻtkazilgan yirik tanlovlar doirasida 85 ta istiqbolli startapga jami 6 million dollar miqdorida mukofot, grant va investitsiyalar taqdim etildi.",
+    "img": "assets/editorial_ozbekistonda-85-ta-startapga-6-million-dollar-ajratildi-2026.jpg",
+    "imgAlt": "Oʻzbekistonda 85 ta startapga 6 million dollar ajratildi",
+    "qisqacha": [
+      "President Tech Award va President AI Award tanlovlariga umumiy 1 800 dan ortiq ariza kelib tushdi.",
+      "Tanlovlar natijasiga koʻra, 85 ta loyiha gʻolib deb topilib, ularga 6 million dollar ajratildi.",
+      "ZaminTwin.ai, Plasma AI, Darsli.uz, Mammo AI, Fermopolis, DeepSales, TIRGO va Business Robots AI kabi loyihalar yuqori oʻrinlarni egalladi."
+    ],
+    "primary_source": {
+      "name": "UzDaily.uz",
+      "title": "Oʻzbekistonda 85 ta startapga 6 million dollar ajratildi",
+      "url": "https://www.uzdaily.uz/en/uzbekistan-awards-85-startups-us6-million-in-prizes/",
+      "date": "2026-12-14",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-14",
+    "body": "<h2>Nima boʻldi?</h2><p>Joriy yilning 13-dekabr kuni Oʻzbekistonda President Tech Award hamda ilk bor tashkil etilgan President AI Award tanlovlarining 85 nafar gʻolibini taqdirlash marosimi boʻlib oʻtdi. Mazkur nufuzli tadbirda mahalliy startapchilarni qoʻllab-quvvatlash maqsadida jami 6 million dollar miqdorida mukofotlar, grantlar va investitsiyalar topshirildi. Ikki tanlov doirasida yurtimiz va xalqaro miqyosdagi innovatorlardan 1 800 dan ortiq ariza qabul qilingan edi. Saralash bosqichlaridan soʻng, President Tech Award boʻyicha 70 ta va umumiy 1 million dollarlik mukofot jamgʻarmasiga ega President AI Award boʻyicha 15 ta ilgʻor loyiha gʻoliblikni qoʻlga kiritdi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Tadbir davomida sun’iy intellekt va texnologiya yoʻnalishidagi eng yaxshi ishlanmalar e’lon qilindi. Xususan, President AI Award yoʻnalishida ZaminTwin.ai, Plasma AI, Darsli.uz, Mammo AI va Fermopolis kabi loyihalar oʻz yoʻnalishlarida birinchi oʻrinlarni egalladi. Shuningdek, President Tech Award doirasidagi sun’iy intellekt nominatsiyasida DeepSales, TIRGO hamda Business Robots AI jamoalari munosib deb topildi. Ushbu moliyaviy resurslar va grantlar nafaqat gʻolib jamoalarni ragʻbatlantiradi, balki mamlakatimizda raqamli iqtisodiyotni rivojlantirish hamda ilgʻor xizmatlarni yoʻlga qoʻyish yoʻlida muhim qadam boʻlib xizmat qiladi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun taqdim etilayotgan bunday keng koʻlamli investitsiyalar mahalliy IT bozorining salohiyatini yanada oshiradi. Agar Siz ham oʻz startapingizni rivojlantirishni rejalashtirayotgan boʻlsangiz, jamoangiz bilan sun’iy intellekt va amaliy raqamli yechimlarga e’tibor qaratishingiz kutilgan natijalarga erishishda muhim omil boʻladi. Kelgusida bunday tashabbuslar Oʻzbekistonni mintaqdagi yetakchi texnologiya markaziga aylantirishga munosib hissa qoʻshadi.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>Joriy yilning 13-dekabr kuni Oʻzbekistonda President Tech Award hamda ilk bor tashkil etilgan President AI Award tanlovlarining 85 nafar gʻolibini taqdirlash marosimi boʻlib oʻtdi. Mazkur nufuzli tadbirda mahalliy startapchilarni qoʻllab-quvvatlash maqsadida jami 6 million dollar miqdorida mukofotlar, grantlar va investitsiyalar topshirildi. Ikki tanlov doirasida yurtimiz va xalqaro miqyosdagi innovatorlardan 1 800 dan ortiq ariza qabul qilingan edi. Saralash bosqichlaridan soʻng, President Tech Award boʻyicha 70 ta va umumiy 1 million dollarlik mukofot jamgʻarmasiga ega President AI Award boʻyicha 15 ta ilgʻor loyiha gʻoliblikni qoʻlga kiritdi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Tadbir davomida sun’iy intellekt va texnologiya yoʻnalishidagi eng yaxshi ishlanmalar e’lon qilindi. Xususan, President AI Award yoʻnalishida ZaminTwin.ai, Plasma AI, Darsli.uz, Mammo AI va Fermopolis kabi loyihalar oʻz yoʻnalishlarida birinchi oʻrinlarni egalladi. Shuningdek, President Tech Award doirasidagi sun’iy intellekt nominatsiyasida DeepSales, TIRGO hamda Business Robots AI jamoalari munosib deb topildi. Ushbu moliyaviy resurslar va grantlar nafaqat gʻolib jamoalarni ragʻbatlantiradi, balki mamlakatimizda raqamli iqtisodiyotni rivojlantirish hamda ilgʻor xizmatlarni yoʻlga qoʻyish yoʻlida muhim qadam boʻlib xizmat qiladi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun taqdim etilayotgan bunday keng koʻlamli investitsiyalar mahalliy IT bozorining salohiyatini yanada oshiradi. Agar Siz ham oʻz startapingizni rivoantirishni rejalashtirayotgan boʻlsangiz, jamoangiz bilan sun’iy intellekt va amaliy raqamli yechimlarga e’tibor qaratishingiz kutilgan natijalarga erishishda muhim omil boʻladi. Kelgusida bunday tashabbuslar Oʻzbekistonni mintaqdagi yetakchi texnologiya markaziga aylantirishga munosib hissa qoʻshadi.</p>"
+  },
+  "deepseek-v4-1-flash-dasturlash-agentlari-uchun-taqdim-etildi-2026": {
+    "id": "deepseek-v4-1-flash-dasturlash-agentlari-uchun-taqdim-etildi-2026",
+    "slug": "deepseek-v4-1-flash-dasturlash-agentlari-uchun-taqdim-etildi-2026",
+    "title": "DeepSeek dasturlash agentlari uchun V4.1 Flash modelini chiqardi",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "DeepSeek dasturlash agentlari uchun V4.1 Flash modelini chiqardi",
+    "meta_description": "DeepSeek tomonidan taqdim etilgan yangi V4.1 Flash modeli dasturlash agentlari va parallel vositalar uchun yuqori samaradorlik koʻrsatkichlarini ta’minlaydi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-14",
+    "source_date": "2026-12-14",
+    "source_published_date": "2026-12-14",
+    "date": "2026-12-14",
+    "publish_date": "2026-12-14",
+    "ainoma_published_date": "2026-12-14",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "DeepSeek tomonidan taqdim etilgan yangi V4.1 Flash modeli dasturlash agentlari va parallel vositalar uchun yuqori samaradorlik koʻrsatkichlarini ta’minlaydi.",
+    "img": "assets/editorial_deepseek-v4-1-flash-dasturlash-agentlari-uchun-taqdim-etildi-2026.jpg",
+    "imgAlt": "DeepSeek dasturlash agentlari uchun V4.1 Flash modelini chiqardi",
+    "qisqacha": [
+      "DeepSeek-V4.1-Flash-1214 modeli MIT ochiq litsenziyasi ostida ishga tushirildi.",
+      "Terminal-Bench 4.1 sinovida koʻrsatkich 39,2 foizdan 61,1 foizgacha oshdi.",
+      "Model 1 million tokenli kontekst oynasini va parallel ravishda vositalarni chaqirishni qoʻllab-quvvatlaydi."
+    ],
+    "primary_source": {
+      "name": "DeepSeek Hugging Face",
+      "title": "DeepSeek dasturlash agentlari uchun V4.1 Flash modelini chiqardi",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "date": "2026-12-14",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-14",
+    "body": "<h2>Nima boʻldi?</h2><p>DeepSeek jamoasi 2026-yil 14-dekabr kuni dasturlash agentlari, kompyuter interfeysidan foydalanish hamda vositalarni parallel chaqirish uchun maxsus moslashtirilgan DeepSeek-V4.1-Flash-1214 modelini rasman taqdim etdi. Mazkur yangi versiya MIT ochiq litsenziyasi asosida tarqatilmoqda va dasturlash sohasidagi vazifalarni bajarishda sezilarli oʻzgarishlarni olib kelmoqda. Rasmiy test natijalariga koʻra, model Terminal-Bench 4.1 sinovida avvalgi 39,2 foiz natijani 61,1 foizgacha koʻtargan boʻlsa, OSWorld V2.1 desktop agentlari testida 83,3 foiz, SWE-sweep boʻyicha 13,1 foiz va THU-ResearchMath boʻyicha 65,7 foiz natija qayd etdi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Siz uchun bu texnologiya koʻp bosqichli dasturlash vazifalarini tezroq va samaraliroq hal qilish imkonini beradi. Model 1 million tokenli keng kontekst oynasini qoʻllab-quvvatlaydi, bu esa yirik loyihalarni tahlil qilishda muhim ahamiyat kasb etadi. Shuningdek, parallel tool calling (vositalarni parallel chaqirish) imkoniyati tufayli dasturlash agentlari bir vaqtning oʻzida bir nechta buyruq va jarayonlarni xatosiz bajarishi ta’minlanadi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Oʻzbekistondagi dasturchilar va texnologik kompaniyalar ushbu ochiq litsenziyali model yordamida oʻz ish jarayonlarini avtomatlashtirishlari mumkin. Agar Siz murakkab dasturiy ta’minot mahsulotlarini ishlab chiqish bilan shugʻullansangiz, DeepSeek-V4.1-Flash-1214 modeli kundalik vazifalarni tezlashtirish va sun’iy intellekt agentlarini joriy etishda qulay vosita boʻlib xizmat qiladi.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>DeepSeek jamoasi 2026-yil 14-dekabr kuni dasturlash agentlari, kompyuter interfeysidan foydalanish hamda vositalarni parallel chaqirish uchun maxsus moslashtirilgan DeepSeek-V4.1-Flash-1214 modelini rasman taqdim etdi. Mazkur yangi versiya MIT ochiq litsenziyasi asosida tarqatilmoqda va dasturlash sohasidagi vazifalarni bajarishda sezilarli oʻzgarishlarni olib kelmoqda. Rasmiy test natijalariga koʻra, model Terminal-Bench 4.1 sinovida avvalgi 39,2 foiz natijani 61,1 foizgacha koʻtargan boʻlsa, OSWorld V2.1 desktop agentlari testida 83,3 foiz, SWE-sweep boʻyicha 13,1 foiz va THU-ResearchMath boʻyicha 65,7 foiz natija qayd etdi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Siz uchun bu texnologiya koʻp bosqichli dasturlash vazifalarini tezroq va samaraliroq hal qilish imkonini beradi. Model 1 million tokenli keng kontekst oynasini qoʻllab-quvvatlaydi, bu esa yirik loyihalarni tahlil qilishda muhim ahamiyat kasb etadi. Shuningdek, parallel tool calling (vositalarni parallel chaqirish) imkoniyati tufayli dasturlash agentlari bir vaqtning oʻzida bir nechta buyruq va jarayonlarni xatosiz bajarishi ta’minlanadi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Oʻzbekistondagi dasturchilar va texnologik kompaniyalar ushbu ochiq litsenziyali model yordamida oʻz ish jarayonlarini avtomatlashtirishlari mumkin. Agar Siz murakkab dasturiy ta’minot mahsulotlarini ishlab chiqish bilan shugʻullansangiz, DeepSeek-V4.1-Flash-1214 modeli kundalik vazifalarni tezlashtirish va sun’iy intellekt agentlarini joriy etishda qulay vosita boʻlib xizmat qiladi.</p>"
+  },
   "anthropic-claude-modellarida-dastlabki-oqitish-xavflarini-aniqladi-2026": {
     "id": "anthropic-claude-modellarida-dastlabki-oqitish-xavflarini-aniqladi-2026",
     "slug": "anthropic-claude-modellarida-dastlabki-oqitish-xavflarini-aniqladi-2026",

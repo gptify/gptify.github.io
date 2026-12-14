@@ -3353,6 +3353,50 @@ Agar computer-use agentidan foydalanayotgan boʻlsangiz, uning sozlamalarini och
 
 ## Yangiliklar Arxivi
 
+### Oʻzbekistonda 85 ta startapga 6 million dollar ajratildi
+- Manzil: https://ainoma.uz/yangiliklar/ozbekistonda-85-ta-startapga-6-million-dollar-ajratildi-2026/
+- Sana: 2026-12-14 | Kategoriya: Texnologiya
+- Birlamchi manba: [UzDaily.uz](https://www.uzdaily.uz/en/uzbekistan-awards-85-startups-us6-million-in-prizes/)
+- Qisqacha: Oʻzbekistonda oʻtkazilgan yirik tanlovlar doirasida 85 ta istiqbolli startapga jami 6 million dollar miqdorida mukofot, grant va investitsiyalar taqdim etildi.
+- Asosiy faktlar:
+  - President Tech Award va President AI Award tanlovlariga umumiy 1 800 dan ortiq ariza kelib tushdi.
+  - Tanlovlar natijasiga koʻra, 85 ta loyiha gʻolib deb topilib, ularga 6 million dollar ajratildi.
+  - ZaminTwin.ai, Plasma AI, Darsli.uz, Mammo AI, Fermopolis, DeepSales, TIRGO va Business Robots AI kabi loyihalar yuqori oʻrinlarni egalladi.
+
+### Nima boʻldi?
+
+Joriy yilning 13-dekabr kuni Oʻzbekistonda President Tech Award hamda ilk bor tashkil etilgan President AI Award tanlovlarining 85 nafar gʻolibini taqdirlash marosimi boʻlib oʻtdi. Mazkur nufuzli tadbirda mahalliy startapchilarni qoʻllab-quvvatlash maqsadida jami 6 million dollar miqdorida mukofotlar, grantlar va investitsiyalar topshirildi. Ikki tanlov doirasida yurtimiz va xalqaro miqyosdagi innovatorlardan 1 800 dan ortiq ariza qabul qilingan edi. Saralash bosqichlaridan soʻng, President Tech Award boʻyicha 70 ta va umumiy 1 million dollarlik mukofot jamgʻarmasiga ega President AI Award boʻyicha 15 ta ilgʻor loyiha gʻoliblikni qoʻlga kiritdi.
+
+### Mutaxassislar va biznes uchun ahamiyati
+
+Tadbir davomida sun’iy intellekt va texnologiya yoʻnalishidagi eng yaxshi ishlanmalar e’lon qilindi. Xususan, President AI Award yoʻnalishida ZaminTwin.ai, Plasma AI, Darsli.uz, Mammo AI va Fermopolis kabi loyihalar oʻz yoʻnalishlarida birinchi oʻrinlarni egalladi. Shuningdek, President Tech Award doirasidagi sun’iy intellekt nominatsiyasida DeepSales, TIRGO hamda Business Robots AI jamoalari munosib deb topildi. Ushbu moliyaviy resurslar va grantlar nafaqat gʻolib jamoalarni ragʻbatlantiradi, balki mamlakatimizda raqamli iqtisodiyotni rivojlantirish hamda ilgʻor xizmatlarni yoʻlga qoʻyish yoʻlida muhim qadam boʻlib xizmat qiladi.
+
+### Oʻzbekiston bozori uchun xulosa
+
+Siz uchun taqdim etilayotgan bunday keng koʻlamli investitsiyalar mahalliy IT bozorining salohiyatini yanada oshiradi. Agar Siz ham oʻz startapingizni rivoantirishni rejalashtirayotgan boʻlsangiz, jamoangiz bilan sun’iy intellekt va amaliy raqamli yechimlarga e’tibor qaratishingiz kutilgan natijalarga erishishda muhim omil boʻladi. Kelgusida bunday tashabbuslar Oʻzbekistonni mintaqdagi yetakchi texnologiya markaziga aylantirishga munosib hissa qoʻshadi.
+
+### DeepSeek dasturlash agentlari uchun V4.1 Flash modelini chiqardi
+- Manzil: https://ainoma.uz/yangiliklar/deepseek-v4-1-flash-dasturlash-agentlari-uchun-taqdim-etildi-2026/
+- Sana: 2026-12-14 | Kategoriya: Texnologiya
+- Birlamchi manba: [DeepSeek Hugging Face](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- Qisqacha: DeepSeek tomonidan taqdim etilgan yangi V4.1 Flash modeli dasturlash agentlari va parallel vositalar uchun yuqori samaradorlik koʻrsatkichlarini ta’minlaydi.
+- Asosiy faktlar:
+  - DeepSeek-V4.1-Flash-1214 modeli MIT ochiq litsenziyasi ostida ishga tushirildi.
+  - Terminal-Bench 4.1 sinovida koʻrsatkich 39,2 foizdan 61,1 foizgacha oshdi.
+  - Model 1 million tokenli kontekst oynasini va parallel ravishda vositalarni chaqirishni qoʻllab-quvvatlaydi.
+
+### Nima boʻldi?
+
+DeepSeek jamoasi 2026-yil 14-dekabr kuni dasturlash agentlari, kompyuter interfeysidan foydalanish hamda vositalarni parallel chaqirish uchun maxsus moslashtirilgan DeepSeek-V4.1-Flash-1214 modelini rasman taqdim etdi. Mazkur yangi versiya MIT ochiq litsenziyasi asosida tarqatilmoqda va dasturlash sohasidagi vazifalarni bajarishda sezilarli oʻzgarishlarni olib kelmoqda. Rasmiy test natijalariga koʻra, model Terminal-Bench 4.1 sinovida avvalgi 39,2 foiz natijani 61,1 foizgacha koʻtargan boʻlsa, OSWorld V2.1 desktop agentlari testida 83,3 foiz, SWE-sweep boʻyicha 13,1 foiz va THU-ResearchMath boʻyicha 65,7 foiz natija qayd etdi.
+
+### Mutaxassislar va biznes uchun ahamiyati
+
+Siz uchun bu texnologiya koʻp bosqichli dasturlash vazifalarini tezroq va samaraliroq hal qilish imkonini beradi. Model 1 million tokenli keng kontekst oynasini qoʻllab-quvvatlaydi, bu esa yirik loyihalarni tahlil qilishda muhim ahamiyat kasb etadi. Shuningdek, parallel tool calling (vositalarni parallel chaqirish) imkoniyati tufayli dasturlash agentlari bir vaqtning oʻzida bir nechta buyruq va jarayonlarni xatosiz bajarishi ta’minlanadi.
+
+### Oʻzbekiston bozori uchun xulosa
+
+Oʻzbekistondagi dasturchilar va texnologik kompaniyalar ushbu ochiq litsenziyali model yordamida oʻz ish jarayonlarini avtomatlashtirishlari mumkin. Agar Siz murakkab dasturiy ta’minot mahsulotlarini ishlab chiqish bilan shugʻullansangiz, DeepSeek-V4.1-Flash-1214 modeli kundalik vazifalarni tezlashtirish va sun’iy intellekt agentlarini joriy etishda qulay vosita boʻlib xizmat qiladi.
+
 ### Claude modellarida dastlabki oʻqitish xavflari aniqlandi
 - Manzil: https://ainoma.uz/yangiliklar/anthropic-claude-modellarida-dastlabki-oqitish-xavflarini-aniqladi-2026/
 - Sana: 2026-12-13 | Kategoriya: Texnologiya
