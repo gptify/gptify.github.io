@@ -369,7 +369,10 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "Sun’iy intellekt kelajak kasblariga qanday ta’sir qilmoqda", u: "yangiliklar/suniy-intellekt-va-mehnat-bozori-transformatsiyasi-2026/", k: "sun’iy intellekt kelajak kasblariga qanday ta’sir qilmoqda texnologiya daryo.uz xalqaro tashkilotlar tahliliga koʻra, generativ sun’iy intellekt texnologiyalari jahon miqyosida yuz" },
+  { t: "OpenAI kompyuterni boshqaradigan Skydive tizimini chiqardi", u: "yangiliklar/openai-kompyuterni-boshqaradigan-skydive-tizimini-chiqardi-2026/", k: "openai kompyuterni boshqaradigan skydive tizimini chiqardi texnologiya openai openai macos uchun taqdim etgan yangi skydive tizimi kompyuterni real vaqtda ovozli va video oqim or" },
   { t: "Oʻzbekistonda 85 ta startapga 6 million dollar ajratildi", u: "yangiliklar/ozbekistonda-85-ta-startapga-6-million-dollar-ajratildi-2026/", k: "oʻzbekistonda 85 ta startapga 6 million dollar ajratildi texnologiya uzdaily.uz oʻzbekistonda oʻtkazilgan yirik tanlovlar doirasida 85 ta istiqbolli startapga jami 6 million dollar" },
   { t: "DeepSeek dasturlash agentlari uchun V4.1 Flash modelini chiqardi", u: "yangiliklar/deepseek-v4-1-flash-dasturlash-agentlari-uchun-taqdim-etildi-2026/", k: "deepseek dasturlash agentlari uchun v4.1 flash modelini chiqardi texnologiya deepseek hugging face deepseek tomonidan taqdim etilgan yangi v4.1 flash modeli dasturlash agentlari va parallel vositalar" },
   { t: "Claude modellarida dastlabki oʻqitish xavflari aniqlandi", u: "yangiliklar/anthropic-claude-modellarida-dastlabki-oqitish-xavflarini-aniqladi-2026/", k: "claude modellarida dastlabki oʻqitish xavflari aniqlandi texnologiya anthropic alignment science anthropic tadqiqotchilari dastlabki oʻqitish ma’lumotlari claude modellaridagi xavfli xatti-harakatl" },

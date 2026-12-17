@@ -3353,6 +3353,50 @@ Agar computer-use agentidan foydalanayotgan boʻlsangiz, uning sozlamalarini och
 
 ## Yangiliklar Arxivi
 
+### Sun’iy intellekt kelajak kasblariga qanday ta’sir qilmoqda
+- Manzil: https://ainoma.uz/yangiliklar/suniy-intellekt-va-mehnat-bozori-transformatsiyasi-2026/
+- Sana: 2026-12-17 | Kategoriya: Texnologiya
+- Birlamchi manba: [Daryo.uz](https://daryo.uz/2026/12/15/suniy-intellekt-inqilobi-qaysi-kasb-egalari-ishsiz-qolishi-mumkin-u-kimning-ornini-robot-bosa-olmaydi/)
+- Qisqacha: Xalqaro tashkilotlar tahliliga koʻra, generativ sun’iy intellekt texnologiyalari jahon miqyosida yuzlab millionlab ish oʻrinlariga ta’sir koʻrsatib, mehnat bozorini tubdan oʻzgartirmoqda.
+- Asosiy faktlar:
+  - Jahon ishchi kuchining 24 foizi generativ sun’iy intellekt ta’siriga tushdi.
+  - Buxgalterlar, tahlilchilar va tarjimonlar faoliyati avtomatlashuv xavfi ostida.
+  - Jismoniy koʻnikmalar talab etiladigan sohalar yuqori darajada himoyalangan.
+
+### Nima boʻldi?
+
+Daryo.uz e’lon qilgan tahlilga koʻra, Xalqaro mehnat tashkiloti (XMT) hisobotida jahon ishchi kuchining 24 foizi — taxminan 834 million ish oʻrni generativ sun’iy intellekt ta’siriga tushgani qayd etilgan. Global miqyosda kasblarning 3,3 foizi, boy davlatlarda esa 6,2 foizi toʻliq avtomatlashishi mumkin. Shu bilan birga, Jahon iqtisodiy forumining dekabr hisobotida besh yil ichida qoʻshimcha 400 mingga yaqin yangi ish oʻrni shakllanishi kutilmoqda.
+
+### Mutaxassislar va biznes uchun ahamiyati
+
+Buxgalterlar, kotiblar, tahlilchilar hamda dizayner, tarjimon va muharrirlik ishlari koʻproq oʻzgarishga duch kelmoqda. Yevropa va Markaziy Osiyoda ayollar band boʻlgan ish oʻrinlarining 38 foizi mazkur jarayon ta’siri ostida qolmoqda. Bunga qarshi ravishda, hunarmandlar, quruvchilar, qishloq xoʻjaligi va tibbiyot mutaxassislari jismoniy koʻnikmalar talab etilishi sababli yuqori himoyaga ega ekanligi koʻrsatilgan.
+
+### Oʻzbekiston bozori uchun xulosa
+
+Siz oʻz faoliyatingizni rejalashtirishda ushbu global tendensiyalarni inobatga olishingiz muhim. Sun’iy intellekt keltirib chiqarayotgan oʻzgarishlarga moslashish, raqamli koʻnikmalarni oʻzlashtirish va yangi imkoniyatlardan foydalanish orqali Siz va Sizning jamoangiz biznesda yuqori samaradorlikka erishishi mumkin.
+
+### OpenAI kompyuterni boshqaradigan Skydive tizimini chiqardi
+- Manzil: https://ainoma.uz/yangiliklar/openai-kompyuterni-boshqaradigan-skydive-tizimini-chiqardi-2026/
+- Sana: 2026-12-17 | Kategoriya: Texnologiya
+- Birlamchi manba: [OpenAI](https://openai.com/index/meet-skydive/)
+- Qisqacha: OpenAI macOS uchun taqdim etgan yangi Skydive tizimi kompyuterni real vaqtda ovozli va video oqim orqali boshqarish imkonini beradi.
+- Asosiy faktlar:
+  - Skydive interfeysi ekranning jonli video oqimini va ovozli buyruq tokenlarini toʻgʻridan-toʻgʻri qabul qiladi.
+  - Tizim Default rejimida 17 baravar, Fastest rejimida esa 26 baravar tezroq javob beradi.
+  - Foydalanuvchi istalgan soniyada sichqonchani qimirlatib boshqaruvni oʻz qoʻliga olishi mumkin.
+
+### Nima boʻldi?
+
+OpenAI kompaniyasi macOS uchun moʻljallangan ChatGPT desktop ilovasida kompyuterni real vaqtda boshqara oladigan Skydive interfeysini ishga tushirdi. Avvalgi skrinshot olishga asoslangan tizimlardan farqli oʻlaroq, yangi ishlanma ekranning jonli video oqimini hamda ovozli buyruq tokenlarini toʻgʻridan-toʻgʻri qabul qilish imkoniyatiga ega. GPT-6.1 Terra asosida ishlaydigan bu vosita foydalanuvchi buyruqlarini juda yuqori tezlikda bajaradi.
+
+### Mutaxassislar va biznes uchun ahamiyati
+
+Mazkur tizim ish unumdorligini keskin oshirishga xizmat qiladi. U Default rejimida 17 baravar, Fastest rejimida esa 26 baravar tezroq javob qaytaradi. Shuningdek, OSWorld 2.1 vazifalarini avvalgi 11 daqiqa oʻrniga taxminan 2 daqiqada bajarishga erishildi. Xavfsizlik masalalariga ham alohida e’tibor qaratilgan boʻlib, ekran videosi va mikrofon ovozi saqlanmaydi, foydalanuvchi esa istalgan soniyada sichqonchani qimirlatib boshqaruvni toʻgʻridan-toʻgʻri qaytarib olishi mumkin.
+
+### Oʻzbekiston bozori uchun xulosa
+
+Siz uchun bu kabi ilgʻor texnologiyalar kundalik vazifalarni avtomatlashtirish va ish jarayonlarini optimallashtirishda muhim qadam boʻlib xizmat qiladi. Mahalliy dasturchilar va biznes rahbarlari ish jarayonini tezlashtirish uchun ushbu yangi imkoniyatlarni oʻz faoliyatlariga tatbiq etishlari maqsadga muvofiqdir.
+
 ### Oʻzbekistonda 85 ta startapga 6 million dollar ajratildi
 - Manzil: https://ainoma.uz/yangiliklar/ozbekistonda-85-ta-startapga-6-million-dollar-ajratildi-2026/
 - Sana: 2026-12-14 | Kategoriya: Texnologiya

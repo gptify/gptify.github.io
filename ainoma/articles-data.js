@@ -1,6 +1,92 @@
 // AiNoma Central Content Database
 // Managed atomically by src.ainoma_autopilot.store
 window.AINOMA_ARTICLES = {
+  "suniy-intellekt-va-mehnat-bozori-transformatsiyasi-2026": {
+    "id": "suniy-intellekt-va-mehnat-bozori-transformatsiyasi-2026",
+    "slug": "suniy-intellekt-va-mehnat-bozori-transformatsiyasi-2026",
+    "title": "Sun’iy intellekt kelajak kasblariga qanday ta’sir qilmoqda",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "Sun’iy intellekt kelajak kasblariga qanday ta’sir qilmoqda",
+    "meta_description": "Xalqaro tashkilotlar tahliliga koʻra, generativ sun’iy intellekt texnologiyalari jahon miqyosida yuzlab millionlab ish oʻrinlariga ta’sir koʻrsatib, mehnat bozorini tubdan oʻzgartirmoqda.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-15",
+    "source_date": "2026-12-15",
+    "source_published_date": "2026-12-15",
+    "date": "2026-12-17",
+    "publish_date": "2026-12-17",
+    "ainoma_published_date": "2026-12-17",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Xalqaro tashkilotlar tahliliga koʻra, generativ sun’iy intellekt texnologiyalari jahon miqyosida yuzlab millionlab ish oʻrinlariga ta’sir koʻrsatib, mehnat bozorini tubdan oʻzgartirmoqda.",
+    "img": "assets/editorial_suniy-intellekt-va-mehnat-bozori-transformatsiyasi-2026.jpg",
+    "imgAlt": "Sun’iy intellekt kelajak kasblariga qanday ta’sir qilmoqda",
+    "qisqacha": [
+      "Jahon ishchi kuchining 24 foizi generativ sun’iy intellekt ta’siriga tushdi.",
+      "Buxgalterlar, tahlilchilar va tarjimonlar faoliyati avtomatlashuv xavfi ostida.",
+      "Jismoniy koʻnikmalar talab etiladigan sohalar yuqori darajada himoyalangan."
+    ],
+    "primary_source": {
+      "name": "Daryo.uz",
+      "title": "Sun’iy intellekt kelajak kasblariga qanday ta’sir qilmoqda",
+      "url": "https://daryo.uz/2026/12/15/suniy-intellekt-inqilobi-qaysi-kasb-egalari-ishsiz-qolishi-mumkin-u-kimning-ornini-robot-bosa-olmaydi/",
+      "date": "2026-12-15",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-17",
+    "body": "<h2>Nima boʻldi?</h2><p>Daryo.uz e’lon qilgan tahlilga koʻra, Xalqaro mehnat tashkiloti (XMT) hisobotida jahon ishchi kuchining 24 foizi — taxminan 834 million ish oʻrni generativ sun’iy intellekt ta’siriga tushgani qayd etilgan. Global miqyosda kasblarning 3,3 foizi, boy davlatlarda esa 6,2 foizi toʻliq avtomatlashishi mumkin. Shu bilan birga, Jahon iqtisodiy forumining dekabr hisobotida besh yil ichida qoʻshimcha 400 mingga yaqin yangi ish oʻrni shakllanishi kutilmoqda.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Buxgalterlar, kotiblar, tahlilchilar hamda dizayner, tarjimon va muharrirlik ishlari koʻproq oʻzgarishga duch kelmoqda. Yevropa va Markaziy Osiyoda ayollar band boʻlgan ish oʻrinlarining 38 foizi mazkur jarayon ta’siri ostida qolmoqda. Bunga qarshi ravishda, hunarmandlar, quruvchilar, qishloq xoʻjaligi va tibbiyot mutaxassislari jismoniy koʻnikmalar talab etilishi sababli yuqori himoyaga ega ekanligi koʻrsatilgan.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz oʻz faoliyatingizni rejalashtirishda ushbu global tendensiyalarni inobatga olishingiz muhim. Sun’iy intellekt keltirib chiqarayotgan oʻzgarishlarga moslashish, raqamli koʻnikmalarni oʻzlashtirish va yangi imkoniyatlardan foydalanish orqali Siz va Sizning jamoangiz biznesda yuqori samaradorlikka erishishi mumkin.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>Daryo.uz e’lon qilgan tahlilga koʻra, Xalqaro mehnat tashkiloti (XMT) hisobotida jahon ishchi kuchining 24 foizi — taxminan 834 million ish oʻrni generativ sun’iy intellekt ta’siriga tushgani qayd etilgan. Global miqyosda kasblarning 3,3 foizi, boy davlatlarda esa 6,2 foizi toʻliq avtomatlashishi mumkin. Shu bilan birga, Jahon iqtisodiy forumining dekabr hisobotida besh yil ichida qoʻshimcha 400 mingga yaqin yangi ish oʻrni shakllanishi kutilmoqda.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Buxgalterlar, kotiblar, tahlilchilar hamda dizayner, tarjimon va muharrirlik ishlari koʻproq oʻzgarishga duch kelmoqda. Yevropa va Markaziy Osiyoda ayollar band boʻlgan ish oʻrinlarining 38 foizi mazkur jarayon ta’siri ostida qolmoqda. Bunga qarshi ravishda, hunarmandlar, quruvchilar, qishloq xoʻjaligi va tibbiyot mutaxassislari jismoniy koʻnikmalar talab etilishi sababli yuqori himoyaga ega ekanligi koʻrsatilgan.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz oʻz faoliyatingizni rejalashtirishda ushbu global tendensiyalarni inobatga olishingiz muhim. Sun’iy intellekt keltirib chiqarayotgan oʻzgarishlarga moslashish, raqamli koʻnikmalarni oʻzlashtirish va yangi imkoniyatlardan foydalanish orqali Siz va Sizning jamoangiz biznesda yuqori samaradorlikka erishishi mumkin.</p>"
+  },
+  "openai-kompyuterni-boshqaradigan-skydive-tizimini-chiqardi-2026": {
+    "id": "openai-kompyuterni-boshqaradigan-skydive-tizimini-chiqardi-2026",
+    "slug": "openai-kompyuterni-boshqaradigan-skydive-tizimini-chiqardi-2026",
+    "title": "OpenAI kompyuterni boshqaradigan Skydive tizimini chiqardi",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "OpenAI kompyuterni boshqaradigan Skydive tizimini chiqardi",
+    "meta_description": "OpenAI macOS uchun taqdim etgan yangi Skydive tizimi kompyuterni real vaqtda ovozli va video oqim orqali boshqarish imkonini beradi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-14",
+    "source_date": "2026-12-14",
+    "source_published_date": "2026-12-14",
+    "date": "2026-12-17",
+    "publish_date": "2026-12-17",
+    "ainoma_published_date": "2026-12-17",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "OpenAI macOS uchun taqdim etgan yangi Skydive tizimi kompyuterni real vaqtda ovozli va video oqim orqali boshqarish imkonini beradi.",
+    "img": "assets/editorial_openai-kompyuterni-boshqaradigan-skydive-tizimini-chiqardi-2026.jpg",
+    "imgAlt": "OpenAI kompyuterni boshqaradigan Skydive tizimini chiqardi",
+    "qisqacha": [
+      "Skydive interfeysi ekranning jonli video oqimini va ovozli buyruq tokenlarini toʻgʻridan-toʻgʻri qabul qiladi.",
+      "Tizim Default rejimida 17 baravar, Fastest rejimida esa 26 baravar tezroq javob beradi.",
+      "Foydalanuvchi istalgan soniyada sichqonchani qimirlatib boshqaruvni oʻz qoʻliga olishi mumkin."
+    ],
+    "primary_source": {
+      "name": "OpenAI",
+      "title": "OpenAI kompyuterni boshqaradigan Skydive tizimini chiqardi",
+      "url": "https://openai.com/index/meet-skydive/",
+      "date": "2026-12-14",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-17",
+    "body": "<h2>Nima boʻldi?</h2><p>OpenAI kompaniyasi macOS uchun moʻljallangan ChatGPT desktop ilovasida kompyuterni real vaqtda boshqara oladigan Skydive interfeysini ishga tushirdi. Avvalgi skrinshot olishga asoslangan tizimlardan farqli oʻlaroq, yangi ishlanma ekranning jonli video oqimini hamda ovozli buyruq tokenlarini toʻgʻridan-toʻgʻri qabul qilish imkoniyatiga ega. GPT-6.1 Terra asosida ishlaydigan bu vosita foydalanuvchi buyruqlarini juda yuqori tezlikda bajaradi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Mazkur tizim ish unumdorligini keskin oshirishga xizmat qiladi. U Default rejimida 17 baravar, Fastest rejimida esa 26 baravar tezroq javob qaytaradi. Shuningdek, OSWorld 2.1 vazifalarini avvalgi 11 daqiqa oʻrniga taxminan 2 daqiqada bajarishga erishildi. Xavfsizlik masalalariga ham alohida e’tibor qaratilgan boʻlib, ekran videosi va mikrofon ovozi saqlanmaydi, foydalanuvchi esa istalgan soniyada sichqonchani qimirlatib boshqaruvni toʻgʻridan-toʻgʻri qaytarib olishi mumkin.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu kabi ilgʻor texnologiyalar kundalik vazifalarni avtomatlashtirish va ish jarayonlarini optimallashtirishda muhim qadam boʻlib xizmat qiladi. Mahalliy dasturchilar va biznes rahbarlari ish jarayonini tezlashtirish uchun ushbu yangi imkoniyatlarni oʻz faoliyatlariga tatbiq etishlari maqsadga muvofiqdir.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>OpenAI kompaniyasi macOS uchun moʻljallangan ChatGPT desktop ilovasida kompyuterni real vaqtda boshqara oladigan Skydive interfeysini ishga tushirdi. Avvalgi skrinshot olishga asoslangan tizimlardan farqli oʻlaroq, yangi ishlanma ekranning jonli video oqimini hamda ovozli buyruq tokenlarini toʻgʻridan-toʻgʻri qabul qilish imkoniyatiga ega. GPT-6.1 Terra asosida ishlaydigan bu vosita foydalanuvchi buyruqlarini juda yuqori tezlikda bajaradi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Mazkur tizim ish unumdorligini keskin oshirishga xizmat qiladi. U Default rejimida 17 baravar, Fastest rejimida esa 26 baravar tezroq javob qaytaradi. Shuningdek, OSWorld 2.1 vazifalarini avvalgi 11 daqiqa oʻrniga taxminan 2 daqiqada bajarishga erishildi. Xavfsizlik masalalariga ham alohida e’tibor qaratilgan boʻlib, ekran videosi va mikrofon ovozi saqlanmaydi, foydalanuvchi esa istalgan soniyada sichqonchani qimirlatib boshqaruvni toʻgʻridan-toʻgʻri qaytarib olishi mumkin.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu kabi ilgʻor texnologiyalar kundalik vazifalarni avtomatlashtirish va ish jarayonlarini optimallashtirishda muhim qadam boʻlib xizmat qiladi. Mahalliy dasturchilar va biznes rahbarlari ish jarayonini tezlashtirish uchun ushbu yangi imkoniyatlarni oʻz faoliyatlariga tatbiq etishlari maqsadga muvofiqdir.</p>"
+  },
   "ozbekistonda-85-ta-startapga-6-million-dollar-ajratildi-2026": {
     "id": "ozbekistonda-85-ta-startapga-6-million-dollar-ajratildi-2026",
     "slug": "ozbekistonda-85-ta-startapga-6-million-dollar-ajratildi-2026",
