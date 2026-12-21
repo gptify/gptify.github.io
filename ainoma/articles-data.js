@@ -1,6 +1,92 @@
 // AiNoma Central Content Database
 // Managed atomically by src.ainoma_autopilot.store
 window.AINOMA_ARTICLES = {
+  "openai-voyager-va-gpt-ada-modelini-taqdim-etdi-2026": {
+    "id": "openai-voyager-va-gpt-ada-modelini-taqdim-etdi-2026",
+    "slug": "openai-voyager-va-gpt-ada-modelini-taqdim-etdi-2026",
+    "title": "OpenAI Voyager dasturi va GPT-Ada modelini taqdim etdi",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "OpenAI Voyager dasturi va GPT-Ada modelini taqdim etdi",
+    "meta_description": "OpenAI hamkor kompaniyalar uchun laboratoriya darajasidagi Voyager dasturini va noldan protsessor yadrosini loyihalashga qodir boʻlgan GPT-Ada modelini e’lon qildi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-21",
+    "source_date": "2026-12-21",
+    "source_published_date": "2026-12-21",
+    "date": "2026-12-21",
+    "publish_date": "2026-12-21",
+    "ainoma_published_date": "2026-12-21",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "OpenAI hamkor kompaniyalar uchun laboratoriya darajasidagi Voyager dasturini va noldan protsessor yadrosini loyihalashga qodir boʻlgan GPT-Ada modelini e’lon qildi.",
+    "img": "assets/editorial_openai-voyager-va-gpt-ada-modelini-taqdim-etdi-2026.jpg",
+    "imgAlt": "OpenAI Voyager dasturi va GPT-Ada modelini taqdim etdi",
+    "qisqacha": [
+      "OpenAI hamkor tashkilotlarga laboratoriya darajasidagi Voyager dasturini taqdim etdi.",
+      "Ada Lavleys sharafiga nomlangan GPT-Ada modeli yozma topshiriqdan RISC-V protsessor yadrosini loyihalab, Linux tizimini ishga tushira oldi.",
+      "GPT-Ada agentlari Codex ichida GPT-6.3 Astra tezligini 30 foizdan oshirib, robototexnika va 3D loyihalash muhitlarida oʻzini koʻrsatdi."
+    ],
+    "primary_source": {
+      "name": "OpenAI",
+      "title": "OpenAI Voyager dasturi va GPT-Ada modelini taqdim etdi",
+      "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596",
+      "date": "2026-12-21",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-21",
+    "body": "<h2>Nima boʻldi?</h2><p>OpenAI hamkor kompaniya va ilmiy tashkilotlarga laboratoriya darajasidagi ilgʻor imkoniyatlardan foydalanish imkonini beruvchi Voyager dasturini hamda uning ilk modeli — GPT-Ada ni e’lon qildi. Mashhur matematik Ada Lavleys sharafiga nomlangan ushbu model yozma texnik topshiriqdan noldan RISC-V protsessor yadrosini loyihalab, simulyatsiyada Linux tizimini muvaffaqiyatli ishga tushira oldi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Taqdim etilgan texnologiya amaliyotda yuqori samaradorlik koʻrsatmoqda. Xususan, GPT-Ada agentlari Codex ichida GPT-6.3 Astra tezligini 30 foizdan ortiqqa oshirdi. Shuningdek, ular notanish uy va ishlab chiqarish vazifalarida robotlarni boshqarish hamda Blender va Unreal Engine muhitida 3D loyihalar ishlab chiqish imkoniyatiga ega ekanligini namoyish etdi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu kabi yutuqlar sun’iy intellekt agentlari apparat ta’minoti va dasturiy injiniring jarayonlarini avtomatlashtirishda yangi bosqichga koʻtarilayotganini anglatadi. Agar Siz Oʻzbekiston IT va muhandislik bozorida raqobatbardosh boʻlishni istasangiz, ilgʻor arxitekturalar va avtomatlashtirilgan simulyatsiya muhitlarini oʻz ish jarayoningizga tatbiq etishni rejalashtirishingiz lozim.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>OpenAI hamkor kompaniya va ilmiy tashkilotlarga laboratoriya darajasidagi ilgʻor imkoniyatlardan foydalanish imkonini beruvchi Voyager dasturini hamda uning ilk modeli — GPT-Ada ni e’lon qildi. Mashhur matematik Ada Lavleys sharafiga nomlangan ushbu model yozma texnik topshiriqdan noldan RISC-V protsessor yadrosini loyihalab, simulyatsiyada Linux tizimini muvaffaqiyatli ishga tushira oldi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Taqdim etilgan texnologiya amaliyotda yuqori samaradorlik koʻrsatmoqda. Xususan, GPT-Ada agentlari Codex ichida GPT-6.3 Astra tezligini 30 foizdan ortiqqa oshirdi. Shuningdek, ular notanish uy va ishlab chiqarish vazifalarida robotlarni boshqarish hamda Blender va Unreal Engine muhitida 3D loyihalar ishlab chiqish imkoniyatiga ega ekanligini namoyish etdi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu kabi yutuqlar sun’iy intellekt agentlari apparat ta’minoti va dasturiy injiniring jarayonlarini avtomatlashtirishda yangi bosqichga koʻtarilayotganini anglatadi. Agar Siz Oʻzbekiston IT va muhandislik bozorida raqobatbardosh boʻlishni istasangiz, ilgʻor arxitekturalar va avtomatlashtirilgan simulyatsiya muhitlarini oʻz ish jarayoningizga tatbiq etishni rejalashtirishingiz lozim.</p>"
+  },
+  "ozbekiston-maktablarida-suniy-intellekt-asosidagi-virtual-oqituvchilar-2026": {
+    "id": "ozbekiston-maktablarida-suniy-intellekt-asosidagi-virtual-oqituvchilar-2026",
+    "slug": "ozbekiston-maktablarida-suniy-intellekt-asosidagi-virtual-oqituvchilar-2026",
+    "title": "Oʻzbekiston maktablarida sun’iy intellekt oʻqituvchilari joriy etiladi",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "Oʻzbekiston maktablarida sun’iy intellekt oʻqituvchilari joriy etiladi",
+    "meta_description": "Oʻzbekiston ta’lim tizimida sun’iy intellekt texnologiyalarini joriy etish orqali oʻquv jarayonini raqamlashtirish va ta’lim sifatini oshirish koʻzda tutilgan.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-21",
+    "source_date": "2026-12-21",
+    "source_published_date": "2026-12-21",
+    "date": "2026-12-21",
+    "publish_date": "2026-12-21",
+    "ainoma_published_date": "2026-12-21",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Oʻzbekiston ta’lim tizimida sun’iy intellekt texnologiyalarini joriy etish orqali oʻquv jarayonini raqamlashtirish va ta’lim sifatini oshirish koʻzda tutilgan.",
+    "img": "assets/editorial_ozbekiston-maktablarida-suniy-intellekt-asosidagi-virtual-oqituvchilar-2026.jpg",
+    "imgAlt": "Oʻzbekiston maktablarida sun’iy intellekt oʻqituvchilari joriy etiladi",
+    "qisqacha": [
+      "2027/2028-oʻquv yilidan boshlab 20 ta maktabda tajriba-sinov tariqasida virtual oʻqituvchilar ishga tushiriladi.",
+      "2030-yilga qadar loyiha 100 ta maktabni qamrab olib, 13 mingta kompyuter sinfi jihozlanadi.",
+      "Tizim oʻquvchilar bilimini avtomatik baholash va individual ta’lim traektoriyalarini ishlab chiqish imkonini beradi."
+    ],
+    "primary_source": {
+      "name": "Daryo.uz",
+      "title": "Oʻzbekiston maktablarida virtual oʻqituvchilar joriy etiladi",
+      "url": "https://daryo.uz/en/2026/12/21/uzbekistan-to-introduce-ai-powered-virtual-teachers-in-schools/",
+      "date": "2026-12-21",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-21",
+    "body": "<h2>Nima boʻldi?</h2><p>Prezidentning PQ-419-sonli qaroriga muvofiq, Oʻzbekiston ta’lim tizimida yangi bosqich boshlanmoqda. “Intellektual ta’lim muhiti” loyihasi doirasida sun’iy intellekt asosidagi virtual oʻqituvchilar maktablarga kirib keladi. Ushbu tizim dastlab olis hududlardagi 20 ta maktabda sinovdan oʻtkaziladi va 2030-yilga qadar qamrov 100 ta maktabgacha kengaytiriladi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Mazkur tashabbus nafaqat pedagogik, balki texnologik infratuzilmani rivojlantirishni ham taqozo etadi. 2027-yil 1-fevralgacha maktablarning internet tezligini oshirish va 13 mingta kompyuter sinfini jihozlash vazifasi belgilangan. Bu IT-kompaniyalar va tizim integratorlari uchun katta hajmdagi infratuzilmaviy loyihalarni amalga oshirish imkoniyatini ochadi. Sun’iy intellekt tizimi inson pedagoglari nazorati ostida ishlaydi, bu esa texnologiya va insoniy tajribaning uygʻunlashuvini ta’minlaydi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Virtual oʻqituvchilarning joriy etilishi ta’limdagi tengsizlikni qisqartirishga xizmat qiladi. Bilimdagi boʻshliqlarni aniqlash va individual tavsiyalar berish funksiyasi oʻquvchilarning oʻzlashtirish darajasini oshirishda muhim omil boʻladi. Biznes hamjamiyati uchun bu loyiha ta’lim texnologiyalari (EdTech) yoʻnalishida yangi yechimlar ishlab chiqish va mavjud tizimlarni modernizatsiya qilish uchun keng maydon hozirlaydi.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>Prezidentning PQ-419-sonli qaroriga muvofiq, Oʻzbekiston ta’lim tizimida yangi bosqich boshlanmoqda. “Intellektual ta’lim muhiti” loyihasi doirasida sun’iy intellekt asosidagi virtual oʻqituvchilar maktablarga kirib keladi. Ushbu tizim dastlab olis hududlardagi 20 ta maktabda sinovdan oʻtkaziladi va 2030-yilga qadar qamrov 100 ta maktabgacha kengaytiriladi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Mazkur tashabbus nafaqat pedagogik, balki texnologik infratuzilmani rivojlantirishni ham taqozo etadi. 2027-yil 1-fevralgacha maktablarning internet tezligini oshirish va 13 mingta kompyuter sinfini jihozlash vazifasi belgilangan. Bu IT-kompaniyalar va tizim integratorlari uchun katta hajmdagi infratuzilmaviy loyihalarni amalga oshirish imkoniyatini ochadi. Sun’iy intellekt tizimi inson pedagoglari nazorati ostida ishlaydi, bu esa texnologiya va insoniy tajribaning uygʻunlashuvini ta’minlaydi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Virtual oʻqituvchilarning joriy etilishi ta’limdagi tengsizlikni qisqartirishga xizmat qiladi. Bilimdagi boʻshliqlarni aniqlash va individual tavsiyalar berish funksiyasi oʻquvchilarning oʻzlashtirish darajasini oshirishda muhim omil boʻladi. Biznes hamjamiyati uchun bu loyiha ta’lim texnologiyalari (EdTech) yoʻnalishida yangi yechimlar ishlab chiqish va mavjud tizimlarni modernizatsiya qilish uchun keng maydon hozirlaydi.</p>"
+  },
   "suniy-intellekt-va-mehnat-bozori-transformatsiyasi-2026": {
     "id": "suniy-intellekt-va-mehnat-bozori-transformatsiyasi-2026",
     "slug": "suniy-intellekt-va-mehnat-bozori-transformatsiyasi-2026",

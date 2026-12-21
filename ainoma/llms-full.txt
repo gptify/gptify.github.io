@@ -3353,6 +3353,50 @@ Agar computer-use agentidan foydalanayotgan boʻlsangiz, uning sozlamalarini och
 
 ## Yangiliklar Arxivi
 
+### OpenAI Voyager dasturi va GPT-Ada modelini taqdim etdi
+- Manzil: https://ainoma.uz/yangiliklar/openai-voyager-va-gpt-ada-modelini-taqdim-etdi-2026/
+- Sana: 2026-12-21 | Kategoriya: Texnologiya
+- Birlamchi manba: [OpenAI](https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596)
+- Qisqacha: OpenAI hamkor kompaniyalar uchun laboratoriya darajasidagi Voyager dasturini va noldan protsessor yadrosini loyihalashga qodir boʻlgan GPT-Ada modelini e’lon qildi.
+- Asosiy faktlar:
+  - OpenAI hamkor tashkilotlarga laboratoriya darajasidagi Voyager dasturini taqdim etdi.
+  - Ada Lavleys sharafiga nomlangan GPT-Ada modeli yozma topshiriqdan RISC-V protsessor yadrosini loyihalab, Linux tizimini ishga tushira oldi.
+  - GPT-Ada agentlari Codex ichida GPT-6.3 Astra tezligini 30 foizdan oshirib, robototexnika va 3D loyihalash muhitlarida oʻzini koʻrsatdi.
+
+### Nima boʻldi?
+
+OpenAI hamkor kompaniya va ilmiy tashkilotlarga laboratoriya darajasidagi ilgʻor imkoniyatlardan foydalanish imkonini beruvchi Voyager dasturini hamda uning ilk modeli — GPT-Ada ni e’lon qildi. Mashhur matematik Ada Lavleys sharafiga nomlangan ushbu model yozma texnik topshiriqdan noldan RISC-V protsessor yadrosini loyihalab, simulyatsiyada Linux tizimini muvaffaqiyatli ishga tushira oldi.
+
+### Mutaxassislar va biznes uchun ahamiyati
+
+Taqdim etilgan texnologiya amaliyotda yuqori samaradorlik koʻrsatmoqda. Xususan, GPT-Ada agentlari Codex ichida GPT-6.3 Astra tezligini 30 foizdan ortiqqa oshirdi. Shuningdek, ular notanish uy va ishlab chiqarish vazifalarida robotlarni boshqarish hamda Blender va Unreal Engine muhitida 3D loyihalar ishlab chiqish imkoniyatiga ega ekanligini namoyish etdi.
+
+### Oʻzbekiston bozori uchun xulosa
+
+Siz uchun bu kabi yutuqlar sun’iy intellekt agentlari apparat ta’minoti va dasturiy injiniring jarayonlarini avtomatlashtirishda yangi bosqichga koʻtarilayotganini anglatadi. Agar Siz Oʻzbekiston IT va muhandislik bozorida raqobatbardosh boʻlishni istasangiz, ilgʻor arxitekturalar va avtomatlashtirilgan simulyatsiya muhitlarini oʻz ish jarayoningizga tatbiq etishni rejalashtirishingiz lozim.
+
+### Oʻzbekiston maktablarida sun’iy intellekt oʻqituvchilari joriy etiladi
+- Manzil: https://ainoma.uz/yangiliklar/ozbekiston-maktablarida-suniy-intellekt-asosidagi-virtual-oqituvchilar-2026/
+- Sana: 2026-12-21 | Kategoriya: Texnologiya
+- Birlamchi manba: [Daryo.uz](https://daryo.uz/en/2026/12/21/uzbekistan-to-introduce-ai-powered-virtual-teachers-in-schools/)
+- Qisqacha: Oʻzbekiston ta’lim tizimida sun’iy intellekt texnologiyalarini joriy etish orqali oʻquv jarayonini raqamlashtirish va ta’lim sifatini oshirish koʻzda tutilgan.
+- Asosiy faktlar:
+  - 2027/2028-oʻquv yilidan boshlab 20 ta maktabda tajriba-sinov tariqasida virtual oʻqituvchilar ishga tushiriladi.
+  - 2030-yilga qadar loyiha 100 ta maktabni qamrab olib, 13 mingta kompyuter sinfi jihozlanadi.
+  - Tizim oʻquvchilar bilimini avtomatik baholash va individual ta’lim traektoriyalarini ishlab chiqish imkonini beradi.
+
+### Nima boʻldi?
+
+Prezidentning PQ-419-sonli qaroriga muvofiq, Oʻzbekiston ta’lim tizimida yangi bosqich boshlanmoqda. “Intellektual ta’lim muhiti” loyihasi doirasida sun’iy intellekt asosidagi virtual oʻqituvchilar maktablarga kirib keladi. Ushbu tizim dastlab olis hududlardagi 20 ta maktabda sinovdan oʻtkaziladi va 2030-yilga qadar qamrov 100 ta maktabgacha kengaytiriladi.
+
+### Mutaxassislar va biznes uchun ahamiyati
+
+Mazkur tashabbus nafaqat pedagogik, balki texnologik infratuzilmani rivojlantirishni ham taqozo etadi. 2027-yil 1-fevralgacha maktablarning internet tezligini oshirish va 13 mingta kompyuter sinfini jihozlash vazifasi belgilangan. Bu IT-kompaniyalar va tizim integratorlari uchun katta hajmdagi infratuzilmaviy loyihalarni amalga oshirish imkoniyatini ochadi. Sun’iy intellekt tizimi inson pedagoglari nazorati ostida ishlaydi, bu esa texnologiya va insoniy tajribaning uygʻunlashuvini ta’minlaydi.
+
+### Oʻzbekiston bozori uchun xulosa
+
+Virtual oʻqituvchilarning joriy etilishi ta’limdagi tengsizlikni qisqartirishga xizmat qiladi. Bilimdagi boʻshliqlarni aniqlash va individual tavsiyalar berish funksiyasi oʻquvchilarning oʻzlashtirish darajasini oshirishda muhim omil boʻladi. Biznes hamjamiyati uchun bu loyiha ta’lim texnologiyalari (EdTech) yoʻnalishida yangi yechimlar ishlab chiqish va mavjud tizimlarni modernizatsiya qilish uchun keng maydon hozirlaydi.
+
 ### Sun’iy intellekt kelajak kasblariga qanday ta’sir qilmoqda
 - Manzil: https://ainoma.uz/yangiliklar/suniy-intellekt-va-mehnat-bozori-transformatsiyasi-2026/
 - Sana: 2026-12-17 | Kategoriya: Texnologiya

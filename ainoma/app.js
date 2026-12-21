@@ -370,7 +370,10 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "OpenAI Voyager dasturi va GPT-Ada modelini taqdim etdi", u: "yangiliklar/openai-voyager-va-gpt-ada-modelini-taqdim-etdi-2026/", k: "openai voyager dasturi va gpt-ada modelini taqdim etdi texnologiya openai openai hamkor kompaniyalar uchun laboratoriya darajasidagi voyager dasturini va noldan protsessor ya" },
+  { t: "Oʻzbekiston maktablarida sun’iy intellekt oʻqituvchilari joriy etiladi", u: "yangiliklar/ozbekiston-maktablarida-suniy-intellekt-asosidagi-virtual-oqituvchilar-2026/", k: "oʻzbekiston maktablarida sun’iy intellekt oʻqituvchilari joriy etiladi texnologiya daryo.uz oʻzbekiston ta’lim tizimida sun’iy intellekt texnologiyalarini joriy etish orqali oʻquv jarayonini r" },
   { t: "Sun’iy intellekt kelajak kasblariga qanday ta’sir qilmoqda", u: "yangiliklar/suniy-intellekt-va-mehnat-bozori-transformatsiyasi-2026/", k: "sun’iy intellekt kelajak kasblariga qanday ta’sir qilmoqda texnologiya daryo.uz xalqaro tashkilotlar tahliliga koʻra, generativ sun’iy intellekt texnologiyalari jahon miqyosida yuz" },
   { t: "OpenAI kompyuterni boshqaradigan Skydive tizimini chiqardi", u: "yangiliklar/openai-kompyuterni-boshqaradigan-skydive-tizimini-chiqardi-2026/", k: "openai kompyuterni boshqaradigan skydive tizimini chiqardi texnologiya openai openai macos uchun taqdim etgan yangi skydive tizimi kompyuterni real vaqtda ovozli va video oqim or" },
   { t: "Oʻzbekistonda 85 ta startapga 6 million dollar ajratildi", u: "yangiliklar/ozbekistonda-85-ta-startapga-6-million-dollar-ajratildi-2026/", k: "oʻzbekistonda 85 ta startapga 6 million dollar ajratildi texnologiya uzdaily.uz oʻzbekistonda oʻtkazilgan yirik tanlovlar doirasida 85 ta istiqbolli startapga jami 6 million dollar" },
