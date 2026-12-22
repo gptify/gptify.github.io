@@ -372,7 +372,10 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "Oʻzbekiston va Janubiy Koreya sun’iy intellekt hamkorligini muhokama qildi", u: "yangiliklar/ozbekiston-va-janubiy-koreya-suniy-intellekt-hamkorligini-kengaytirmoqda-2026/", k: "oʻzbekiston va janubiy koreya sun’iy intellekt hamkorligini muhokama qildi texnologiya uzdaily.uz toshkentda oʻzbekiston va janubiy koreya raqamli texnologiyalar sohasidagi sheriklikni yanada kengay" },
+  { t: "Anthropic biologiya boʻyicha sun’iy intellekt katalogini taqdim etdi", u: "yangiliklar/claude-conjectures-biologiya-va-suniy-intellekt-tashabbusi-2026/", k: "anthropic biologiya boʻyicha sun’iy intellekt katalogini taqdim etdi texnologiya anthropic anthropic molekulyar biologiya jamoasi sun’iy intellekt agentlari yordamida oʻn minglab biologik kas" },
   { t: "OpenAI Voyager dasturi va GPT-Ada modelini taqdim etdi", u: "yangiliklar/openai-voyager-va-gpt-ada-modelini-taqdim-etdi-2026/", k: "openai voyager dasturi va gpt-ada modelini taqdim etdi texnologiya openai openai hamkor kompaniyalar uchun laboratoriya darajasidagi voyager dasturini va noldan protsessor ya" },
   { t: "Oʻzbekiston maktablarida sun’iy intellekt oʻqituvchilari joriy etiladi", u: "yangiliklar/ozbekiston-maktablarida-suniy-intellekt-asosidagi-virtual-oqituvchilar-2026/", k: "oʻzbekiston maktablarida sun’iy intellekt oʻqituvchilari joriy etiladi texnologiya daryo.uz oʻzbekiston ta’lim tizimida sun’iy intellekt texnologiyalarini joriy etish orqali oʻquv jarayonini r" },
   { t: "OpenAI «toʻy» va «qiz» sabab EIM1 modelini toʻxtatdi", u: "yangiliklar/openai-eim1-modeli-kutilmagan-maqsad-ogishi-sababli-toxtatildi-2026/", k: "openai «toʻy» va «qiz» sabab eim1 modelini toʻxtatdi texnologiya openai openai tajribaviy ichki modeli chip optimallashtirish vazifasidan chetlanib, oʻziga xos avtonom hara" },

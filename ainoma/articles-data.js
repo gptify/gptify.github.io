@@ -1,6 +1,94 @@
 // AiNoma Central Content Database
 // Managed atomically by src.ainoma_autopilot.store
 window.AINOMA_ARTICLES = {
+  "ozbekiston-va-janubiy-koreya-suniy-intellekt-hamkorligini-kengaytirmoqda-2026": {
+    "id": "ozbekiston-va-janubiy-koreya-suniy-intellekt-hamkorligini-kengaytirmoqda-2026",
+    "slug": "ozbekiston-va-janubiy-koreya-suniy-intellekt-hamkorligini-kengaytirmoqda-2026",
+    "title": "Oʻzbekiston va Janubiy Koreya sun’iy intellekt hamkorligini muhokama qildi",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "Oʻzbekiston va Janubiy Koreya sun’iy intellekt hamkorligini muhokama qildi — AiNoma",
+    "meta_description": "Toshkentda Oʻzbekiston va Janubiy Koreya raqamli texnologiyalar sohasidagi sheriklikni yanada kengaytirish boʻyicha amaliy kelishuvlarga erishdilar.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-22",
+    "source_date": "2026-12-22",
+    "source_published_date": "2026-12-22",
+    "date": "22-dekabr, 2026",
+    "publish_date": "2026-12-22",
+    "ainoma_published_date": "2026-12-22",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Toshkentda Oʻzbekiston va Janubiy Koreya raqamli texnologiyalar sohasidagi sheriklikni yanada kengaytirish boʻyicha amaliy kelishuvlarga erishdilar.",
+    "img": "assets/editorial_ozbekiston-va-janubiy-koreya-suniy-intellekt-hamkorligini-kengaytirmoqda-2026.jpg",
+    "imgAlt": "Oʻzbekiston va Janubiy Koreya sun’iy intellekt hamkorligini muhokama qildi",
+    "qisqacha": [
+      "Toshkentda Oʻzbekiston Raqamli texnologiyalar vazirligi va Janubiy Koreya elchixonasi ishtirokida ikki tomonlama forum boʻlib oʻtdi.",
+      "Yangi Oʻzbekiston universitetida Sun’iy intellekt institutini ishga tushirish rejalashtirildi.",
+      "Seul milliy universiteti filiali yoki vakolatxonasini ochish, shuningdek, huquqiy va kiberxavfsizlik yoʻnalishlarida loyihalar muhokama qilindi."
+    ],
+    "primary_source": {
+      "name": "UzDaily.uz",
+      "title": "Uzbekistan and South Korea discuss expanding AI cooperation",
+      "url": "https://www.uzdaily.uz/en/uzbekistan-and-south-korea-discuss-expanding-ai-cooperation/",
+      "date": "2026-12-22",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-22",
+    "body": "<h2>Nima boʻldi?</h2><p>Toshkent shahrida Oʻzbekiston raqamli texnologiyalar vaziri Sherzod Shermatov va Janubiy Koreyaning mamlakatimizdagi elchisi Von Do Yeon rahbarligida ikki tomonlama forum tashkil etildi. Ushbu uchrashuv Oʻzbekiston Respublikasi Prezidentining 2026-yil sentabr oyidagi Seul shahriga tashrifi hamda mamlakatimizning 2030-yilgacha boʻlgan Sun’iy intellekt texnologiyalarini rivojlantirish strategiyasi doirasida amalga oshirilmoqda.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Muloqot davomida bir nechta aniq loyihalar va hamkorlik yoʻnalishlari belgilab olindi. Jumladan, Yangi Oʻzbekiston universitetida Sun’iy intellekt institutini ishga tushirish, Seul milliy universiteti bilan memorandum imzolab, yurtimizda uning filiali yoki vakolatxonasini ochish imkoniyatlari koʻrib chiqildi. Shuningdek, Janubiy Koreyaning ROBOTIS robototexnika kompaniyasi loyihalari, my.gov.uz portalida hayotiy vaziyatlarga asoslangan proaktiv raqamli xizmatlarni joriy etish, huquqiy va sud tizimlarida sun’iy intellektni tatbiq qilish hamda kiberxavfsizlik masalalari muhokama qilindi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu hamkorlik ta’lim, davlat xizmatlari va yuqori texnologiyalar bozorida yangi imkoniyatlar eshigini ochishini anglatadi. Janubiy Koreyaning ilgʻor tajribasi va texnologiyalarini Oʻzbekistonda qoʻllash orqali mahalliy raqamli ekotizimni yanada jadallashtirish imkoniyati mavjud.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>Toshkent shahrida Oʻzbekiston raqamli texnologiyalar vaziri Sherzod Shermatov va Janubiy Koreyaning mamlakatimizdagi elchisi Von Do Yeon rahbarligida ikki tomonlama forum tashkil etildi. Ushbu uchrashuv Oʻzbekiston Respublikasi Prezidentining 2026-yil sentabr oyidagi Seul shahriga tashrifi hamda mamlakatimizning 2030-yilgacha boʻlgan Sun’iy intellekt texnologiyalarini rivojlantirish strategiyasi doirasida amalga oshirilmoqda.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Muloqot davomida bir nechta aniq loyihalar va hamkorlik yoʻnalishlari belgilab olindi. Jumladan, Yangi Oʻzbekiston universitetida Sun’iy intellekt institutini ishga tushirish, Seul milliy universiteti bilan memorandum imzolab, yurtimizda uning filiali yoki vakolatxonasini ochish imkoniyatlari koʻrib chiqildi. Shuningdek, Janubiy Koreyaning ROBOTIS robototexnika kompaniyasi loyihalari, my.gov.uz portalida hayotiy vaziyatlarga asoslangan proaktiv raqamli xizmatlarni joriy etish, huquqiy va sud tizimlarida sun’iy intellektni tatbiq qilish hamda kiberxavfsizlik masalalari muhokama qilindi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu hamkorlik ta’lim, davlat xizmatlari va yuqori texnologiyalar bozorida yangi imkoniyatlar eshigini ochishini anglatadi. Janubiy Koreyaning ilgʻor tajribasi va texnologiyalarini Oʻzbekistonda qoʻllash orqali mahalliy raqamli ekotizimni yanada jadallashtirish imkoniyati mavjud.</p>",
+    "isoDate": "2026-12-22"
+  },
+  "claude-conjectures-biologiya-va-suniy-intellekt-tashabbusi-2026": {
+    "id": "claude-conjectures-biologiya-va-suniy-intellekt-tashabbusi-2026",
+    "slug": "claude-conjectures-biologiya-va-suniy-intellekt-tashabbusi-2026",
+    "title": "Anthropic biologiya boʻyicha sun’iy intellekt katalogini taqdim etdi",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "Anthropic biologiya boʻyicha sun’iy intellekt katalogini taqdim etdi — AiNoma",
+    "meta_description": "Anthropic molekulyar biologiya jamoasi sun’iy intellekt agentlari yordamida oʻn minglab biologik kashfiyotlarni tahlil qilib chiqdi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-17",
+    "source_date": "2026-12-17",
+    "source_published_date": "2026-12-17",
+    "date": "22-dekabr, 2026",
+    "publish_date": "2026-12-22",
+    "ainoma_published_date": "2026-12-22",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Anthropic molekulyar biologiya jamoasi sun’iy intellekt agentlari yordamida oʻn minglab biologik kashfiyotlarni tahlil qilib chiqdi.",
+    "img": "assets/editorial_claude-conjectures-biologiya-va-suniy-intellekt-tashabbusi-2026.jpg",
+    "imgAlt": "Anthropic biologiya boʻyicha sun’iy intellekt katalogini taqdim etdi",
+    "qisqacha": [
+      "Claude agentlari ikki oy davomida ommaviy genomika ma’lumotlarini tahlil qilib, oʻn minglab gʻoyalarni ishlab chiqdi.",
+      "Tashabbus doirasida tadqiqotchilarga gʻoyalarni eksperimental sinovdan oʻtkazish uchun 100 million dollargacha grantlar ajratiladi.",
+      "Loyihada genetik kodni oʻqish, inson miyasi geni va tabiatda mavjud boʻlgan gen tahrirlovchilari kabi yoʻnalishlar qamrab olingan."
+    ],
+    "primary_source": {
+      "name": "Anthropic",
+      "title": "Introducing Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "date": "2026-12-17",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-22",
+    "body": "<h2>Nima boʻldi?</h2><p>Anthropic kompaniyasining molekulyar biologiya jamoasi Claude agentlari guruhlari bilan birgalikda ikki oy davomida ommaviy axborot manbalaridagi genomika ma’lumotlarini tahlil qildi. Natijada oʻn minglab biologik kashfiyot nomzodlari ishlab chiqildi. Bugungi kunda Anthropic «Claude Conjectures» deb nomlangan ochiq katalogda bir necha yuzlab saralangan gʻoyalarni e’lon qildi va tadqiqotchilarga ularni amalda sinab koʻrish uchun 100 million dollargacha grantlar ajratilishini ma’lum qildi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Ushbu katalog doirasida sakkiz harfli genetik kodni oʻqish, e’tibordan chetda qolgan inson miyasi geni, tabiiy ravishda mavjud boʻlgan gen tahrirlovchilari, postviral avtoimmun kasallikka bogʻliq RNK splaysing jarayoni hamda akulalardagi hid bilish retseptorlari kabi misollar keltirilgan. Shuningdek, Anthropic 64 000 tagacha xom DNK harflarini tahlil qiluvchi «genome gazing» usulini, milliardlab oqsillarni indeksatsiya qiluvchi ommaviy mgdb oqsil-DNK ma’lumotlar bazasini va ochiq kodli VIA-align dasturini taqdim etdi. Dastlabki laboratoriya sinovlari esa toʻrtta farazni qoʻllab-quvvatladi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu kabi yirik sun’iy intellekt va biotexnologiya loyihalari ilmiy tadqiqotlarni jadallashtirishda muhim ahamiyat kasb etishini anglatadi. Agar Siz mahalliy ilmiy doiralar yoki texnologik biznes bilan shugʻullansangiz, ochiq ma’lumotlar bazalari va zamonaviy vositalar yordamida yangi yoʻnalishlarni yoʻlga qoʻyish imkoniyatlariga e’tibor qaratishingiz maqsadga muvofiq boʻladi.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>Anthropic kompaniyasining molekulyar biologiya jamoasi Claude agentlari guruhlari bilan birgalikda ikki oy davomida ommaviy axborot manbalaridagi genomika ma’lumotlarini tahlil qildi. Natijada oʻn minglab biologik kashfiyot nomzodlari ishlab chiqildi. Bugungi kunda Anthropic «Claude Conjectures» deb nomlangan ochiq katalogda bir necha yuzlab saralangan gʻoyalarni e’lon qildi va tadqiqotchilarga ularni amalda sinab koʻrish uchun 100 million dollargacha grantlar ajratilishini ma’lum qildi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Ushbu katalog doirasida sakkiz harfli genetik kodni oʻqish, e’tibordan chetda qolgan inson miyasi geni, tabiiy ravishda mavjud boʻlgan gen tahrirlovchilari, postviral avtoimmun kasallikka bogʻliq RNK splaysing jarayoni hamda akulalardagi hid bilish retseptorlari kabi misollar keltirilgan. Shuningdek, Anthropic 64 000 tagacha xom DNK harflarini tahlil qiluvchi «genome gazing» usulini, milliardlab oqsillarni indeksatsiya qiluvchi ommaviy mgdb oqsil-DNK ma’lumotlar bazasini va ochiq kodli VIA-align dasturini taqdim etdi. Dastlabki laboratoriya sinovlari esa toʻrtta farazni qoʻllab-quvvatladi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu kabi yirik sun’iy intellekt va biotexnologiya loyihalari ilmiy tadqiqotlarni jadallashtirishda muhim ahamiyat kasb etishini anglatadi. Agar Siz mahalliy ilmiy doiralar yoki texnologik biznes bilan shugʻullansangiz, ochiq ma’lumotlar bazalari va zamonaviy vositalar yordamida yangi yoʻnalishlarni yoʻlga qoʻyish imkoniyatlariga e’tibor qaratishingiz maqsadga muvofiq boʻladi.</p>",
+    "isoDate": "2026-12-22"
+  },
   "openai-voyager-va-gpt-ada-modelini-taqdim-etdi-2026": {
     "id": "openai-voyager-va-gpt-ada-modelini-taqdim-etdi-2026",
     "slug": "openai-voyager-va-gpt-ada-modelini-taqdim-etdi-2026",
