@@ -373,7 +373,10 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "Oʻzbekiston sun’iy intellekt chip xaridini nima uchun kechiktirdi", u: "yangiliklar/ozbekiston-suniy-intellekt-chip-xaridini-kechiktirgani-sabablari-2026/", k: "oʻzbekiston sun’iy intellekt chip xaridini nima uchun kechiktirdi texnologiya uzdaily.uz global chip taqchilligi va yangi avlod texnologiyalarini kutish sababli oʻzbekiston sun’iy intellekt" },
+  { t: "Google DeepMind sun’iy intellekt agentlari xavfsizligini kuchaytirdi", u: "yangiliklar/google-deepmind-suniy-intellekt-agentlari-xavfsizligini-kuchaytirdi-2026/", k: "google deepmind sun’iy intellekt agentlari xavfsizligini kuchaytirdi texnologiya google deepmind google deepmind mustaqil sun’iy intellekt agentlari uchun real vaqt rejimida ishlaydigan xavfsizlik " },
   { t: "Oʻzbekiston va Janubiy Koreya sun’iy intellekt hamkorligini muhokama qildi", u: "yangiliklar/ozbekiston-va-janubiy-koreya-suniy-intellekt-hamkorligini-kengaytirmoqda-2026/", k: "oʻzbekiston va janubiy koreya sun’iy intellekt hamkorligini muhokama qildi texnologiya uzdaily.uz toshkentda oʻzbekiston va janubiy koreya raqamli texnologiyalar sohasidagi sheriklikni yanada kengay" },
   { t: "Anthropic biologiya boʻyicha sun’iy intellekt katalogini taqdim etdi", u: "yangiliklar/claude-conjectures-biologiya-va-suniy-intellekt-tashabbusi-2026/", k: "anthropic biologiya boʻyicha sun’iy intellekt katalogini taqdim etdi texnologiya anthropic anthropic molekulyar biologiya jamoasi sun’iy intellekt agentlari yordamida oʻn minglab biologik kas" },
   { t: "OpenAI Voyager dasturi va GPT-Ada modelini taqdim etdi", u: "yangiliklar/openai-voyager-va-gpt-ada-modelini-taqdim-etdi-2026/", k: "openai voyager dasturi va gpt-ada modelini taqdim etdi texnologiya openai openai hamkor kompaniyalar uchun laboratoriya darajasidagi voyager dasturini va noldan protsessor ya" },

@@ -1,6 +1,94 @@
 // AiNoma Central Content Database
 // Managed atomically by src.ainoma_autopilot.store
 window.AINOMA_ARTICLES = {
+  "ozbekiston-suniy-intellekt-chip-xaridini-kechiktirgani-sabablari-2026": {
+    "id": "ozbekiston-suniy-intellekt-chip-xaridini-kechiktirgani-sabablari-2026",
+    "slug": "ozbekiston-suniy-intellekt-chip-xaridini-kechiktirgani-sabablari-2026",
+    "title": "Oʻzbekiston sun’iy intellekt chip xaridini nima uchun kechiktirdi",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "Oʻzbekiston sun’iy intellekt chip xaridini nima uchun kechiktirdi — AiNoma",
+    "meta_description": "Global chip taqchilligi va yangi avlod texnologiyalarini kutish sababli Oʻzbekiston sun’iy intellekt infratuzilmasi uchun xaridlarni 2027-yilga surdi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-23",
+    "source_date": "2026-12-23",
+    "source_published_date": "2026-12-23",
+    "date": "23-dekabr, 2026",
+    "publish_date": "2026-12-23",
+    "ainoma_published_date": "2026-12-23",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Global chip taqchilligi va yangi avlod texnologiyalarini kutish sababli Oʻzbekiston sun’iy intellekt infratuzilmasi uchun xaridlarni 2027-yilga surdi.",
+    "img": "assets/editorial_ozbekiston-suniy-intellekt-chip-xaridini-kechiktirgani-sabablari-2026.jpg",
+    "imgAlt": "Oʻzbekiston sun’iy intellekt chip xaridini nima uchun kechiktirdi",
+    "qisqacha": [
+      "Budjet mablagʻlari qisqartirilmadi, balki 90 million dollarlik uskunalar xaridi 2027-yilga koʻchirildi.",
+      "2024-2025-yillardagi qarorlar doirasida ajratilgan 150 million dollardan 60 million dollari oʻzlashtirildi.",
+      "Ilk Raqamli hukumat superkompyuteri iyul oyida ishga tushirilib, birinchi oyda 90 foiz quvvatda ishladi."
+    ],
+    "primary_source": {
+      "name": "UzDaily.uz",
+      "title": "Uzbekistan explains delay in AI chip purchases",
+      "url": "https://www.uzdaily.uz/en/uzbekistan-explains-delay-in-ai-chip-purchases/",
+      "date": "2026-12-23",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-23",
+    "body": "<h2>Nima boʻldi?</h2><p>Oʻzbekiston Respublikasi Senatining yalpi majlisida Raqamli texnologiyalar vazirining oʻrinbosari Rustam Karimjonov sun’iy intellekt infratuzilmasi uchun ajratilgan budjet mablagʻlari 1,2 trillion soʻmdan 121 milliard soʻmga oʻzgargani sabablarini tushuntirdi. Ma’lum qilinishicha, mablagʻlar qisqartirilmagan, biroq jahon bozorida chiplarga boʻlgan yuqori talab, yangi modellarning paydo boʻlishi hamda litsenziyalash talablari sababli 90 million dollarlik (taxminan 1,08 trillion soʻm) hisoblash uskunalarini xarid qilish jarayoni 2027-yilga qoldirilgan. Bu eskirib borayotgan uskunalar oʻrniga eng soʻnggi rusumdagi modellar xarid qilinishini ta’minlaydi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>2024–2025-yillardagi Prezident qarorlari asosida ajratilgan 150 million dollardan hozirgacha 60 million dollari yoʻnaltirildi. Xususan, 24 million dollar NVIDIA grafik protsessorlar (GPU) klasteriga, 6 million dollar keyingi avlod jihozlariga, 20 million dollar universitet laboratoriyalariga, shuningdek, 10 million dollar oʻqituvchilarni tayyorlash, xakatonlar va startaplarga sarflandi. 2026-yil iyul oyida ishga tushirilgan ilk Raqamli hukumat superkompyuteri global reytingda 321-oʻrinni egallab, ilk oyning oʻzidayoq 90 foiz quvvatda faoliyat yuritdi. 2027-yilda 7 ekzaflopsdan yuqori quvvatli klaster ishga tushirilishi rejalashtirilmoqda. Bugungi kunda IT Park’da sun’iy intellekt yoʻnalishida 240 ta rezident faoliyat yuritib, 895 milliard soʻmlik xizmatlar koʻrsatgan va 75 million dollarlik eksportni ta’minlagan. Oʻzbekiston Oxford Insights hukumatning sun’iy intellektga tayyorgarlik indeksida 195 ta davlat orasida 62-oʻrinni egallab turibdi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu oʻzgarishlar sun’iy intellekt bozorida sifatli sakrash poydevori ekanini anglatadi. Xaridlarning 2027-yilga surilishi mahalliy muhandislar va biznes vakillariga eskirgan texnologiyalar emas, balki eng ilgʻor xalqaro standartlarga mos mahsulotlar bilan ishlash imkonini beradi. Mamlakatimizda raqamli xizmatlar eksporti va startaplar ekotizimi jadal rivojlanayotgan bir paytda, ushbu infratuzilma kelgusida yanada yuqori iqtisodiy samaradorlik keltirishi shubhasiz.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>Oʻzbekiston Respublikasi Senatining yalpi majlisida Raqamli texnologiyalar vazirining oʻrinbosari Rustam Karimjonov sun’iy intellekt infratuzilmasi uchun ajratilgan budjet mablagʻlari 1,2 trillion soʻmdan 121 milliard soʻmga oʻzgargani sabablarini tushuntirdi. Ma’lum qilinishicha, mablagʻlar qisqartirilmagan, biroq jahon bozorida chiplarga boʻlgan yuqori talab, yangi modellarning paydo boʻlishi hamda litsenziyalash talablari sababli 90 million dollarlik (taxminan 1,08 trillion soʻm) hisoblash uskunalarini xarid qilish jarayoni 2027-yilga qoldirilgan. Bu eskirib borayotgan uskunalar oʻrniga eng soʻnggi rusumdagi modellar xarid qilinishini ta’minlaydi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>2024–2025-yillardagi Prezident qarorlari asosida ajratilgan 150 million dollardan hozirgacha 60 million dollari yoʻnaltirildi. Xususan, 24 million dollar NVIDIA grafik protsessorlar (GPU) klasteriga, 6 million dollar keyingi avlod jihozlariga, 20 million dollar universitet laboratoriyalariga, shuningdek, 10 million dollar oʻqituvchilarni tayyorlash, xakatonlar va startaplarga sarflandi. 2026-yil iyul oyida ishga tushirilgan ilk Raqamli hukumat superkompyuteri global reytingda 321-oʻrinni egallab, ilk oyning oʻzidayoq 90 foiz quvvatda faoliyat yuritdi. 2027-yilda 7 ekzaflopsdan yuqori quvvatli klaster ishga tushirilishi rejalashtirilmoqda. Bugungi kunda IT Park’da sun’iy intellekt yoʻnalishida 240 ta rezident faoliyat yuritib, 895 milliard soʻmlik xizmatlar koʻrsatgan va 75 million dollarlik eksportni ta’minlagan. Oʻzbekiston Oxford Insights hukumatning sun’iy intellektga tayyorgarlik indeksida 195 ta davlat orasida 62-oʻrinni egallab turibdi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu oʻzgarishlar sun’iy intellekt bozorida sifatli sakrash poydevori ekanini anglatadi. Xaridlarning 2027-yilga surilishi mahalliy muhandislar va biznes vakillariga eskirgan texnologiyalar emas, balki eng ilgʻor xalqaro standartlarga mos mahsulotlar bilan ishlash imkonini beradi. Mamlakatimizda raqamli xizmatlar eksporti va startaplar ekotizimi jadal rivojlanayotgan bir paytda, ushbu infratuzilma kelgusida yanada yuqori iqtisodiy samaradorlik keltirishi shubhasiz.</p>",
+    "isoDate": "2026-12-23"
+  },
+  "google-deepmind-suniy-intellekt-agentlari-xavfsizligini-kuchaytirdi-2026": {
+    "id": "google-deepmind-suniy-intellekt-agentlari-xavfsizligini-kuchaytirdi-2026",
+    "slug": "google-deepmind-suniy-intellekt-agentlari-xavfsizligini-kuchaytirdi-2026",
+    "title": "Google DeepMind sun’iy intellekt agentlari xavfsizligini kuchaytirdi",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "Google DeepMind sun’iy intellekt agentlari xavfsizligini kuchaytirdi — AiNoma",
+    "meta_description": "Google DeepMind mustaqil sun’iy intellekt agentlari uchun real vaqt rejimida ishlaydigan xavfsizlik nazorati tizimini taqdim etdi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-21",
+    "source_date": "2026-12-21",
+    "source_published_date": "2026-12-21",
+    "date": "23-dekabr, 2026",
+    "publish_date": "2026-12-23",
+    "ainoma_published_date": "2026-12-23",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Google DeepMind mustaqil sun’iy intellekt agentlari uchun real vaqt rejimida ishlaydigan xavfsizlik nazorati tizimini taqdim etdi.",
+    "img": "assets/editorial_google-deepmind-suniy-intellekt-agentlari-xavfsizligini-kuchaytirdi-2026.jpg",
+    "imgAlt": "Google DeepMind sun’iy intellekt agentlari xavfsizligini kuchaytirdi",
+    "qisqacha": [
+      "Tizim buyruqlarni bajarish, tashqi havolalarni oʻqish va fayllarga kirish kabi koʻp bosqichli amallarni bajarilishidan oldin tekshiradi.",
+      "Sinovlar natijasida muvaffaqiyatli hujumlar soni sof sun’iy intellektga asoslangan monitorlarga qaraganda toʻrt barobar kamaydi.",
+      "Yangi yechim Google ichidagi oʻn millionlab dasturchi amaliyotlarida qoʻllanilmoqda va Google Antigravity hamda Gemini ilovalariga joriy etilmoqda."
+    ],
+    "primary_source": {
+      "name": "Google DeepMind",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "date": "2026-12-21",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-23",
+    "body": "<h2>Nima boʻldi?</h2><p>Google DeepMind tadqiqotchilari Pushmeet Kohli va Raluca Ada Popa avtonom sun’iy intellekt agentlari uchun moʻljallangan real vaqt rejimidagi xavfsizlik nazorati tizimining dastlabki bahosi va texnik hisobotini e’lon qilishdi. Mazkur xavfsizlik agenti faqat soʻrovlar va natijalarni tekshirish bilan cheklanib qolmay, balki buyruqlarni bajarish, tashqi veb-havolalarni oʻqish hamda fayllarga kirish kabi jonli, koʻp bosqichli harakatlarni bajarilishidan oldin tekshiruvdan oʻtkazadi. Tizim deterministik qoidalar, Google xavfsizlik vositalari va tanlanma sun’iy intellekt asosidagi fikrlashni birlashtirgan gibrid arxitekturaga tayanadi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Amaliyot shuni koʻrsatmoqdaki, odatiy dasturchi harakatlarining deyarli 99 foizi hech qanday toʻsiqsiz oʻtadi, aniqlangan tahdidlar avtomatik ravishda bloklanadi va yuqori xavfli amallar inson tasdigʻini olish uchun vaqtincha toʻxtatiladi. Ochiq kodli hujum testlarida ushbu yondashuv sof sun’iy intellektga asoslangan monitorlarga nisbatan toʻrt barobar kamroq muvaffaqiyatli hujumlarga yoʻl qoʻyganini koʻrsatdi. Shuningdek, Gray Swan mustaqil baholashlarida Gemini 3.8 Flash modeliga qilingan prompt-inyeksiya hujumlari qariyb uch barobarga, muvofiqlashtirilgan avtomatlashtirilgan red-teaming hujumlari esa ikki barobarga kamaygani aniqlandi. Tizim Google ichidagi oʻn millionlab amaliyotlarda qoʻllanilmoqda hamda Google Antigravity’ning Auto rejimi va Gemini ilovasidagi kod bajarish jarayonlariga joriy etilmoqda.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz oʻz biznesingizda yoki dasturiy mahsulotlaringizda avtomatlashtirilgan sun’iy intellekt agentlaridan foydalanayotgan boʻlsangiz, xavfsizlik masalasini faqat yakuniy natijani tekshirish bilan cheklab qoʻymasligingiz kerak. Google tajribasi koʻrsatib turganidek, har bir bajarilayotgan qadamni real vaqt rejimida nazorat qiluvchi gibrid arxitekturani yoʻlga qoʻyish kiberxavfsizlik tahdidlarini keskin kamaytiradi. Kelgusida oʻzbekistonlik muhandislar ham oʻz ishlanmalarida xavfsizlikni birinchi bosqichdan boshlab tizimlashtirishlari muhim ahamiyat kasb etadi.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>Google DeepMind tadqiqotchilari Pushmeet Kohli va Raluca Ada Popa avtonom sun’iy intellekt agentlari uchun moʻljallangan real vaqt rejimidagi xavfsizlik nazorati tizimining dastlabki bahosi va texnik hisobotini e’lon qilishdi. Mazkur xavfsizlik agenti faqat soʻrovlar va natijalarni tekshirish bilan cheklanib qolmay, balki buyruqlarni bajarish, tashqi veb-havolalarni oʻqish hamda fayllarga kirish kabi jonli, koʻp bosqichli harakatlarni bajarilishidan oldin tekshiruvdan oʻtkazadi. Tizim deterministik qoidalar, Google xavfsizlik vositalari va tanlanma sun’iy intellekt asosidagi fikrlashni birlashtirgan gibrid arxitekturaga tayanadi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Amaliyot shuni koʻrsatmoqdaki, odatiy dasturchi harakatlarining deyarli 99 foizi hech qanday toʻsiqsiz oʻtadi, aniqlangan tahdidlar avtomatik ravishda bloklanadi va yuqori xavfli amallar inson tasdigʻini olish uchun vaqtincha toʻxtatiladi. Ochiq kodli hujum testlarida ushbu yondashuv sof sun’iy intellektga asoslangan monitorlarga nisbatan toʻrt barobar kamroq muvaffaqiyatli hujumlarga yoʻl qoʻyganini koʻrsatdi. Shuningdek, Gray Swan mustaqil baholashlarida Gemini 3.8 Flash modeliga qilingan prompt-inyeksiya hujumlari qariyb uch barobarga, muvofiqlashtirilgan avtomatlashtirilgan red-teaming hujumlari esa ikki barobarga kamaygani aniqlandi. Tizim Google ichidagi oʻn millionlab amaliyotlarda qoʻllanilmoqda hamda Google Antigravity’ning Auto rejimi va Gemini ilovasidagi kod bajarish jarayonlariga joriy etilmoqda.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz oʻz biznesingizda yoki dasturiy mahsulotlaringizda avtomatlashtirilgan sun’iy intellekt agentlaridan foydalanayotgan boʻlsangiz, xavfsizlik masalasini faqat yakuniy natijani tekshirish bilan cheklab qoʻymasligingiz kerak. Google tajribasi koʻrsatib turganidek, har bir bajarilayotgan qadamni real vaqt rejimida nazorat qiluvchi gibrid arxitekturani yoʻlga qoʻyish kiberxavfsizlik tahdidlarini keskin kamaytiradi. Kelgusida oʻzbekistonlik muhandislar ham oʻz ishlanmalarida xavfsizlikni birinchi bosqichdan boshlab tizimlashtirishlari muhim ahamiyat kasb etadi.</p>",
+    "isoDate": "2026-12-23"
+  },
   "ozbekiston-va-janubiy-koreya-suniy-intellekt-hamkorligini-kengaytirmoqda-2026": {
     "id": "ozbekiston-va-janubiy-koreya-suniy-intellekt-hamkorligini-kengaytirmoqda-2026",
     "slug": "ozbekiston-va-janubiy-koreya-suniy-intellekt-hamkorligini-kengaytirmoqda-2026",
