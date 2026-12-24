@@ -374,7 +374,10 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "Oʻzbekiston mehnat bozorida 2026-yilgi asosiy oʻzgarishlar", u: "yangiliklar/hr-sohasidagi-yil-yakunlari-va-kadrlar-bozori-2026/", k: "oʻzbekiston mehnat bozorida 2026-yilgi asosiy oʻzgarishlar biznes spot.uz 2026-yilda oʻzbekiston mehnat bozori yetuklik bosqichiga oʻtib, sun’iy intellekt texnologiyalari va " },
+  { t: "Anthropic Claude Opus 5.6 va Sonnet 5.6 chiqardi", u: "yangiliklar/claude-opus-5-6-va-sonnet-5-6-ishga-tushirildi-2026/", k: "anthropic claude opus 5.6 va sonnet 5.6 chiqardi texnologiya anthropic anthropic kompaniyasi yangi avlod modellarini oldingi narxlarda taqdim etib, sun’iy intellekt imkoni" },
   { t: "Oʻzbekiston sun’iy intellekt chip xaridini nima uchun kechiktirdi", u: "yangiliklar/ozbekiston-suniy-intellekt-chip-xaridini-kechiktirgani-sabablari-2026/", k: "oʻzbekiston sun’iy intellekt chip xaridini nima uchun kechiktirdi texnologiya uzdaily.uz global chip taqchilligi va yangi avlod texnologiyalarini kutish sababli oʻzbekiston sun’iy intellekt" },
   { t: "Google DeepMind sun’iy intellekt agentlari xavfsizligini kuchaytirdi", u: "yangiliklar/google-deepmind-suniy-intellekt-agentlari-xavfsizligini-kuchaytirdi-2026/", k: "google deepmind sun’iy intellekt agentlari xavfsizligini kuchaytirdi texnologiya google deepmind google deepmind mustaqil sun’iy intellekt agentlari uchun real vaqt rejimida ishlaydigan xavfsizlik " },
   { t: "Oʻzbekiston va Janubiy Koreya sun’iy intellekt hamkorligini muhokama qildi", u: "yangiliklar/ozbekiston-va-janubiy-koreya-suniy-intellekt-hamkorligini-kengaytirmoqda-2026/", k: "oʻzbekiston va janubiy koreya sun’iy intellekt hamkorligini muhokama qildi texnologiya uzdaily.uz toshkentda oʻzbekiston va janubiy koreya raqamli texnologiyalar sohasidagi sheriklikni yanada kengay" },

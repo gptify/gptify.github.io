@@ -1,6 +1,94 @@
 // AiNoma Central Content Database
 // Managed atomically by src.ainoma_autopilot.store
 window.AINOMA_ARTICLES = {
+  "hr-sohasidagi-yil-yakunlari-va-kadrlar-bozori-2026": {
+    "id": "hr-sohasidagi-yil-yakunlari-va-kadrlar-bozori-2026",
+    "slug": "hr-sohasidagi-yil-yakunlari-va-kadrlar-bozori-2026",
+    "title": "Oʻzbekiston mehnat bozorida 2026-yilgi asosiy oʻzgarishlar",
+    "kicker": "TEXNOLOGIYA VA BIZNES",
+    "meta_title": "Oʻzbekiston mehnat bozorida 2026-yilgi asosiy oʻzgarishlar — AiNoma",
+    "meta_description": "2026-yilda Oʻzbekiston mehnat bozori yetuklik bosqichiga oʻtib, sun’iy intellekt texnologiyalari va raqamli platformalar kadrlar siyosatiga faol tatbiq etildi.",
+    "category": "Biznes",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-24",
+    "source_date": "2026-12-24",
+    "source_published_date": "2026-12-24",
+    "date": "24-dekabr, 2026",
+    "publish_date": "2026-12-24",
+    "ainoma_published_date": "2026-12-24",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "2026-yilda Oʻzbekiston mehnat bozori yetuklik bosqichiga oʻtib, sun’iy intellekt texnologiyalari va raqamli platformalar kadrlar siyosatiga faol tatbiq etildi.",
+    "img": "assets/editorial_hr-sohasidagi-yil-yakunlari-va-kadrlar-bozori-2026.jpg",
+    "imgAlt": "Oʻzbekiston mehnat bozorida 2026-yilgi asosiy oʻzgarishlar",
+    "qisqacha": [
+      "Oʻzbekistonda 2026-yilda iqtisodiy oʻsish 8 foizdan oshdi, ishsizlik darajasi esa 4,5 foizgacha pasaydi.",
+      "“Oson ish” platformasida 36 mingdan ortiq ish beruvchi roʻyxatdan oʻtib, 137 mingdan ziyod boʻsh ish oʻrni joylashtirdi.",
+      "Oʻrtacha oylik ish haqi 7,2 million soʻmdan oshdi va hh.uz ma’lumotlariga koʻra har bir vakansiyaga oʻrtacha 18,4 ta rezyume toʻgʻri keldi."
+    ],
+    "primary_source": {
+      "name": "Spot.uz",
+      "title": "HR sohasidagi yil yakunlari: kadrlar taqchilligi, sun’iy intellekt va raqobat",
+      "url": "https://www.spot.uz/oz/2026/12/24/hr-wrapped/",
+      "date": "2026-12-24",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-24",
+    "body": "<h2>Nima boʻldi?</h2><p>2026-yilda Oʻzbekiston mehnat bozori yangi yetuklik bosqichiga kirdi. Mamlakatimiz iqtisodiyoti 8 foizdan ziyod oʻsishni koʻrsatdi, ishsizlik darajasi esa 4,5 foizgacha kamaydi. Shu bilan birga, oʻrtacha oylik ish haqi 7,2 million soʻmdan oshdi. Kambagʻallikni qisqartirish va bandlik vazirligi tomonidan ishga tushirilgan “Oson ish” platformasi 2026-yil iyul holatiga koʻra 36 mingdan ortiq ish beruvchini birlashtirib, 137 mingdan ziyod boʻsh ish oʻrnini taqdim etdi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Person Hunters asoschisi va Oʻzbekiston Ish beruvchilar assotsiatsiyasi direktori Yuliya Yakovlevaning ta’kidlashicha, joriy yilda kadrlar taqchilligi va raqobat kuchaydi. Shveysariyaning Taraqqiyot va hamkorlik agentligi bilan hamkorlikdagi “Skill Up” loyihasi doirasida fuqarolarning koʻnikmalarini sun’iy intellekt yordamida baholash tizimi 2031-yilgacha joriy etilmoqda. Bu esa mutaxassislarni talab yuqori boʻlgan kasblarga yoʻnaltirishda muhim ahamiyat kasb etadi. hh.uz ma’lumotlariga koʻra, faol rezyumelar soni 630 mingtadan oshib (+17,6%), boʻsh ish oʻrinlari 34 mingtaga (+6,7%) yetdi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun 2026-yilgi tendensiyalar shuni koʻrsatmoqdaki, kompaniyalar endi kadrlar siyosatida sun’iy intellekt va raqamli tahlillarga tayanmoqda. Person Hunters oʻtkazgan soʻrovlarga koʻra, tadbirkorlik subyektlarining 57 foizi shtat birligini oʻzgarishsiz qoldirishni, 33 foizi kengaytirishni, 8-10 foizi esa qisqartirishni rejalashtirgan. Agar Siz biznesingizni yanada samarali boshqarishni istasangiz, zamonaviy rekruting vositalari va sun’iy intellekt asosidagi malaka baholash tizimlarini ish jarayoniga joriy etishingiz maqsadga muvofiq boʻladi.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>2026-yilda Oʻzbekiston mehnat bozori yangi yetuklik bosqichiga kirdi. Mamlakatimiz iqtisodiyoti 8 foizdan ziyod oʻsishni koʻrsatdi, ishsizlik darajasi esa 4,5 foizgacha kamaydi. Shu bilan birga, oʻrtacha oylik ish haqi 7,2 million soʻmdan oshdi. Kambagʻallikni qisqartirish va bandlik vazirligi tomonidan ishga tushirilgan “Oson ish” platformasi 2026-yil iyul holatiga koʻra 36 mingdan ortiq ish beruvchini birlashtirib, 137 mingdan ziyod boʻsh ish oʻrnini taqdim etdi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Person Hunters asoschisi va Oʻzbekiston Ish beruvchilar assotsiatsiyasi direktori Yuliya Yakovlevaning ta’kidlashicha, joriy yilda kadrlar taqchilligi va raqobat kuchaydi. Shveysariyaning Taraqqiyot va hamkorlik agentligi bilan hamkorlikdagi “Skill Up” loyihasi doirasida fuqarolarning koʻnikmalarini sun’iy intellekt yordamida baholash tizimi 2031-yilgacha joriy etilmoqda. Bu esa mutaxassislarni talab yuqori boʻlgan kasblarga yoʻnaltirishda muhim ahamiyat kasb etadi. hh.uz ma’lumotlariga koʻra, faol rezyumelar soni 630 mingtadan oshib (+17,6%), boʻsh ish oʻrinlari 34 mingtaga (+6,7%) yetdi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun 2026-yilgi tendensiyalar shuni koʻrsatmoqdaki, kompaniyalar endi kadrlar siyosatida sun’iy intellekt va raqamli tahlillarga tayanmoqda. Person Hunters oʻtkazgan soʻrovlarga koʻra, tadbirkorlik subyektlarining 57 foizi shtat birligini oʻzgarishsiz qoldirishni, 33 foizi kengaytirishni, 8-10 foizi esa qisqartirishni rejalashtirgan. Agar Siz biznesingizni yanada samarali boshqarishni istasangiz, zamonaviy rekruting vositalari va sun’iy intellekt asosidagi malaka baholash tizimlarini ish jarayoniga joriy etishingiz maqsadga muvofiq boʻladi.</p>",
+    "isoDate": "2026-12-24"
+  },
+  "claude-opus-5-6-va-sonnet-5-6-ishga-tushirildi-2026": {
+    "id": "claude-opus-5-6-va-sonnet-5-6-ishga-tushirildi-2026",
+    "slug": "claude-opus-5-6-va-sonnet-5-6-ishga-tushirildi-2026",
+    "title": "Anthropic Claude Opus 5.6 va Sonnet 5.6 chiqardi",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "Anthropic Claude Opus 5.6 va Sonnet 5.6 chiqardi — AiNoma",
+    "meta_description": "Anthropic kompaniyasi yangi avlod modellarini oldingi narxlarda taqdim etib, sun’iy intellekt imkoniyatlarini kengaytirdi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-21",
+    "source_date": "2026-12-21",
+    "source_published_date": "2026-12-21",
+    "date": "24-dekabr, 2026",
+    "publish_date": "2026-12-24",
+    "ainoma_published_date": "2026-12-24",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Anthropic kompaniyasi yangi avlod modellarini oldingi narxlarda taqdim etib, sun’iy intellekt imkoniyatlarini kengaytirdi.",
+    "img": "assets/editorial_claude-opus-5-6-va-sonnet-5-6-ishga-tushirildi-2026.jpg",
+    "imgAlt": "Anthropic Claude Opus 5.6 va Sonnet 5.6 chiqardi",
+    "qisqacha": [
+      "Claude Opus 5.6 va Claude Sonnet 5.6 modellari avvalgi versiyalar bilan bir xil token narxlarida ishga tushirildi.",
+      "Claude Sonnet 5.6 claude.ai platformasidagi bepul rejim uchun asosiy modelga aylandi.",
+      "Modellar 3D modellar qurish va ularni buyruqlar asosida takomillashtirish imkonini beruvchi Claude 3D Builds artefakt turini qoʻllab-quvvatlaydi."
+    ],
+    "primary_source": {
+      "name": "Anthropic",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "date": "2026-12-21",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-24",
+    "body": "<h2>Nima boʻldi?</h2><p>Anthropic kompaniyasi Claude Opus 5.6 va Claude Sonnet 5.6 modellarini rasman taqdim etdi. Yangi tizimlar oldingi Opus 5.5 va Sonnet 5.5 versiyalari bilan bir xil token narxlarida foydalanishga topshirildi. Claude Sonnet 5.6 hozirda claude.ai platformasidagi bepul rejim uchun standart model sifatida belgilandi. Shuningdek, ikkala model ham Claude Duet tizimiga tatbiq etilmoqda va buyruqlar asosida 3D modellarni qurish hamda ularni takomillashtirish imkonini beruvchi Claude 3D Builds nomli yangi artefakt turini qoʻllab-quvvatlaydi.</p><p>E’tiborlisi, 2026-yil 21-dekabrdan 3-yanvargacha barcha munosib pullik rejimlardagi foydalanuvchilar uchun foydalanish cheklovlari ikki baravargacha oshirildi. Taqdim etilgan test natijalariga koʻra, FrontierCode 2.0 Main sinovida Opus 5.6 (57,6%) va Sonnet 5.6 (52,1%) yuqori natijalarni qayd etgan. Shuningdek, Terminal-Bench 4.1, Terminal-Bench-Science 0.1, AA Intelligence Index v5.1, Harvey LAB 2.0 Elo hamda BenchCAD 2.1 yoʻnalishlarida ham yuqori koʻrsatkichlar qayd etilgan.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Biznes rahbarlari va dasturchilar uchun bu yangi modellar ish unumdorligini oshirishda muhim qadam hisoblanadi. Xavfsizlikni ta’minlash maqsadida biologiya, kiberxavfsizlik, yirik til modellari boʻyicha oldindan oʻqitish tadqiqotlari va kriptografiya yoʻnalishlarida qat’iy cheklovlar oʻrnatilgan boʻlib, xavfli soʻrovlar avtomatik ravishda avvalgi modellarga yoʻnaltiriladi. Bu esa xavfsizlik va muvofiqlik standartlariga qat’iy amal qilinishini ta’minlaydi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz oʻz biznes jarayonlaringizda ushbu yangi avlod modellaridan foydalangan holda dasturiy ta’minotlarni ishlab chiqish, tahliliy hisobotlar tayyorlash va 3D dizayn jarayonlarini tizimlashtirishingiz mumkin. Xavfsizlik kafolatlari va oʻzgarmagan token narxlari Oʻzbekiston texnologiya bozori uchun sun’iy intellekt xizmatlarini yanada qulay va samarali tatbiq etish imkonini beradi.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>Anthropic kompaniyasi Claude Opus 5.6 va Claude Sonnet 5.6 modellarini rasman taqdim etdi. Yangi tizimlar oldingi Opus 5.5 va Sonnet 5.5 versiyalari bilan bir xil token narxlarida foydalanishga topshirildi. Claude Sonnet 5.6 hozirda claude.ai platformasidagi bepul rejim uchun standart model sifatida belgilandi. Shuningdek, ikkala model ham Claude Duet tizimiga tatbiq etilmoqda va buyruqlar asosida 3D modellarni qurish hamda ularni takomillashtirish imkonini beruvchi Claude 3D Builds nomli yangi artefakt turini qoʻllab-quvvatlaydi.</p><p>E’tiborlisi, 2026-yil 21-dekabrdan 3-yanvargacha barcha munosib pullik rejimlardagi foydalanuvchilar uchun foydalanish cheklovlari ikki baravargacha oshirildi. Taqdim etilgan test natijalariga koʻra, FrontierCode 2.0 Main sinovida Opus 5.6 (57,6%) va Sonnet 5.6 (52,1%) yuqori natijalarni qayd etgan. Shuningdek, Terminal-Bench 4.1, Terminal-Bench-Science 0.1, AA Intelligence Index v5.1, Harvey LAB 2.0 Elo hamda BenchCAD 2.1 yoʻnalishlarida ham yuqori koʻrsatkichlar qayd etilgan.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Biznes rahbarlari va dasturchilar uchun bu yangi modellar ish unumdorligini oshirishda muhim qadam hisoblanadi. Xavfsizlikni ta’minlash maqsadida biologiya, kiberxavfsizlik, yirik til modellari boʻyicha oldindan oʻqitish tadqiqotlari va kriptografiya yoʻnalishlarida qat’iy cheklovlar oʻrnatilgan boʻlib, xavfli soʻrovlar avtomatik ravishda avvalgi modellarga yoʻnaltiriladi. Bu esa xavfsizlik va muvofiqlik standartlariga qat’iy amal qilinishini ta’minlaydi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz oʻz biznes jarayonlaringizda ushbu yangi avlod modellaridan foydalangan holda dasturiy ta’minotlarni ishlab chiqish, tahliliy hisobotlar tayyorlash va 3D dizayn jarayonlarini tizimlashtirishingiz mumkin. Xavfsizlik kafolatlari va oʻzgarmagan token narxlari Oʻzbekiston texnologiya bozori uchun sun’iy intellekt xizmatlarini yanada qulay va samarali tatbiq etish imkonini beradi.</p>",
+    "isoDate": "2026-12-24"
+  },
   "ozbekiston-suniy-intellekt-chip-xaridini-kechiktirgani-sabablari-2026": {
     "id": "ozbekiston-suniy-intellekt-chip-xaridini-kechiktirgani-sabablari-2026",
     "slug": "ozbekiston-suniy-intellekt-chip-xaridini-kechiktirgani-sabablari-2026",

@@ -3353,6 +3353,52 @@ Agar computer-use agentidan foydalanayotgan boʻlsangiz, uning sozlamalarini och
 
 ## Yangiliklar Arxivi
 
+### Oʻzbekiston mehnat bozorida 2026-yilgi asosiy oʻzgarishlar
+- Manzil: https://ainoma.uz/yangiliklar/hr-sohasidagi-yil-yakunlari-va-kadrlar-bozori-2026/
+- Sana: 2026-12-24 | Kategoriya: Biznes
+- Birlamchi manba: [Spot.uz](https://www.spot.uz/oz/2026/12/24/hr-wrapped/)
+- Qisqacha: 2026-yilda Oʻzbekiston mehnat bozori yetuklik bosqichiga oʻtib, sun’iy intellekt texnologiyalari va raqamli platformalar kadrlar siyosatiga faol tatbiq etildi.
+- Asosiy faktlar:
+  - Oʻzbekistonda 2026-yilda iqtisodiy oʻsish 8 foizdan oshdi, ishsizlik darajasi esa 4,5 foizgacha pasaydi.
+  - “Oson ish” platformasida 36 mingdan ortiq ish beruvchi roʻyxatdan oʻtib, 137 mingdan ziyod boʻsh ish oʻrni joylashtirdi.
+  - Oʻrtacha oylik ish haqi 7,2 million soʻmdan oshdi va hh.uz ma’lumotlariga koʻra har bir vakansiyaga oʻrtacha 18,4 ta rezyume toʻgʻri keldi.
+
+### Nima boʻldi?
+
+2026-yilda Oʻzbekiston mehnat bozori yangi yetuklik bosqichiga kirdi. Mamlakatimiz iqtisodiyoti 8 foizdan ziyod oʻsishni koʻrsatdi, ishsizlik darajasi esa 4,5 foizgacha kamaydi. Shu bilan birga, oʻrtacha oylik ish haqi 7,2 million soʻmdan oshdi. Kambagʻallikni qisqartirish va bandlik vazirligi tomonidan ishga tushirilgan “Oson ish” platformasi 2026-yil iyul holatiga koʻra 36 mingdan ortiq ish beruvchini birlashtirib, 137 mingdan ziyod boʻsh ish oʻrnini taqdim etdi.
+
+### Mutaxassislar va biznes uchun ahamiyati
+
+Person Hunters asoschisi va Oʻzbekiston Ish beruvchilar assotsiatsiyasi direktori Yuliya Yakovlevaning ta’kidlashicha, joriy yilda kadrlar taqchilligi va raqobat kuchaydi. Shveysariyaning Taraqqiyot va hamkorlik agentligi bilan hamkorlikdagi “Skill Up” loyihasi doirasida fuqarolarning koʻnikmalarini sun’iy intellekt yordamida baholash tizimi 2031-yilgacha joriy etilmoqda. Bu esa mutaxassislarni talab yuqori boʻlgan kasblarga yoʻnaltirishda muhim ahamiyat kasb etadi. hh.uz ma’lumotlariga koʻra, faol rezyumelar soni 630 mingtadan oshib (+17,6%), boʻsh ish oʻrinlari 34 mingtaga (+6,7%) yetdi.
+
+### Oʻzbekiston bozori uchun xulosa
+
+Siz uchun 2026-yilgi tendensiyalar shuni koʻrsatmoqdaki, kompaniyalar endi kadrlar siyosatida sun’iy intellekt va raqamli tahlillarga tayanmoqda. Person Hunters oʻtkazgan soʻrovlarga koʻra, tadbirkorlik subyektlarining 57 foizi shtat birligini oʻzgarishsiz qoldirishni, 33 foizi kengaytirishni, 8-10 foizi esa qisqartirishni rejalashtirgan. Agar Siz biznesingizni yanada samarali boshqarishni istasangiz, zamonaviy rekruting vositalari va sun’iy intellekt asosidagi malaka baholash tizimlarini ish jarayoniga joriy etishingiz maqsadga muvofiq boʻladi.
+
+### Anthropic Claude Opus 5.6 va Sonnet 5.6 chiqardi
+- Manzil: https://ainoma.uz/yangiliklar/claude-opus-5-6-va-sonnet-5-6-ishga-tushirildi-2026/
+- Sana: 2026-12-24 | Kategoriya: Texnologiya
+- Birlamchi manba: [Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+- Qisqacha: Anthropic kompaniyasi yangi avlod modellarini oldingi narxlarda taqdim etib, sun’iy intellekt imkoniyatlarini kengaytirdi.
+- Asosiy faktlar:
+  - Claude Opus 5.6 va Claude Sonnet 5.6 modellari avvalgi versiyalar bilan bir xil token narxlarida ishga tushirildi.
+  - Claude Sonnet 5.6 claude.ai platformasidagi bepul rejim uchun asosiy modelga aylandi.
+  - Modellar 3D modellar qurish va ularni buyruqlar asosida takomillashtirish imkonini beruvchi Claude 3D Builds artefakt turini qoʻllab-quvvatlaydi.
+
+### Nima boʻldi?
+
+Anthropic kompaniyasi Claude Opus 5.6 va Claude Sonnet 5.6 modellarini rasman taqdim etdi. Yangi tizimlar oldingi Opus 5.5 va Sonnet 5.5 versiyalari bilan bir xil token narxlarida foydalanishga topshirildi. Claude Sonnet 5.6 hozirda claude.ai platformasidagi bepul rejim uchun standart model sifatida belgilandi. Shuningdek, ikkala model ham Claude Duet tizimiga tatbiq etilmoqda va buyruqlar asosida 3D modellarni qurish hamda ularni takomillashtirish imkonini beruvchi Claude 3D Builds nomli yangi artefakt turini qoʻllab-quvvatlaydi.
+
+E’tiborlisi, 2026-yil 21-dekabrdan 3-yanvargacha barcha munosib pullik rejimlardagi foydalanuvchilar uchun foydalanish cheklovlari ikki baravargacha oshirildi. Taqdim etilgan test natijalariga koʻra, FrontierCode 2.0 Main sinovida Opus 5.6 (57,6%) va Sonnet 5.6 (52,1%) yuqori natijalarni qayd etgan. Shuningdek, Terminal-Bench 4.1, Terminal-Bench-Science 0.1, AA Intelligence Index v5.1, Harvey LAB 2.0 Elo hamda BenchCAD 2.1 yoʻnalishlarida ham yuqori koʻrsatkichlar qayd etilgan.
+
+### Mutaxassislar va biznes uchun ahamiyati
+
+Biznes rahbarlari va dasturchilar uchun bu yangi modellar ish unumdorligini oshirishda muhim qadam hisoblanadi. Xavfsizlikni ta’minlash maqsadida biologiya, kiberxavfsizlik, yirik til modellari boʻyicha oldindan oʻqitish tadqiqotlari va kriptografiya yoʻnalishlarida qat’iy cheklovlar oʻrnatilgan boʻlib, xavfli soʻrovlar avtomatik ravishda avvalgi modellarga yoʻnaltiriladi. Bu esa xavfsizlik va muvofiqlik standartlariga qat’iy amal qilinishini ta’minlaydi.
+
+### Oʻzbekiston bozori uchun xulosa
+
+Siz oʻz biznes jarayonlaringizda ushbu yangi avlod modellaridan foydalangan holda dasturiy ta’minotlarni ishlab chiqish, tahliliy hisobotlar tayyorlash va 3D dizayn jarayonlarini tizimlashtirishingiz mumkin. Xavfsizlik kafolatlari va oʻzgarmagan token narxlari Oʻzbekiston texnologiya bozori uchun sun’iy intellekt xizmatlarini yanada qulay va samarali tatbiq etish imkonini beradi.
+
 ### Oʻzbekiston sun’iy intellekt chip xaridini nima uchun kechiktirdi
 - Manzil: https://ainoma.uz/yangiliklar/ozbekiston-suniy-intellekt-chip-xaridini-kechiktirgani-sabablari-2026/
 - Sana: 2026-12-23 | Kategoriya: Texnologiya
