@@ -1,6 +1,94 @@
 // AiNoma Central Content Database
 // Managed atomically by src.ainoma_autopilot.store
 window.AINOMA_ARTICLES = {
+  "kiberxavfsizlik-va-solidar-javobgarlik-tizimi-2026": {
+    "id": "kiberxavfsizlik-va-solidar-javobgarlik-tizimi-2026",
+    "slug": "kiberxavfsizlik-va-solidar-javobgarlik-tizimi-2026",
+    "title": "Kiberxavfsizlik va moliyaviy ma’lumotlar himoyasi boʻyicha solidar javobgarlik belgilanmoqda",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "Kiberxavfsizlik va moliyaviy ma’lumotlar himoyasi boʻyicha solidar javobgarlik belgilanmoqda — AiNoma",
+    "meta_description": "Oʻzbekistonda shaxsiy ma’lumotlar xavfsizligini ta’minlamagan banklar va toʻlov tizimlari uchun solidar javobgarlik joriy etilmoqda.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-25",
+    "source_date": "2026-12-25",
+    "source_published_date": "2026-12-25",
+    "date": "25-dekabr, 2026",
+    "publish_date": "2026-12-25",
+    "ainoma_published_date": "2026-12-25",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Oʻzbekistonda shaxsiy ma’lumotlar xavfsizligini ta’minlamagan banklar va toʻlov tizimlari uchun solidar javobgarlik joriy etilmoqda.",
+    "img": "assets/editorial_kiberxavfsizlik-va-solidar-javobgarlik-tizimi-2026.jpg",
+    "imgAlt": "Kiberxavfsizlik va moliyaviy ma’lumotlar himoyasi boʻyicha solidar javobgarlik belgilanmoqda",
+    "qisqacha": [
+      "Jinoyatlarning 50–55 foizi kiberjinoyatlar hissasiga toʻgʻri kelmoqda.",
+      "«Milliy kiberxavfsizlik va kibersuverenitet — 2030» davlat dasturi ishlab chiqiladi.",
+      "Banklar, aloqa operatorlari va toʻlov tizimlari ma’lumotlar himoyasi uchun solidar javobgar boʻladi."
+    ],
+    "primary_source": {
+      "name": "Spot.uz",
+      "title": "Fuqarolar ma’lumotlari himoyasi uchun banklar va to‘lov tizimlari solidar javobgar bo‘ladi",
+      "url": "https://www.spot.uz/oz/2026/12/25/joint-liability/",
+      "date": "2026-12-25",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-25",
+    "body": "<h2>Nima boʻldi?</h2><p>Prezident Shavkat Mirziyoyev 2026-yil 25-dekabr kuni Oliy Majlis va Oʻzbekiston xalqiga murojaatnomasida raqamli forensika, moliyaviy razvedka, aktivlarni kuzatish va xalqaro hamkorlikni oʻz ichiga olgan maxsus ekotizimni birlashtiruvchi «Milliy kiberxavfsizlik va kibersuverenitet — 2030» davlat dasturini ishlab chiqishni e’lon qildi. Hozirgi kunda jinoyatlarning 50–55 foizi kiberjinoyatdan iborat ekanligi ta’kidlandi. Kiberxavfsizlik, kiberjinoyatchilik va sun’iy intellekt masalalarini hal qilish uchun xalqaro tajriba va xorijiy mutaxassislarni jalb etgan holda Prezident boshchiligida yangi kengash ishga tushiriladi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Infratuzilma egalari, jumladan, banklar, telekommunikatsiya operatorlari va toʻlov tizimlari ma’lumotlar xavfsizligida zaifliklarga yoʻl qoʻysa, fuqarolarning shaxsiy va moliyaviy ma’lumotlarini himoya qilish boʻyicha solidar (birgalikdagi) javobgarlikni oʻz zimmasiga oladi. Bu esa moliyaviy va texnologik xizmat koʻrsatuvchi kompaniyalardan xavfsizlik standartlarini yanada kuchaytirishni talab qiladi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu oʻzgarishlar raqamli xizmatlar arxitekturasini qayta koʻrib chiqish, xavfsizlik protokollarini kuchaytirish va mijozlar ma’lumotlarini muhofaza qilishda mas’uliyatni oshirish zarurligini anglatadi. Xavfsizlikni ta’minlamagan infratuzilma egalari qonuniy javobgarlikka tortiladi.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>Prezident Shavkat Mirziyoyev 2026-yil 25-dekabr kuni Oliy Majlis va Oʻzbekiston xalqiga murojaatnomasida raqamli forensika, moliyaviy razvedka, aktivlarni kuzatish va xalqaro hamkorlikni oʻz ichiga olgan maxsus ekotizimni birlashtiruvchi «Milliy kiberxavfsizlik va kibersuverenitet — 2030» davlat dasturini ishlab chiqishni e’lon qildi. Hozirgi kunda jinoyatlarning 50–55 foizi kiberjinoyatdan iborat ekanligi ta’kidlandi. Kiberxavfsizlik, kiberjinoyatchilik va sun’iy intellekt masalalarini hal qilish uchun xalqaro tajriba va xorijiy mutaxassislarni jalb etgan holda Prezident boshchiligida yangi kengash ishga tushiriladi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Infratuzilma egalari, jumladan, banklar, telekommunikatsiya operatorlari va toʻlov tizimlari ma’lumotlar xavfsizligida zaifliklarga yoʻl qoʻysa, fuqarolarning shaxsiy va moliyaviy ma’lumotlarini himoya qilish boʻyicha solidar (birgalikdagi) javobgarlikni oʻz zimmasiga oladi. Bu esa moliyaviy va texnologik xizmat koʻrsatuvchi kompaniyalardan xavfsizlik standartlarini yanada kuchaytirishni talab qiladi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu oʻzgarishlar raqamli xizmatlar arxitekturasini qayta koʻrib chiqish, xavfsizlik protokollarini kuchaytirish va mijozlar ma’lumotlarini muhofaza qilishda mas’uliyatni oshirish zarurligini anglatadi. Xavfsizlikni ta’minlamagan infratuzilma egalari qonuniy javobgarlikka tortiladi.</p>",
+    "isoDate": "2026-12-25"
+  },
+  "openai-gpt-6-2-cyber-modelini-taqdim-etdi-2026": {
+    "id": "openai-gpt-6-2-cyber-modelini-taqdim-etdi-2026",
+    "slug": "openai-gpt-6-2-cyber-modelini-taqdim-etdi-2026",
+    "title": "OpenAI xavfsizlik uchun GPT-6.2 Cyber modelini ishga tushirdi",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "OpenAI xavfsizlik uchun GPT-6.2 Cyber modelini ishga tushirdi — AiNoma",
+    "meta_description": "OpenAI kiberxavfsizlik va dasturiy ta’minot zaifliklarini topish hamda bartaraf etishga moʻljallangan GPT-6.2 Cyber modelini taqdim etdi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-21",
+    "source_date": "2026-12-21",
+    "source_published_date": "2026-12-21",
+    "date": "25-dekabr, 2026",
+    "publish_date": "2026-12-25",
+    "ainoma_published_date": "2026-12-25",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "OpenAI kiberxavfsizlik va dasturiy ta’minot zaifliklarini topish hamda bartaraf etishga moʻljallangan GPT-6.2 Cyber modelini taqdim etdi.",
+    "img": "assets/editorial_openai-gpt-6-2-cyber-modelini-taqdim-etdi-2026.jpg",
+    "imgAlt": "OpenAI xavfsizlik uchun GPT-6.2 Cyber modelini ishga tushirdi",
+    "qisqacha": [
+      "GPT-6.2 Cyber kiberxavfsizlik vazifalarini bajarish boʻyicha OpenAI’ning eng kuchli modeli sifatida ishga tushirildi.",
+      "ExploitBench Plus testida model 82,7% natija koʻrsatib, raqobatchilardan sezilarli darajada oʻzib ketdi.",
+      "Daybreak Red mijozlari ushbu tizimdan Amazon Bedrock orqali foydalanish imkoniyatiga ega boʻldilar."
+    ],
+    "primary_source": {
+      "name": "OpenAI",
+      "title": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "date": "2026-12-21",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-25",
+    "body": "<h2>Nima boʻldi?</h2><p>OpenAI kompaniyasi kiberxavfsizlik yoʻnalishiga ixtisoslashgan yangi GPT-6.2 Cyber modelini taqdim etdi. Ushbu tizim zaifliklarni topish, ular bilan bogʻliq xatoliklarni tuzatish va oʻz tuzatishlarining mustahkamligini tekshirish (red-teaming) boʻyicha kompaniyaning eng kuchli ishlanmasiga aylandi. Model dastlabki kodlarsiz ham kompilyatsiya qilingan dasturiy ta’minot ikkilik fayllari hamda mikrodasturlarni tahlil qilish va ularga yamoqlar oʻrnatish imkoniyatini beradi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>ExploitBench Plus testida (Chrome brauzeri renderida ixtiyoriy kodni bajarish) GPT-6.2 Cyber 82,7 foizlik natijani qayd etdi. Taqqoslash uchun, Gemini Titanium 63,5 foiz, Mythos 5.2 esa 36,5 foiz natija koʻrsatdi. Shuningdek, yangi model raqobatchiga nisbatan 5 barobardan ortiq kamroq natijaviy token sarflagan. Daybreak Red mijozlari uchun ushbu model Amazon Bedrock orqali ham taqdim etilmoqda. Shu bilan birga, ruxsat etilgan kiberxavfsizlik vazifalari uchun rad etish holatlari kamaytirilgan GPT-6.3 Astra ham ishga tushirildi. Daybreak Blue mijozlari esa GPT-6 Astra va GPT-6.1 Sol modellarini kengroq sinovdan oʻtkazish imkoniyatiga ega boʻldilar.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu kabi ilgʻor texnologiyalar dasturiy ta’minot xavfsizligini ta’minlash va tizimlardagi kamchiliklarni avtomatlashtirilgan tarzda bartaraf etishda muhim qadam ekanini anglatadi. Mahalliy kiberxavfsizlik mutaxassislari va muhandislar xavfsizlik auditini tezlashtirish hamda xatolarni oldini olishda bunday vositalarning amaliy samaradorligini oʻrganib chiqishlari maqsadga muvofiqdir.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>OpenAI kompaniyasi kiberxavfsizlik yoʻnalishiga ixtisoslashgan yangi GPT-6.2 Cyber modelini taqdim etdi. Ushbu tizim zaifliklarni topish, ular bilan bogʻliq xatoliklarni tuzatish va oʻz tuzatishlarining mustahkamligini tekshirish (red-teaming) boʻyicha kompaniyaning eng kuchli ishlanmasiga aylandi. Model dastlabki kodlarsiz ham kompilyatsiya qilingan dasturiy ta’minot ikkilik fayllari hamda mikrodasturlarni tahlil qilish va ularga yamoqlar oʻrnatish imkoniyatini beradi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>ExploitBench Plus testida (Chrome brauzeri renderida ixtiyoriy kodni bajarish) GPT-6.2 Cyber 82,7 foizlik natijani qayd etdi. Taqqoslash uchun, Gemini Titanium 63,5 foiz, Mythos 5.2 esa 36,5 foiz natija koʻrsatdi. Shuningdek, yangi model raqobatchiga nisbatan 5 barobardan ortiq kamroq natijaviy token sarflagan. Daybreak Red mijozlari uchun ushbu model Amazon Bedrock orqali ham taqdim etilmoqda. Shu bilan birga, ruxsat etilgan kiberxavfsizlik vazifalari uchun rad etish holatlari kamaytirilgan GPT-6.3 Astra ham ishga tushirildi. Daybreak Blue mijozlari esa GPT-6 Astra va GPT-6.1 Sol modellarini kengroq sinovdan oʻtkazish imkoniyatiga ega boʻldilar.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun bu kabi ilgʻor texnologiyalar dasturiy ta’minot xavfsizligini ta’minlash va tizimlardagi kamchiliklarni avtomatlashtirilgan tarzda bartaraf etishda muhim qadam ekanini anglatadi. Mahalliy kiberxavfsizlik mutaxassislari va muhandislar xavfsizlik auditini tezlashtirish hamda xatolarni oldini olishda bunday vositalarning amaliy samaradorligini oʻrganib chiqishlari maqsadga muvofiqdir.</p>",
+    "isoDate": "2026-12-25"
+  },
   "hr-sohasidagi-yil-yakunlari-va-kadrlar-bozori-2026": {
     "id": "hr-sohasidagi-yil-yakunlari-va-kadrlar-bozori-2026",
     "slug": "hr-sohasidagi-yil-yakunlari-va-kadrlar-bozori-2026",

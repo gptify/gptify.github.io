@@ -375,7 +375,10 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "Kiberxavfsizlik va moliyaviy ma’lumotlar himoyasi boʻyicha solidar javobgarlik belgilanmoqda", u: "yangiliklar/kiberxavfsizlik-va-solidar-javobgarlik-tizimi-2026/", k: "kiberxavfsizlik va moliyaviy ma’lumotlar himoyasi boʻyicha solidar javobgarlik belgilanmoqda texnologiya spot.uz oʻzbekistonda shaxsiy ma’lumotlar xavfsizligini ta’minlamagan banklar va toʻlov tizimlari uchun soli" },
+  { t: "OpenAI xavfsizlik uchun GPT-6.2 Cyber modelini ishga tushirdi", u: "yangiliklar/openai-gpt-6-2-cyber-modelini-taqdim-etdi-2026/", k: "openai xavfsizlik uchun gpt-6.2 cyber modelini ishga tushirdi texnologiya openai openai kiberxavfsizlik va dasturiy ta’minot zaifliklarini topish hamda bartaraf etishga moʻljallanga" },
   { t: "Oʻzbekiston mehnat bozorida 2026-yilgi asosiy oʻzgarishlar", u: "yangiliklar/hr-sohasidagi-yil-yakunlari-va-kadrlar-bozori-2026/", k: "oʻzbekiston mehnat bozorida 2026-yilgi asosiy oʻzgarishlar biznes spot.uz 2026-yilda oʻzbekiston mehnat bozori yetuklik bosqichiga oʻtib, sun’iy intellekt texnologiyalari va " },
   { t: "Anthropic Claude Opus 5.6 va Sonnet 5.6 chiqardi", u: "yangiliklar/claude-opus-5-6-va-sonnet-5-6-ishga-tushirildi-2026/", k: "anthropic claude opus 5.6 va sonnet 5.6 chiqardi texnologiya anthropic anthropic kompaniyasi yangi avlod modellarini oldingi narxlarda taqdim etib, sun’iy intellekt imkoni" },
   { t: "Oʻzbekiston sun’iy intellekt chip xaridini nima uchun kechiktirdi", u: "yangiliklar/ozbekiston-suniy-intellekt-chip-xaridini-kechiktirgani-sabablari-2026/", k: "oʻzbekiston sun’iy intellekt chip xaridini nima uchun kechiktirdi texnologiya uzdaily.uz global chip taqchilligi va yangi avlod texnologiyalarini kutish sababli oʻzbekiston sun’iy intellekt" },
