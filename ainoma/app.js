@@ -376,7 +376,10 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "Yandex Uzbekistan maktab ta’limiga mablagʻ yoʻnaltirmoqda", u: "yangiliklar/yandex-uzbekistan-maktab-talimiga-200-ming-dollar-ajratadi-2026/", k: "yandex uzbekistan maktab ta’limiga mablagʻ yoʻnaltirmoqda texnologiya uzdaily.uz yandex uzbekistan kompaniyasi oʻzbekiston hududlarida maktab ta’limini qoʻllab-quvvatlash uchun 2027" },
+  { t: "Sun’iy intellekt ilmiy kashfiyotlar tezligini keskin oshirmoqda", u: "yangiliklar/suniy-intellekt-fan-va-tadqiqotlarni-qanday-ozgartirmoqda-2026/", k: "sun’iy intellekt ilmiy kashfiyotlar tezligini keskin oshirmoqda texnologiya google google va mit futuretech tadqiqotiga koʻra, sun’iy intellekt olimlarga haftasiga oʻrtacha 8 soat vaq" },
   { t: "Kiberxavfsizlik va moliyaviy ma’lumotlar himoyasi boʻyicha solidar javobgarlik belgilanmoqda", u: "yangiliklar/kiberxavfsizlik-va-solidar-javobgarlik-tizimi-2026/", k: "kiberxavfsizlik va moliyaviy ma’lumotlar himoyasi boʻyicha solidar javobgarlik belgilanmoqda texnologiya spot.uz oʻzbekistonda shaxsiy ma’lumotlar xavfsizligini ta’minlamagan banklar va toʻlov tizimlari uchun soli" },
   { t: "OpenAI xavfsizlik uchun GPT-6.2 Cyber modelini ishga tushirdi", u: "yangiliklar/openai-gpt-6-2-cyber-modelini-taqdim-etdi-2026/", k: "openai xavfsizlik uchun gpt-6.2 cyber modelini ishga tushirdi texnologiya openai openai kiberxavfsizlik va dasturiy ta’minot zaifliklarini topish hamda bartaraf etishga moʻljallanga" },
   { t: "Oʻzbekiston mehnat bozorida 2026-yilgi asosiy oʻzgarishlar", u: "yangiliklar/hr-sohasidagi-yil-yakunlari-va-kadrlar-bozori-2026/", k: "oʻzbekiston mehnat bozorida 2026-yilgi asosiy oʻzgarishlar biznes spot.uz 2026-yilda oʻzbekiston mehnat bozori yetuklik bosqichiga oʻtib, sun’iy intellekt texnologiyalari va " },

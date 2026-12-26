@@ -1,6 +1,94 @@
 // AiNoma Central Content Database
 // Managed atomically by src.ainoma_autopilot.store
 window.AINOMA_ARTICLES = {
+  "yandex-uzbekistan-maktab-talimiga-200-ming-dollar-ajratadi-2026": {
+    "id": "yandex-uzbekistan-maktab-talimiga-200-ming-dollar-ajratadi-2026",
+    "slug": "yandex-uzbekistan-maktab-talimiga-200-ming-dollar-ajratadi-2026",
+    "title": "Yandex Uzbekistan maktab ta’limiga mablagʻ yoʻnaltirmoqda",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "Yandex Uzbekistan maktab ta’limiga mablagʻ yoʻnaltirmoqda — AiNoma",
+    "meta_description": "Yandex Uzbekistan kompaniyasi Oʻzbekiston hududlarida maktab ta’limini qoʻllab-quvvatlash uchun 2027-yilda 200 ming AQSh dollaridan ortiq mablagʻ ajratishini ma’lum qildi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-25",
+    "source_date": "2026-12-25",
+    "source_published_date": "2026-12-25",
+    "date": "26-dekabr, 2026",
+    "publish_date": "2026-12-26",
+    "ainoma_published_date": "2026-12-26",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Yandex Uzbekistan kompaniyasi Oʻzbekiston hududlarida maktab ta’limini qoʻllab-quvvatlash uchun 2027-yilda 200 ming AQSh dollaridan ortiq mablagʻ ajratishini ma’lum qildi.",
+    "img": "assets/editorial_yandex-uzbekistan-maktab-talimiga-200-ming-dollar-ajratadi-2026.jpg",
+    "imgAlt": "Yandex Uzbekistan maktab ta’limiga mablagʻ yoʻnaltirmoqda",
+    "qisqacha": [
+      "Kompaniya 2027-yilda hududlardagi maktab ta’limi loyihalariga 200 ming dollardan ortiq mablagʻ ajratadi.",
+      "Surxondaryo viloyatining sakkizta maktabida 200 nafarga yaqin bola uchun robototexnika toʻgaraklari ochiladi.",
+      "Dastur qatnashchilari oʻqituvchilarning ma’muriy yuklamasini kamaytirish uchun raqamli vositalarni ishlab chiqmoqda."
+    ],
+    "primary_source": {
+      "name": "UzDaily.uz",
+      "title": "Yandex Uzbekistan Pledges US$200,000 for School Education",
+      "url": "https://www.uzdaily.uz/en/yandex-uzbekistan-pledges-us200000-for-school-education/",
+      "date": "2026-12-25",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-26",
+    "body": "<h2>Nima boʻldi?</h2><p>Yandex Uzbekistan kompaniyasi „Teach for Uzbekistan“ dasturi bilan hamkorlikni kengaytirgan holda, 2027-yilda Oʻzbekiston hududlaridagi maktab ta’limini qoʻllab-quvvatlash uchun 200 ming AQSh dollaridan ziyod mablagʻ yoʻnaltirishini e’lon qildi. Ushbu mablagʻ oʻqituvchilarni jalb qilish, bolalarga texnologik ta’lim berish hamda ijtimoiy tashabbuslarni amalga oshirishga sarflanadi. Shuningdek, Yandex Go foydalanuvchilari ham „Birgalikda yordam beramiz“ dasturi orqali ushbu jarayonga oʻz hissalarini qoʻshishlari mumkin boʻladi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Tashabbusdagi yangi yoʻnalishlardan biri robototexnika ta’limi hisoblanadi. Xususan, Surxondaryo viloyatining sakkizta maktabida 200 nafarga yaqin bola uchun maxsus robototexnika toʻgaraklari ochiladi. Ushbu ta’lim maskanlari konstruktorlar, elektronika va dasturlash jihozlari hamda kompyuter sinflari mavjud boʻlmagan maktablar uchun planshetlar bilan ta’minlanadi. Bundan tashqari, dastur qatnashchilari oʻqituvchilar uchun uy vazifalarini tekshirishni avtomatlashtirish, oʻquvchilar oʻzlashtirishini kuzatish va ma’muriy yuklamani qisqartirishga moʻljallangan raqamli vositalarni ishlab chiqmoqda.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun ta’kidlash joizki, bunday texnologik investitsiyalar hududlarda raqamli koʻnikmalarni rivojlantirish va kelgusida malakali muhandis hamda dasturchilar kadrlar zaxirasini shakllantirishda muhim poydevor boʻlib xizmat qiladi. Ta’lim jarayoniga zamonaviy yondashuvlarni joriy etish mamlakatimiz biznes va IT hamjamiyati uchun uzoq muddatli ijobiy ta’sir koʻrsatadi.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>Yandex Uzbekistan kompaniyasi „Teach for Uzbekistan“ dasturi bilan hamkorlikni kengaytirgan holda, 2027-yilda Oʻzbekiston hududlaridagi maktab ta’limini qoʻllab-quvvatlash uchun 200 ming AQSh dollaridan ziyod mablagʻ yoʻnaltirishini e’lon qildi. Ushbu mablagʻ oʻqituvchilarni jalb qilish, bolalarga texnologik ta’lim berish hamda ijtimoiy tashabbuslarni amalga oshirishga sarflanadi. Shuningdek, Yandex Go foydalanuvchilari ham „Birgalikda yordam beramiz“ dasturi orqali ushbu jarayonga oʻz hissalarini qoʻshishlari mumkin boʻladi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Tashabbusdagi yangi yoʻnalishlardan biri robototexnika ta’limi hisoblanadi. Xususan, Surxondaryo viloyatining sakkizta maktabida 200 nafarga yaqin bola uchun maxsus robototexnika toʻgaraklari ochiladi. Ushbu ta’lim maskanlari konstruktorlar, elektronika va dasturlash jihozlari hamda kompyuter sinflari mavjud boʻlmagan maktablar uchun planshetlar bilan ta’minlanadi. Bundan tashqari, dastur qatnashchilari oʻqituvchilar uchun uy vazifalarini tekshirishni avtomatlashtirish, oʻquvchilar oʻzlashtirishini kuzatish va ma’muriy yuklamani qisqartirishga moʻljallangan raqamli vositalarni ishlab chiqmoqda.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz uchun ta’kidlash joizki, bunday texnologik investitsiyalar hududlarda raqamli koʻnikmalarni rivojlantirish va kelgusida malakali muhandis hamda dasturchilar kadrlar zaxirasini shakllantirishda muhim poydevor boʻlib xizmat qiladi. Ta’lim jarayoniga zamonaviy yondashuvlarni joriy etish mamlakatimiz biznes va IT hamjamiyati uchun uzoq muddatli ijobiy ta’sir koʻrsatadi.</p>",
+    "isoDate": "2026-12-26"
+  },
+  "suniy-intellekt-fan-va-tadqiqotlarni-qanday-ozgartirmoqda-2026": {
+    "id": "suniy-intellekt-fan-va-tadqiqotlarni-qanday-ozgartirmoqda-2026",
+    "slug": "suniy-intellekt-fan-va-tadqiqotlarni-qanday-ozgartirmoqda-2026",
+    "title": "Sun’iy intellekt ilmiy kashfiyotlar tezligini keskin oshirmoqda",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "Sun’iy intellekt ilmiy kashfiyotlar tezligini keskin oshirmoqda — AiNoma",
+    "meta_description": "Google va MIT FutureTech tadqiqotiga koʻra, sun’iy intellekt olimlarga haftasiga oʻrtacha 8 soat vaqtni tejash hamda avval bajarib boʻlmaydigan murakkab masalalarni hal qilish imkonini bermoqda.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-15",
+    "source_date": "2026-12-15",
+    "source_published_date": "2026-12-15",
+    "date": "26-dekabr, 2026",
+    "publish_date": "2026-12-26",
+    "ainoma_published_date": "2026-12-26",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Google va MIT FutureTech tadqiqotiga koʻra, sun’iy intellekt olimlarga haftasiga oʻrtacha 8 soat vaqtni tejash hamda avval bajarib boʻlmaydigan murakkab masalalarni hal qilish imkonini bermoqda.",
+    "img": "assets/editorial_suniy-intellekt-fan-va-tadqiqotlarni-qanday-ozgartirmoqda-2026.jpg",
+    "imgAlt": "Sun’iy intellekt ilmiy kashfiyotlar tezligini keskin oshirmoqda",
+    "qisqacha": [
+      "Olimlarning deyarli 80 foizi sun’iy intellekt vositalari yordamida haftasiga 8 soatgacha vaqt tejashmoqda.",
+      "Tadqiqotchilarning uchdan ikki qismi ilgari bajarib boʻlmaydi deb topilgan savollarni endi oʻrganish imkoniga ega boʻlishdi.",
+      "Sun’iy intellekt hozirda ilmiy subsohalarning 94 foiziga va barcha vazifalarning 54 foiziga ta’sir koʻrsatmoqda."
+    ],
+    "primary_source": {
+      "name": "Google",
+      "title": "New research shows how scientists are using Google AI to advance discovery",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "date": "2026-12-15",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-26",
+    "body": "<h2>Nima boʻldi?</h2><p>Google, Google DeepMind va MIT FutureTech tashkilotlari hamkorlikda «AI in Science: Early Insights» nomli yirik tadqiqotni e’lon qilishdi. Ushbu tahlil davomida Gemini tizimining 1 milliondan ortiq ilmiy oʻzaro munosabatlari, 185 mingdan ziyod Google Antigravity agentlik ilmiy ish jarayonlari hamda 22 mingdan ortiq ixtisoslashtirilgan sun’iy intellekt vositalari oʻrganib chiqildi. Shuningdek, faol faoliyat yuritayotgan 1600 nafardan ortiq olimlar oʻrtasida soʻrovnomalar oʻtkazildi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Tadqiqot natijalariga koʻra, sun’iy intellekt vositalaridan foydalanadigan mutaxassislarning qariyb 80 foizi vaqt tejalishini qayd etgan boʻlib, bu koʻrsatkich haftasiga oʻrtacha 8 soatni tashkil qiladi. Tejalgan vaqtning asosiy qismi bevosita ilmiy izlanishlarga yoʻnaltirilmoqda. Ishtirokchilarning uchdan ikki qismidan koʻprogʻi ilgari bajarish imkonsiz deb topilgan ilmiy savollarga javob topishayotganini ta’kidlashdi. Xususan, fanlararo bogʻliqliklarni topish (74 foiz), yanada ulkan maqsadlar qoʻyish (69 foiz) va tadqiqot koʻlamini kengaytirish (66 foiz) kabi ijobiy oʻzgarishlar kuzatildi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Agar Siz ilmiy-tadqiqot yoki ilgʻor texnologiyalar sohasida faoliyat yuritayotgan boʻlsangiz, sun’iy intellekt vositalarini ish jarayoniga joriy etish orqali vaqtingizni sezilarli darajada tejashingiz mumkin. Biroq, tadqiqot shuni koʻrsatadiki, mutaxassislarning 36 foizi asosiy qiyinchiliklar eksperimentlar, ma’lumotlarni tasdiqlash va yozish bosqichiga koʻchganini, 50 foizi esa tejalgan vaqtning chorak qismidan koʻprogʻini natijalarni tekshirishga sarflashayotganini ma’lum qilgan. Bu Sizdan har qanday sun’iy intellekt natijasini tanqidiy baholash va tekshirish tizimini yoʻlga qoʻyish muhimligini anglatadi.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>Google, Google DeepMind va MIT FutureTech tashkilotlari hamkorlikda «AI in Science: Early Insights» nomli yirik tadqiqotni e’lon qilishdi. Ushbu tahlil davomida Gemini tizimining 1 milliondan ortiq ilmiy oʻzaro munosabatlari, 185 mingdan ziyod Google Antigravity agentlik ilmiy ish jarayonlari hamda 22 mingdan ortiq ixtisoslashtirilgan sun’iy intellekt vositalari oʻrganib chiqildi. Shuningdek, faol faoliyat yuritayotgan 1600 nafardan ortiq olimlar oʻrtasida soʻrovnomalar oʻtkazildi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Tadqiqot natijalariga koʻra, sun’iy intellekt vositalaridan foydalanadigan mutaxassislarning qariyb 80 foizi vaqt tejalishini qayd etgan boʻlib, bu koʻrsatkich haftasiga oʻrtacha 8 soatni tashkil qiladi. Tejalgan vaqtning asosiy qismi bevosita ilmiy izlanishlarga yoʻnaltirilmoqda. Ishtirokchilarning uchdan ikki qismidan koʻprogʻi ilgari bajarish imkonsiz deb topilgan ilmiy savollarga javob topishayotganini ta’kidlashdi. Xususan, fanlararo bogʻliqliklarni topish (74 foiz), yanada ulkan maqsadlar qoʻyish (69 foiz) va tadqiqot koʻlamini kengaytirish (66 foiz) kabi ijobiy oʻzgarishlar kuzatildi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Agar Siz ilmiy-tadqiqot yoki ilgʻor texnologiyalar sohasida faoliyat yuritayotgan boʻlsangiz, sun’iy intellekt vositalarini ish jarayoniga joriy etish orqali vaqtingizni sezilarli darajada tejashingiz mumkin. Biroq, tadqiqot shuni koʻrsatadiki, mutaxassislarning 36 foizi asosiy qiyinchiliklar eksperimentlar, ma’lumotlarni tasdiqlash va yozish bosqichiga koʻchganini, 50 foizi esa tejalgan vaqtning chorak qismidan koʻprogʻini natijalarni tekshirishga sarflashayotganini ma’lum qilgan. Bu Sizdan har qanday sun’iy intellekt natijasini tanqidiy baholash va tekshirish tizimini yoʻlga qoʻyish muhimligini anglatadi.</p>",
+    "isoDate": "2026-12-26"
+  },
   "kiberxavfsizlik-va-solidar-javobgarlik-tizimi-2026": {
     "id": "kiberxavfsizlik-va-solidar-javobgarlik-tizimi-2026",
     "slug": "kiberxavfsizlik-va-solidar-javobgarlik-tizimi-2026",
