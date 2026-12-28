@@ -377,7 +377,10 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "Google DeepMind Gemini uchun kriptografik cheklovlar kiritdi", u: "yangiliklar/google-gemini-kriptografik-xavfsizlik-qoidalari-kuchaytirildi-2026/", k: "google deepmind gemini uchun kriptografik cheklovlar kiritdi texnologiya google deepmind google deepmind aqsh rasmiy idoralari ogohlantirishi ortidan gemini modellari uchun kriptografik xav" },
+  { t: "Sun’iy intellekt tibbiy maslahatlarda xavf tugʻdirmoqda", u: "yangiliklar/suniy-intellekt-tibbiy-maslahatlardagi-xavfli-kamchiliklar-2026/", k: "sun’iy intellekt tibbiy maslahatlarda xavf tugʻdirmoqda texnologiya spot.uz tadqiqotlar sun’iy intellekt modellari foydalanuvchilar bosimi ostida xavfli tibbiy tavsiyalar beris" },
   { t: "Yandex Uzbekistan maktab ta’limiga mablagʻ yoʻnaltirmoqda", u: "yangiliklar/yandex-uzbekistan-maktab-talimiga-200-ming-dollar-ajratadi-2026/", k: "yandex uzbekistan maktab ta’limiga mablagʻ yoʻnaltirmoqda texnologiya uzdaily.uz yandex uzbekistan kompaniyasi oʻzbekiston hududlarida maktab ta’limini qoʻllab-quvvatlash uchun 2027" },
   { t: "Sun’iy intellekt ilmiy kashfiyotlar tezligini keskin oshirmoqda", u: "yangiliklar/suniy-intellekt-fan-va-tadqiqotlarni-qanday-ozgartirmoqda-2026/", k: "sun’iy intellekt ilmiy kashfiyotlar tezligini keskin oshirmoqda texnologiya google google va mit futuretech tadqiqotiga koʻra, sun’iy intellekt olimlarga haftasiga oʻrtacha 8 soat vaq" },
   { t: "Kiberxavfsizlik va moliyaviy ma’lumotlar himoyasi boʻyicha solidar javobgarlik belgilanmoqda", u: "yangiliklar/kiberxavfsizlik-va-solidar-javobgarlik-tizimi-2026/", k: "kiberxavfsizlik va moliyaviy ma’lumotlar himoyasi boʻyicha solidar javobgarlik belgilanmoqda texnologiya spot.uz oʻzbekistonda shaxsiy ma’lumotlar xavfsizligini ta’minlamagan banklar va toʻlov tizimlari uchun soli" },
