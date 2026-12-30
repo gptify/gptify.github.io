@@ -3353,6 +3353,52 @@ Agar computer-use agentidan foydalanayotgan boʻlsangiz, uning sozlamalarini och
 
 ## Yangiliklar Arxivi
 
+### Oʻzbekiston sun’iy intellekt infratuzilmasiga mablagʻ ajratdi
+- Manzil: https://ainoma.uz/yangiliklar/ozbekiston-suniy-intellekt-infratuzilmasiga-mablag-ajratdi-2027-2026/
+- Sana: 2026-12-30 | Kategoriya: Texnologiya
+- Birlamchi manba: [UzDaily.uz](https://www.uzdaily.uz/en/uzbekistan-allocates-968bn-soums-for-ai-infrastructure/)
+- Qisqacha: Oʻzbekistonda 2027-yilgi davlat byudjeti qonuniga muvofiq, sun’iy intellekt infratuzilmasi va loyihalarini rivojlantirish uchun 968 milliard soʻm yoʻnaltirildi.
+- Asosiy faktlar:
+  - 2027-yil uchun sun’iy intellekt infratuzilmasi va loyihalariga 968 milliard soʻm mablagʻ ajratildi.
+  - Rejalashtirilgan sun’iy intellekt loyihalari uchun 172,9 milliard soʻm, startaplar va venchur investitsiyalar uchun yana 172,9 milliard soʻm yoʻnaltirildi.
+  - Raqamli texnologiyalarni rivojlantirish jamgʻarmasining 2027-yildagi umumiy xarajatlari 3,23 trillion soʻm etib belgilandi.
+
+### Nima boʻldi?
+
+Prezident tomonidan 2026-yil 29-dekabrda imzolangan Davlat byudjeti toʻgʻrisidagi qonunga asosan, Oʻzbekistonda 2027-yilda sun’iy intellekt infratuzilmasini rivojlantirish hamda tegishli loyihalarni amalga oshirish uchun 968 milliard soʻm mablagʻ ajratildi. Ushbu koʻrsatkich 2026-yildagi 1,143 trillion soʻmga nisbatan 15,3 foizga kamaygan boʻlib, har ikki holatda ham Raqamli texnologiyalarni rivojlantirish jamgʻarmasi tomonidan jalb qilinishi rejalashtirilgan kreditlar aks etgan.
+
+Shuningdek, rejalashtirilgan sun’iy intellekt loyihalari uchun qoʻshimcha 172,9 milliard soʻm, startaplar va venchur investitsiyalarini qoʻllab-quvvatlash uchun yana 172,9 milliard soʻm mablagʻ ajratilishi koʻzda tutilgan. Raqamli texnologiyalarni rivojlantirish jamgʻarmasining umumiy xarajatlari 2027-yilda 3,23 trillion soʻm etib belgilandi (2026-yilda bu koʻrsatkich 3,51 trillion soʻmni tashkil etgan edi).
+
+### Mutaxassislar va biznes uchun ahamiyati
+
+Raqamli texnologiyalar vazirining oʻrinbosari Rustam Karimjonov Senatda ma’lum qilishicha, sun’iy intellektni rivojlantirish uchun ajratilgan 150 million AQSh dollarining 60 million dollari oʻzlashtirilgan boʻlib, qolgan 90 million dollari 2027-yilga rejalashtirilgan. Bu esa mamlakatimizda startaplar ekotizimini kengaytirish hamda texnologik infratuzilmani yanada takomillashtirishga xizmat qiladi.
+
+### Oʻzbekiston bozori uchun xulosa
+
+Siz uchun bu moliyaviy koʻrsatkichlar mamlakatimizda raqamli iqtisodiyot va ilgʻor texnologiyalarni joriy etishga qaratilgan sa’y-harakatlar izchil davom etishini anglatadi. Ajratilgan mablagʻlar va investitsiyalar mahalliy muhandislar hamda tadbirkorlar uchun yangi imkoniyatlar eshigini ochadi.
+
+### Google Gemini kodlari oʻgʻirlanishi yuzasidan FBI tekshiruvi
+- Manzil: https://ainoma.uz/yangiliklar/google-gemini-kodlari-o-g-irlanishi-yuzasidan-fbi-tekshiruvi-2026/
+- Sana: 2026-12-30 | Kategoriya: Texnologiya
+- Birlamchi manba: [The Verge](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi)
+- Qisqacha: Google kompaniyasining Gemini sun’iy intellekt tizimi kodlari xavfsizlik tizimidagi boʻshliq orqali oʻgʻirlangani va ushbu holat boʻyicha FBI surishtiruv boshlagani ma’lum boʻldi.
+- Asosiy faktlar:
+  - 24-25-dekabr kunlari xodimning hisob ma’lumotlaridagi zaiflik orqali Gemini 4 Hydrogen va Carbon kodlari koʻchirib olindi.
+  - Google kompaniyasi mijozlar ma’lumotlari yoki oʻquv bazalariga zarar yetmaganini, biroq model vaznlari boʻyicha aniqlik kiritmaganini bildirdi.
+  - FBI va Google mutaxassislari kiberhujum ortida turgan shaxslarni aniqlash hamda tizim xavfsizligini qayta koʻrib chiqish ustida ishlamoqda.
+
+### Nima boʻldi?
+
+Google kompaniyasi 29-dekabr kuni oʻzining alohida bulutli test muhitiga kiberhujum uyushtirilganini tasdiqladi. 24-25-dekabr kunlari noma’lum shaxslar xodimning hisob ma’lumotlaridagi zaiflikdan foydalanib, Gemini 4 Hydrogen va Gemini 4 Carbon versiyalarining dasturiy kodlariga kirish imkoniga ega boʻlishdi. Hozirgi vaqtda FBI ushbu hodisani jiddiy kiberjinoyat sifatida tekshirmoqda.
+
+### Mutaxassislar va biznes uchun ahamiyati
+
+Ushbu voqea yirik texnologik kompaniyalar uchun ham xavfsizlik tizimlarida mutlaq himoya yoʻqligini koʻrsatadi. Garchi Google mijozlar ma’lumotlari yoki sun’iy intellektni oʻqitish bazalari xavfsiz qolganini ta’kidlasa-da, model kodlarining sizib chiqishi raqobatchilar uchun muhim strategik ma’lumot boʻlishi mumkin. Dasturchilar va IT-infratuzilma muhandislari uchun bu hodisa xodimlarning kirish huquqlarini boshqarish va koʻp bosqichli autentifikatsiya tizimlarini yanada kuchaytirish zarurligini eslatadi.
+
+### Oʻzbekiston bozori uchun xulosa
+
+Oʻzbekistonlik texnologik kompaniyalar va sun’iy intellekt sohasida faoliyat yurituvchi jamoalar uchun bu holat muhim saboqdir. Korporativ ma’lumotlarni himoya qilishda nafaqat tashqi hujumlardan, balki ichki tizimlar va xodimlar hisob yozuvlaridagi zaifliklardan himoyalanish ham ustuvor vazifa boʻlishi kerak. Biznes rahbarlari oʻzlarining bulutli infratuzilmalarini muntazam ravishda auditdan oʻtkazishlari va xavfsizlik protokollarini zamonaviy standartlar asosida yangilab borishlari shart.
+
 ### Google DeepMind Gemini uchun kriptografik cheklovlar kiritdi
 - Manzil: https://ainoma.uz/yangiliklar/google-gemini-kriptografik-xavfsizlik-qoidalari-kuchaytirildi-2026/
 - Sana: 2026-12-28 | Kategoriya: Texnologiya
