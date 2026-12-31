@@ -379,7 +379,10 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "Toshkentda sun’iy intellektli svetofor tizimi ishga tushdi", u: "yangiliklar/toshkentda-suniy-intellektga-asoslangan-svetofor-tizimi-ishga-tushdi-2026/", k: "toshkentda sun’iy intellektli svetofor tizimi ishga tushdi texnologiya daryo.uz toshkent shahrida joriy etilgan sun’iy intellektga asoslangan yangi adaptiv svetofor tizimi poytaxt " },
+  { t: "Anthropic Claude ilovasidan shubhali modulni olib tashladi", u: "yangiliklar/anthropic-claude-ilovasidan-shubhali-modulni-olib-tashladi-2026/", k: "anthropic claude ilovasidan shubhali modulni olib tashladi texnologiya the verge anthropic kompaniyasi foydalanuvchilar qurilmalarini ruxsatsiz skanerlagani uchun tanqidlarga uchrag" },
   { t: "Oʻzbekiston sun’iy intellekt infratuzilmasiga mablagʻ ajratdi", u: "yangiliklar/ozbekiston-suniy-intellekt-infratuzilmasiga-mablag-ajratdi-2027-2026/", k: "oʻzbekiston sun’iy intellekt infratuzilmasiga mablagʻ ajratdi texnologiya uzdaily.uz oʻzbekistonda 2027-yilgi davlat byudjeti qonuniga muvofiq, sun’iy intellekt infratuzilmasi va loyiha" },
   { t: "Google Gemini kodlari oʻgʻirlanishi yuzasidan FBI tekshiruvi", u: "yangiliklar/google-gemini-kodlari-o-g-irlanishi-yuzasidan-fbi-tekshiruvi-2026/", k: "google gemini kodlari oʻgʻirlanishi yuzasidan fbi tekshiruvi texnologiya the verge google kompaniyasining gemini sun’iy intellekt tizimi kodlari xavfsizlik tizimidagi boʻshliq orqali " },
   { t: "Google DeepMind Gemini uchun kriptografik cheklovlar kiritdi", u: "yangiliklar/google-gemini-kriptografik-xavfsizlik-qoidalari-kuchaytirildi-2026/", k: "google deepmind gemini uchun kriptografik cheklovlar kiritdi texnologiya google deepmind google deepmind aqsh rasmiy idoralari ogohlantirishi ortidan gemini modellari uchun kriptografik xav" },

@@ -1,6 +1,94 @@
 // AiNoma Central Content Database
 // Managed atomically by src.ainoma_autopilot.store
 window.AINOMA_ARTICLES = {
+  "toshkentda-suniy-intellektga-asoslangan-svetofor-tizimi-ishga-tushdi-2026": {
+    "id": "toshkentda-suniy-intellektga-asoslangan-svetofor-tizimi-ishga-tushdi-2026",
+    "slug": "toshkentda-suniy-intellektga-asoslangan-svetofor-tizimi-ishga-tushdi-2026",
+    "title": "Toshkentda sun’iy intellektli svetofor tizimi ishga tushdi",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "Toshkentda sun’iy intellektli svetofor tizimi ishga tushdi — AiNoma",
+    "meta_description": "Toshkent shahrida joriy etilgan sun’iy intellektga asoslangan yangi adaptiv svetofor tizimi poytaxt yoʻllaridagi transport oqimini optimallashtirib, harakat tezligini oshirmoqda.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-31",
+    "source_date": "2026-12-31",
+    "source_published_date": "2026-12-31",
+    "date": "31-dekabr, 2026",
+    "publish_date": "2026-12-31",
+    "ainoma_published_date": "2026-12-31",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Toshkent shahrida joriy etilgan sun’iy intellektga asoslangan yangi adaptiv svetofor tizimi poytaxt yoʻllaridagi transport oqimini optimallashtirib, harakat tezligini oshirmoqda.",
+    "img": "assets/editorial_toshkentda-suniy-intellektga-asoslangan-svetofor-tizimi-ishga-tushdi-2026.jpg",
+    "imgAlt": "Toshkentda sun’iy intellektli svetofor tizimi ishga tushdi",
+    "qisqacha": [
+      "Yangishahar va Chinobod koʻchalari kesishmasida adaptiv svetofor tizimi ishga tushirildi.",
+      "Sun’iy intellekt avtomobillar soni va tezligini kuzatib, yashil chiroq vaqtini avtomatik ravishda boshqaradi.",
+      "Kunlik avtomobil oʻtkazish qobiliyati 77 mingdan 85 mingdan ortiqqa oshdi, tonggi tirbandlik tezligi esa 7 foizgacha koʻtarildi."
+    ],
+    "primary_source": {
+      "name": "Daryo.uz",
+      "title": "Tashkent launches AI-powered traffic light system at another intersection",
+      "url": "https://daryo.uz/en/2026/12/31/tashkent-launches-ai-powered-traffic-light-system-at-another-intersection/",
+      "date": "2026-12-31",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-31",
+    "body": "<h2>Nima boʻldi?</h2><p>Toshkent shahrining Yangishahar va Chinobod koʻchalari kesishmasida, High Town Mall yaqinida sun’iy intellektga asoslangan adaptiv svetofor tizimi muvaffaqiyatli ishga tushirildi. Transportni tashkil etish markazi ma’lumotlariga koʻra, bu amaliyot Uch Qahramon posti yaqinidagi dastlabki joriy etishdan keyingi navbatdagi bosqich boʻldi. Kameralar avtomobillar soni va harakat tezligini real vaqt rejimida kuzatib boradi, sun’iy intellekt esa tirbandlik yuqori boʻlgan yoʻnalishlarda yashil chiroq yoqilish vaqtini uzaytiradi, kam harakatli qismlarda esa qisqartiradi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Dastlabki natijalar texnologiyaning yuqori samaradorligini koʻrsatmoqda. Unga koʻra, kunlik transport oʻtkazish qobiliyati 77 000 tadan 85 000 tadan ortiqroqqa koʻpaydi. Shuningdek, oʻrtacha harakat tezligi 5 foizga, tonggi tirbandlik vaqtidagi tezlik esa 7 foizgacha oʻsdi. Ushbu tizim bosqichma-bosqich Toshkent shahrining boshqa chorrahalarida ham kengaytirilishi rejalashtirilgan, biroq aniq manzillar va muddatlar hozircha e’lon qilinmagan.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Sizga ma’lumki, shahar infratuzilmasini raqamlashtirish va sun’iy intellekt yechimlarini joriy etish biznes va logistika jarayonlarini sezilarli darajada tezlashtiradi. Toshkent tajribasi shuni koʻrsatmoqdaki, shaharsozlik va transport logistikasida zamonaviy texnologiyalarni qoʻllash vaqt va yoqilgʻi sarfini qisqartirib, iqtisodiy samaradorlikni ta’minlaydi.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>Toshkent shahrining Yangishahar va Chinobod koʻchalari kesishmasida, High Town Mall yaqinida sun’iy intellektga asoslangan adaptiv svetofor tizimi muvaffaqiyatli ishga tushirildi. Transportni tashkil etish markazi ma’lumotlariga koʻra, bu amaliyot Uch Qahramon posti yaqinidagi dastlabki joriy etishdan keyingi navbatdagi bosqich boʻldi. Kameralar avtomobillar soni va harakat tezligini real vaqt rejimida kuzatib boradi, sun’iy intellekt esa tirbandlik yuqori boʻlgan yoʻnalishlarda yashil chiroq yoqilish vaqtini uzaytiradi, kam harakatli qismlarda esa qisqartiradi.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Dastlabki natijalar texnologiyaning yuqori samaradorligini koʻrsatmoqda. Unga koʻra, kunlik transport oʻtkazish qobiliyati 77 000 tadan 85 000 tadan ortiqroqqa koʻpaydi. Shuningdek, oʻrtacha harakat tezligi 5 foizga, tonggi tirbandlik vaqtidagi tezlik esa 7 foizgacha oʻsdi. Ushbu tizim bosqichma-bosqich Toshkent shahrining boshqa chorrahalarida ham kengaytirilishi rejalashtirilgan, biroq aniq manzillar va muddatlar hozircha e’lon qilinmagan.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Sizga ma’lumki, shahar infratuzilmasini raqamlashtirish va sun’iy intellekt yechimlarini joriy etish biznes va logistika jarayonlarini sezilarli darajada tezlashtiradi. Toshkent tajribasi shuni koʻrsatmoqdaki, shaharsozlik va transport logistikasida zamonaviy texnologiyalarni qoʻllash vaqt va yoqilgʻi sarfini qisqartirib, iqtisodiy samaradorlikni ta’minlaydi.</p>",
+    "isoDate": "2026-12-31"
+  },
+  "anthropic-claude-ilovasidan-shubhali-modulni-olib-tashladi-2026": {
+    "id": "anthropic-claude-ilovasidan-shubhali-modulni-olib-tashladi-2026",
+    "slug": "anthropic-claude-ilovasidan-shubhali-modulni-olib-tashladi-2026",
+    "title": "Anthropic Claude ilovasidan shubhali modulni olib tashladi",
+    "kicker": "TEXNOLOGIYA VA SUN’IY INTELLEKT",
+    "meta_title": "Anthropic Claude ilovasidan shubhali modulni olib tashladi — AiNoma",
+    "meta_description": "Anthropic kompaniyasi foydalanuvchilar qurilmalarini ruxsatsiz skanerlagani uchun tanqidlarga uchragan Claude dasturidagi maxfiy modulni butunlay oʻchirib tashladi.",
+    "category": "Texnologiya",
+    "audience": "Dasturchilar, muhandislar va biznes rahbarlari",
+    "event_date": "2026-12-29",
+    "source_date": "2026-12-29",
+    "source_published_date": "2026-12-29",
+    "date": "31-dekabr, 2026",
+    "publish_date": "2026-12-31",
+    "ainoma_published_date": "2026-12-31",
+    "read_time": "4 daqiqalik mutolaa",
+    "readTime": "4 daqiqalik mutolaa",
+    "deck": "Anthropic kompaniyasi foydalanuvchilar qurilmalarini ruxsatsiz skanerlagani uchun tanqidlarga uchragan Claude dasturidagi maxfiy modulni butunlay oʻchirib tashladi.",
+    "img": "assets/editorial_anthropic-claude-ilovasidan-shubhali-modulni-olib-tashladi-2026.jpg",
+    "imgAlt": "Anthropic Claude ilovasidan shubhali modulni olib tashladi",
+    "qisqacha": [
+      "WildVariable taxallusli dasturchi Claude Desktop ilovasida «Umber Finch» nomli hujjatlashtirilmagan modulni aniqladi.",
+      "Modul 153 ta tizim soʻrovini bajarib, qurilma xususiyatlari va xavfsizlik dasturlari boʻyicha 136 ta maydondan iborat hisobot tayyorlagan.",
+      "Anthropic bu holatni soxta akkauntlarga qarshi kurashish sinovi deb atadi va funksiya chatlarni oʻqimaganini ma’lum qildi."
+    ],
+    "primary_source": {
+      "name": "The Verge",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "date": "2026-12-29",
+      "badge": "BIRLAMCHI MANBA"
+    },
+    "secondary_sources": [],
+    "author": {
+      "name": "AiNoma Tahririyati",
+      "job": "Sun’iy intellekt va texnologiya tahlili",
+      "avatar": "assets/brand_sheet_white.png"
+    },
+    "verification_status": "VERIFIED",
+    "verification_date": "2026-12-31",
+    "body": "<h2>Nima boʻldi?</h2><p>Anthropic kompaniyasi Claude Desktop ilovasidan foydalanuvchilarning qattiq noroziligiga sabab boʻlgan hujjatlashtirilmagan «Umber Finch» modulini olib tashladi. Xitoylik dasturchi WildVariable tomonidan fosh etilgan ushbu modul hech qanday aniq ogohlantirishsiz ishga tushib, 153 ta mahalliy tizim soʻrovini bajargan. Natijada uskunalar xususiyatlari, xavfsizlik dasturlari va foydalanuvchi faolligini oʻz ichiga olgan 136 ta maydondan iborat hisobot toʻplangan.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Koʻplab texnologiya mutaxassislari mazkur funksiyani «josuslik dasturi»ga oʻxshatib, keskin tanqid ostiga olishdi. Yangilangan Claude Support maqolasiga koʻra, Anthropic bu funksiya firibgarlikning oldini olish sinovi ekanini ta’kidladi. Sinov joriy yilning 15-dekabridan 27-dekabriga qadar Free, Pro, Max hamda Ultra akkaunt egalarining 10 foizidan kamrogʻida oʻtkazilgan. Shuningdek, kompaniya mazkur modul chatlarni, hujjatlarni yoki kiritilgan matnlarni oʻqimagani va soxta hamda qayta sotilgan akkauntlar soni keskin oshgani sababli ishga tushirilganini qoʻshimcha qildi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz sun’iy intellekt xizmatlaridan foydalanganda maxfiylik masalalariga jiddiy e’tibor qaratishingiz lozim. Global miqyosdagi bunday texnologik hodisalar dasturiy ta’minot xavfsizligini ta’minlash va foydalanuvchi ma’lumotlarini himoya qilish har qanday darajadagi kompaniya uchun birinchi oʻrinda turishi kerakligini koʻrsatadi.</p>",
+    "contentHtml": "<h2>Nima boʻldi?</h2><p>Anthropic kompaniyasi Claude Desktop ilovasidan foydalanuvchilarning qattiq noroziligiga sabab boʻlgan hujjatlashtirilmagan «Umber Finch» modulini olib tashladi. Xitoylik dasturchi WildVariable tomonidan fosh etilgan ushbu modul hech qanday aniq ogohlantirishsiz ishga tushib, 153 ta mahalliy tizim soʻrovini bajargan. Natijada uskunalar xususiyatlari, xavfsizlik dasturlari va foydalanuvchi faolligini oʻz ichiga olgan 136 ta maydondan iborat hisobot toʻplangan.</p><h2>Mutaxassislar va biznes uchun ahamiyati</h2><p>Koʻplab texnologiya mutaxassislari mazkur funksiyani «josuslik dasturi»ga oʻxshatib, keskin tanqid ostiga olishdi. Yangilangan Claude Support maqolasiga koʻra, Anthropic bu funksiya firibgarlikning oldini olish sinovi ekanini ta’kidladi. Sinov joriy yilning 15-dekabridan 27-dekabriga qadar Free, Pro, Max hamda Ultra akkaunt egalarining 10 foizidan kamrogʻida oʻtkazilgan. Shuningdek, kompaniya mazkur modul chatlarni, hujjatlarni yoki kiritilgan matnlarni oʻqimagani va soxta hamda qayta sotilgan akkauntlar soni keskin oshgani sababli ishga tushirilganini qoʻshimcha qildi.</p><h2>Oʻzbekiston bozori uchun xulosa</h2><p>Siz sun’iy intellekt xizmatlaridan foydalanganda maxfiylik masalalariga jiddiy e’tibor qaratishingiz lozim. Global miqyosdagi bunday texnologik hodisalar dasturiy ta’minot xavfsizligini ta’minlash va foydalanuvchi ma’lumotlarini himoya qilish har qanday darajadagi kompaniya uchun birinchi oʻrinda turishi kerakligini koʻrsatadi.</p>",
+    "isoDate": "2026-12-31"
+  },
   "ozbekiston-suniy-intellekt-infratuzilmasiga-mablag-ajratdi-2027-2026": {
     "id": "ozbekiston-suniy-intellekt-infratuzilmasiga-mablag-ajratdi-2027-2026",
     "slug": "ozbekiston-suniy-intellekt-infratuzilmasiga-mablag-ajratdi-2027-2026",
