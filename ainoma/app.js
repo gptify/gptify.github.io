@@ -380,7 +380,10 @@ const searchIndex = [
 
 
 
+
   // Yangiliklar & Maqolalar (Verifikatsiya qilingan Sentabr 2026)
+  { t: "Bank ilovalaridagi uzilishlar va sun’iy intellekt xurujlari", u: "yangiliklar/bank-ilovalaridagi-uzilishlar-kiberhujumlar-va-suniy-intellekt-2027/", k: "bank ilovalaridagi uzilishlar va sun’iy intellekt xurujlari texnologiya kun.uz oʻzbekistondagi bank ilovalarida kuzatilgan uzilishlar ortida sun’iy intellekt yordamida amalga oshi" },
+  { t: "Hugging Face agentlar uchun ARD 1.0 tizimini chiqardi", u: "yangiliklar/hugging-face-agentic-resource-discovery-va-banyan-2027/", k: "hugging face agentlar uchun ard 1.0 tizimini chiqardi texnologiya hugging face hugging face platformasi sun’iy intellekt agentlarini ochiq ma’lumotlar bilan bogʻlovchi agentic res" },
   { t: "Toshkentda sun’iy intellektli svetofor tizimi ishga tushdi", u: "yangiliklar/toshkentda-suniy-intellektga-asoslangan-svetofor-tizimi-ishga-tushdi-2026/", k: "toshkentda sun’iy intellektli svetofor tizimi ishga tushdi texnologiya daryo.uz toshkent shahrida joriy etilgan sun’iy intellektga asoslangan yangi adaptiv svetofor tizimi poytaxt " },
   { t: "Anthropic Claude ilovasidan shubhali modulni olib tashladi", u: "yangiliklar/anthropic-claude-ilovasidan-shubhali-modulni-olib-tashladi-2026/", k: "anthropic claude ilovasidan shubhali modulni olib tashladi texnologiya the verge anthropic kompaniyasi foydalanuvchilar qurilmalarini ruxsatsiz skanerlagani uchun tanqidlarga uchrag" },
   { t: "Oʻzbekiston sun’iy intellekt infratuzilmasiga mablagʻ ajratdi", u: "yangiliklar/ozbekiston-suniy-intellekt-infratuzilmasiga-mablag-ajratdi-2027-2026/", k: "oʻzbekiston sun’iy intellekt infratuzilmasiga mablagʻ ajratdi texnologiya uzdaily.uz oʻzbekistonda 2027-yilgi davlat byudjeti qonuniga muvofiq, sun’iy intellekt infratuzilmasi va loyiha" },

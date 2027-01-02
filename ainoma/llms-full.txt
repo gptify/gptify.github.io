@@ -3353,6 +3353,50 @@ Agar computer-use agentidan foydalanayotgan boʻlsangiz, uning sozlamalarini och
 
 ## Yangiliklar Arxivi
 
+### Bank ilovalaridagi uzilishlar va sun’iy intellekt xurujlari
+- Manzil: https://ainoma.uz/yangiliklar/bank-ilovalaridagi-uzilishlar-kiberhujumlar-va-suniy-intellekt-2027/
+- Sana: 2027-01-02 | Kategoriya: Texnologiya
+- Birlamchi manba: [Kun.uz](https://kun.uz/news/2027/01/02/bank-ilovalaridagi-uzilishlar-texnik-ishmi-yoki-kiberhujum-67372)
+- Qisqacha: Oʻzbekistondagi bank ilovalarida kuzatilgan uzilishlar ortida sun’iy intellekt yordamida amalga oshirilgan kiberhujum urinishlari turgani ma’lum boʻldi.
+- Asosiy faktlar:
+  - Dekabr oyi oxirida bir nechta Oʻzbekiston banklarining mobil ilovalarida uzilishlar kuzatildi.
+  - Markaziy bank xakerlar sun’iy intellektdan foydalanib bir nechta bank tizimlarini buzishga uringanini tasdiqladi.
+  - Moliyaviy muassasalar kiberxavfsizlikni kuchaytirish boʻyicha yigʻilish oʻtkazdi.
+
+### Nima boʻldi?
+
+2026-yil dekabr oyi oxirida Oʻzbekistondagi bir qator tijorat banklarining mobil ilovalarida vaqtinchalik uzilishlar yuzaga keldi. Xususan, Tenge Bank 25-dekabrdan, Hamkorbank hamda uning Tez ilovasi 27-dekabrdan boshlab texnik ishlar olib borilishini ma’lum qildi (Detector404 ma’lumotiga koʻra, ushbu ilovalar 31-dekabrga kelib tiklangan). Shuningdek, Turonbank, Garant bank va Trastbank ham rejalashtirilgan texnik xizmat koʻrsatish ishlari haqida ogohlantirishlar e’lon qilgan edi. Aynan shu davrda Tojikistonda ham Milliy bank tomonidan tasdiqlangan yirik kiberhujumlar qayd etildi.
+
+### Mutaxassislar va biznes uchun ahamiyati
+
+Oʻzbekiston Respublikasi Markaziy banki tarmoqdagi uzilishlar fonida muhim bayonot berib, xakerlar banklar tizimlarini buzib kirish uchun sun’iy intellekt texnologiyalaridan foydalangan holda urinishlar qilganini tasdiqladi. Ushbu holat moliya sektorida xavfsizlik arxitekturasini qayta koʻrib chiqish, himoya qatlamlarini zamonaviy tahdidlarga moslashtirish zarurligini koʻrsatdi. Xakerlar avtomatlashtirilgan vositalar va sun’iy intellekt algoritmlari yordamida zaifliklarni qidirib, tizimga zarar yetkazishga harakat qilgan.
+
+### Oʻzbekiston bozori uchun xulosa
+
+Siz uchun bu voqea raqamli xizmatlar va dasturiy ta’minot xavfsizligini ta’minlashda hushyorlikni oshirish kerakligini anglatadi. Markaziy bank tashabbusi bilan banklar ishtirokida kiberxavfsizlikni kuchaytirish masalalari muhokama qilingan yigʻilish oʻtkazildi. Kelgusida moliyaviy texnologiyalar va bank ilovalarini ishlab chiqishda sun’iy intellektga asoslangan hujumlarga qarshi tura oladigan proaktiv himoya tizimlarini yoʻlga qoʻyish ustuvor vazifaga aylanmoqda.
+
+### Hugging Face agentlar uchun ARD 1.0 tizimini chiqardi
+- Manzil: https://ainoma.uz/yangiliklar/hugging-face-agentic-resource-discovery-va-banyan-2027/
+- Sana: 2027-01-02 | Kategoriya: Texnologiya
+- Birlamchi manba: [Hugging Face](https://huggingface.co/blog/agentic-resource-discovery)
+- Qisqacha: Hugging Face platformasi sun’iy intellekt agentlarini ochiq ma’lumotlar bilan bogʻlovchi Agentic Resource Discovery 1.0 va Banyan xizmatini taqdim etdi.
+- Asosiy faktlar:
+  - Banyan xizmati SEC, Jahon banki va Eurostat kabi nashriyotlarning 125 000 dan ortiq ochiq oʻzgaruvchilarini indekslaydi.
+  - Dasturchilar har qanday Model Context Protocol mijozini API kalitisiz ulashlari mumkin.
+  - ARD 1.0 yagona sun’iy intellekt kataloglari va ochiq lugʻatlarni barqarorlashtiradi.
+
+### Nima boʻldi?
+
+Hugging Face muhandislari Shaun Smith va Ramanathan V Guha Agentic Resource Discovery (ARD) 1.0 hamda Open Knowledge Format (OKF) standartlarini e’lon qilishdi. Ularning yonida Banyan deb nomlangan kashfiyot xizmati ham ishga tushirildi. Ushbu tizim SEC, Jahon banki, Eurostat va AQSh aholini roʻyxatga olish byurosi kabi yirik nashriyotlarning 125 mingdan ortiq ochiq oʻzgaruvchilarini indekslaydi. Ma’lumotlar jadvallarini nusxalash oʻrniga, Banyan manbalarni OKF formatida tavsiflaydi, natijada sun’iy intellekt agentlari aniq oʻzgaruvchini topib, jonli raqamlarni bevosita nashriyotning oʻzidan olishi mumkin boʻladi.
+
+### Mutaxassislar va biznes uchun ahamiyati
+
+Mazkur yechim texnik jihatdan ancha qulayliklarni taqdim etadi. Dasturchilar istalgan MCP (Model Context Protocol) mijozini hech qanday maxsus API kalitisiz https://huggingface-banyan-search.hf.space/mcp manziliga yoʻnaltirishlari mumkin. ARD 1.0 versiyasi yagona sun’iy intellekt katalogi yozuvlarini (masalan, /.well-known/ai-catalog.json, urn:air identifikatorlari va trustManifests), JSON-LD ochiq lugʻatlarini hamda manba ishonchliligini ta’minlovchi federativ HTTP POST qidiruvlarini barqarorlashtiradi. Bu biznes jarayonlarida ma’lumotlarni avtomatlashtirish imkoniyatlarini kengaytiradi.
+
+### Oʻzbekiston bozori uchun xulosa
+
+Siz oʻz faoliyatingizda sun’iy intellekt agentlarini tatbiq etishda ushbu ochiq standartlardan foydalana olasiz. Ochiq ma’lumotlar manbalarini xalqaro formatlarga moslashtirish va integratsiya qilish kelgusida mahalliy raqamli iqtisodiyot loyihalarida ham muhim ahamiyat kasb etadi. Dasturchilarimiz uchun mazkur protokollarni oʻrganish va amaliyotga joriy etish tavsiya etiladi.
+
 ### Toshkentda sun’iy intellektli svetofor tizimi ishga tushdi
 - Manzil: https://ainoma.uz/yangiliklar/toshkentda-suniy-intellektga-asoslangan-svetofor-tizimi-ishga-tushdi-2026/
 - Sana: 2026-12-31 | Kategoriya: Texnologiya
